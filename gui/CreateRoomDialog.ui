@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CreateRoomDialog</class>
+ <widget class="QDialog" name="CreateRoomDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>820</width>
+    <height>640</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Create BlueChat Room</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <item>
+    <widget class="QFrame" name="headerFrame">
+     <property name="styleSheet">
+      <string notr="true">QFrame#headerFrame { background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #2f8be0, stop:1 #1b6fc0); border-radius: 4px; } QLabel { color: white; }</string>
+     </property>
+     <layout class="QHBoxLayout" name="headerLayout">
+      <item>
+       <widget class="QLabel" name="headerIconLabel">
+        <property name="maximumSize">
+         <size>
+          <width>40</width>
+          <height>40</height>
+         </size>
+        </property>
+        <property name="pixmap">
+         <pixmap resource="BlueChat_images.qrc">:/bluechat/images/bluechat-white.svg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="headerTitleLabel">
+        <property name="styleSheet">
+         <string notr="true">font-size: 18pt; font-weight: 600;</string>
+        </property>
+        <property name="text">
+         <string>Create Chat Room</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="headerSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="infoLabel">
+     <property name="styleSheet">
+      <string notr="true">QLabel { background: #ffffd7; color: #333; border: 1px solid #e6db55; padding: 6px; }</string>
+     </property>
+     <property name="text">
+      <string>A BlueChat room lives on the computers of its members, like a chat lobby: it keeps working while you are offline. Everything said is encrypted with a room key that only members get, and every message is signed by its author. You stay the owner: you name admins and moderators, who can ban, mute and choose the chat features, even when you are away. Invite friends, or friends of the people already in the room.</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="columnsLayout">
+     <item>
+      <layout class="QVBoxLayout" name="leftLayout">
+       <item>
+        <layout class="QFormLayout" name="formLayout">
+         <item row="0" column="0">
+          <widget class="QLabel" name="nameLabel">
+           <property name="text">
+            <string>Room name:</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QLineEdit" name="nameEdit">
+           <property name="maxLength">
+            <number>64</number>
+           </property>
+           <property name="placeholderText">
+            <string>Put a sensible chat room name here</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QLabel" name="topicLabel">
+           <property name="text">
+            <string>Room topic:</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QLineEdit" name="topicEdit">
+           <property name="maxLength">
+            <number>512</number>
+           </property>
+           <property name="placeholderText">
+            <string>Set a descriptive topic here (**markup** works)</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="0">
+          <widget class="QLabel" name="ownerLabel">
+           <property name="text">
+            <string>Owner:</string>
+           </property>
+          </widget>
+         </item>
+         <item row="2" column="1">
+          <widget class="GxsIdChooser" name="ownerChooser">
+           <property name="toolTip">
+            <string>The identity that owns and hosts the room</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="0">
+          <widget class="QLabel" name="visibilityLabel">
+           <property name="text">
+            <string>Visibility:</string>
+           </property>
+          </widget>
+         </item>
+         <item row="3" column="1">
+          <widget class="QComboBox" name="visibilityCombo">
+           <item>
+            <property name="text">
+             <string>Public (announced to friends)</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>Unlisted (anyone with the link)</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string>Private (invited identities only)</string>
+            </property>
+           </item>
+          </widget>
+         </item>
+         <item row="4" column="0">
+          <widget class="QLabel" name="passwordLabel">
+           <property name="text">
+            <string>Password:</string>
+           </property>
+          </widget>
+         </item>
+         <item row="4" column="1">
+          <widget class="QLineEdit" name="passwordEdit">
+           <property name="echoMode">
+            <enum>QLineEdit::Password</enum>
+           </property>
+           <property name="placeholderText">
+            <string>Optional (+k)</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="0">
+          <widget class="QLabel" name="welcomeLabel">
+           <property name="text">
+            <string>Welcome:</string>
+           </property>
+          </widget>
+         </item>
+         <item row="5" column="1">
+          <widget class="QLineEdit" name="welcomeEdit">
+           <property name="placeholderText">
+            <string>Optional message shown to members when they join</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="securityGroup">
+         <property name="title">
+          <string>Security</string>
+         </property>
+         <layout class="QVBoxLayout" name="securityLayout">
+          <item>
+           <widget class="QCheckBox" name="pgpCheck">
+            <property name="text">
+             <string>Require PGP-signed identities (+p)</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="reputationCheck">
+            <property name="text">
+             <string>Refuse identities with a negative reputation (+r)</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="modesGroup">
+         <property name="title">
+          <string>Room modes</string>
+         </property>
+         <layout class="QGridLayout" name="modesLayout">
+          <item row="0" column="0">
+           <widget class="QCheckBox" name="topicLockCheck">
+            <property name="text">
+             <string>Only moderators change the topic (+t)</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QCheckBox" name="moderatedCheck">
+            <property name="text">
+             <string>Moderated: only voiced members talk (+m)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QCheckBox" name="membersInviteCheck">
+            <property name="text">
+             <string>Members may invite others (+I)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLabel" name="limitLabel">
+            <property name="text">
+             <string>User limit:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QSpinBox" name="limitSpin">
+            <property name="specialValueText">
+             <string>none</string>
+            </property>
+            <property name="maximum">
+             <number>10000</number>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLabel" name="slowLabel">
+            <property name="text">
+             <string>Slow mode:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QSpinBox" name="slowSpin">
+            <property name="specialValueText">
+             <string>off</string>
+            </property>
+            <property name="suffix">
+             <string> s</string>
+            </property>
+            <property name="maximum">
+             <number>3600</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="featuresGroup">
+         <property name="title">
+          <string>Enable Chat features</string>
+         </property>
+         <layout class="QGridLayout" name="featuresLayout">
+          <item row="0" column="0">
+           <widget class="QCheckBox" name="filesCheck">
+            <property name="text">
+             <string>File attachments</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QCheckBox" name="picturesCheck">
+            <property name="text">
+             <string>Picture attachments</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QCheckBox" name="stickersCheck">
+            <property name="text">
+             <string>Stickers</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QCheckBox" name="rsLinksCheck">
+            <property name="text">
+             <string>RetroShare links</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QCheckBox" name="keyLinksCheck">
+            <property name="text">
+             <string>Key links</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QCheckBox" name="httpLinksCheck">
+            <property name="text">
+             <string>Http links</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QCheckBox" name="markupCheck">
+            <property name="text">
+             <string>Markup (**bold**, `code`...)</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QCheckBox" name="colorsCheck">
+            <property name="text">
+             <string>Text colors</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="2">
+           <widget class="QCheckBox" name="emojiCheck">
+            <property name="text">
+             <string>Emoji</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QTabWidget" name="peopleTabs">
+       <property name="currentIndex">
+        <number>0</number>
+       </property>
+       <widget class="QWidget" name="inviteTab">
+        <attribute name="title">
+         <string>Invite</string>
+        </attribute>
+        <layout class="QVBoxLayout" name="inviteLayout">
+         <item>
+          <widget class="QLabel" name="inviteHintLabel">
+           <property name="text">
+            <string>Select the identities you want to invite.</string>
+           </property>
+           <property name="wordWrap">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="FriendSelectionWidget" name="inviteWidget" native="true"/>
+         </item>
+        </layout>
+       </widget>
+       <widget class="QWidget" name="moderatorsTab">
+        <attribute name="title">
+         <string>Add Moderators</string>
+        </attribute>
+        <layout class="QVBoxLayout" name="moderatorsLayout">
+         <item>
+          <widget class="QLabel" name="moderatorsHintLabel">
+           <property name="text">
+            <string>Moderators can kick, mute, voice, ban for up to a day, delete messages and change the topic. They are invited too.</string>
+           </property>
+           <property name="wordWrap">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="FriendSelectionWidget" name="moderatorWidget" native="true"/>
+         </item>
+        </layout>
+       </widget>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>GxsIdChooser</class>
+   <extends>QComboBox</extends>
+   <header>gui/gxs/GxsIdChooser.h</header>
+  </customwidget>
+  <customwidget>
+   <class>FriendSelectionWidget</class>
+   <extends>QWidget</extends>
+   <header>gui/common/FriendSelectionWidget.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <tabstops>
+  <tabstop>nameEdit</tabstop>
+  <tabstop>topicEdit</tabstop>
+  <tabstop>ownerChooser</tabstop>
+  <tabstop>visibilityCombo</tabstop>
+ </tabstops>
+ <resources>
+  <include location="BlueChat_images.qrc"/>
+ </resources>
+ <connections>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>rejected()</signal>
+   <receiver>CreateRoomDialog</receiver>
+   <slot>reject()</slot>
+  </connection>
+ </connections>
+</ui>

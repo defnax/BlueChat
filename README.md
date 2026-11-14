@@ -1,0 +1,38 @@
+# BlueChat – secure group chat for RetroShare
+
+Rooms work like RetroShare chat lobbies: no central server, room objects hop from friend to friend between the members, and a room keeps working while its owner is offline. On top of that:
+
+- **Encrypted rooms:** everything said is encrypted with a room key (ChaCha20-Poly1305). Friends that only relay can't read it. A new member gets the key from any online member, sealed for its GXS identity.
+- **Signed:** messages, presence and moderation commands are signed by their author identity. The room id is derived from the owner id and the owner signs the initial room state, so a room can't be forged.
+- **Decentralized moderation:** every member replays the signed commands (roles, bans, mutes, topic, modes, features) and checks the actor's role, so fake commands are ignored by everyone. A ban renews the room key, and the banned identity doesn't get the new one.
+- **Features:** owner/admin/moderator/voice, kick/ban/mute, editable name, topic and welcome, admin-chosen chat features (files, pictures, stickers, RS links, key links, http links, markup, colors, emoji), IRC modes (+m +t +i +k +l +p +r +L +I +c), slow mode, flood control, 99-color mIRC palette plus RGB (IRC codes, never HTML), markdown subset, spoilers, replies, typing indicator, message deletion, `bluechat://` room links, invites sealed for an identity, public rooms announced to friends, history synced from friends and kept in RetroShare's encrypted config.
+
+**Limit (same as lobbies):** to join, one of your friends must be in the room.
+
+## Build
+
+Requires the RetroShare sources (libretroshare and retroshare-gui), Qt 5 or Qt 6 and a C++17 compiler.
+
+**qmake** (from the RetroShare root):
+
+```
+cd plugins/BlueChat
+qmake BlueChat.pro CONFIG+=release
+make            # Windows/MSYS2: mingw32-make
+```
+
+The plugin library is written to `plugins/BlueChat/lib/`.
+
+**CMake**: the plugin is built with the other plugins (`-DRS_PLUGIN_BLUECHAT=ON`, default ON).
+
+**Core unit tests** (no Qt needed): `-DBLUECHAT_TESTS=ON`, then `ctest`.
+
+## Install
+
+Copy the library (`BlueChat.dll`, `libBlueChat.so` or `libBlueChat.dylib`) into RetroShare's plugin folder:
+
+- Windows: `%APPDATA%\RetroShare\extensions6\`
+- Linux: `~/.retroshare/extensions6/`
+- macOS: `~/Library/Application Support/RetroShare/extensions6/`
+
+Restart RetroShare, enable BlueChat under *Options → Plugins* and restart again. Type `/help` in a room to see the commands.

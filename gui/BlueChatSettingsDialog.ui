@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BlueChatSettingsDialog</class>
+ <widget class="QDialog" name="BlueChatSettingsDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>460</width>
+    <height>320</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>BlueChat settings</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <item>
+    <widget class="QGroupBox" name="identityGroup">
+     <property name="title">
+      <string>Identity</string>
+     </property>
+     <layout class="QFormLayout" name="identityLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="defaultIdLabel">
+        <property name="text">
+         <string>Default identity:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="GxsIdChooser" name="defaultIdChooser"/>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="privacyGroup">
+     <property name="title">
+      <string>Privacy</string>
+     </property>
+     <layout class="QVBoxLayout" name="privacyLayout">
+      <item>
+       <widget class="QCheckBox" name="keepHistoryCheck">
+        <property name="toolTip">
+         <string>History is stored in the RetroShare configuration, which is encrypted with your node key.</string>
+        </property>
+        <property name="text">
+         <string>Keep chat history between sessions (stored encrypted)</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="displayGroup">
+     <property name="title">
+      <string>Display</string>
+     </property>
+     <layout class="QVBoxLayout" name="displayLayout">
+      <item>
+       <widget class="QCheckBox" name="joinPartCheck">
+        <property name="text">
+         <string>Show join and leave messages</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="compactCheck">
+        <property name="text">
+         <string>Compact (IRC like) layout</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="formatBarCheck">
+        <property name="toolTip">
+         <string>Bold, italic, colors... Ctrl+B, Ctrl+I and Ctrl+U also work without the bar.</string>
+        </property>
+        <property name="text">
+         <string>Show the text formatting bar</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="alertCheck">
+        <property name="text">
+         <string>Flash the window when I am mentioned</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="stickersLayout">
+        <item>
+         <widget class="QLabel" name="stickersLabel">
+          <property name="text">
+           <string>Sticker packs folder</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="openStickersButton">
+          <property name="text">
+           <string>Open...</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="stickersSpacer">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>GxsIdChooser</class>
+   <extends>QComboBox</extends>
+   <header>gui/gxs/GxsIdChooser.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>rejected()</signal>
+   <receiver>BlueChatSettingsDialog</receiver>
+   <slot>reject()</slot>
+  </connection>
+ </connections>
+</ui>

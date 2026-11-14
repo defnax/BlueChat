@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RoomSettingsDialog</class>
+ <widget class="QDialog" name="RoomSettingsDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>640</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Administrate room</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   <item>
+    <widget class="QTabWidget" name="tabs">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="generalTab">
+      <attribute name="title">
+       <string>General</string>
+      </attribute>
+      <layout class="QFormLayout" name="generalLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="nameLabel">
+         <property name="text">
+          <string>Room name:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="nameEdit">
+         <property name="maxLength">
+          <number>64</number>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="topicLabel">
+         <property name="text">
+          <string>Topic:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="topicEdit">
+         <property name="maxLength">
+          <number>512</number>
+         </property>
+         <property name="placeholderText">
+          <string>Markup and colors are allowed when the room features allow them</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="welcomeLabel">
+         <property name="text">
+          <string>Welcome message:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QLineEdit" name="welcomeEdit">
+         <property name="maxLength">
+          <number>1000</number>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0">
+        <widget class="QLabel" name="linkLabel">
+         <property name="text">
+          <string>Room link:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QLineEdit" name="linkEdit">
+         <property name="readOnly">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="0" colspan="2">
+        <widget class="QLabel" name="roleInfoLabel">
+         <property name="text">
+          <string/>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="featuresTab">
+      <attribute name="title">
+       <string>Features</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="featuresLayout">
+       <item>
+        <widget class="QLabel" name="featuresHint">
+         <property name="text">
+          <string>Choose what members are allowed to post. The host enforces it.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="filesCheck">
+         <property name="text">
+          <string>File attachments</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="picturesCheck">
+         <property name="text">
+          <string>Picture attachments</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="stickersCheck">
+         <property name="text">
+          <string>Stickers</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="rsLinksCheck">
+         <property name="text">
+          <string>RetroShare links</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="keyLinksCheck">
+         <property name="text">
+          <string>Key links (certificates, identities)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="httpLinksCheck">
+         <property name="text">
+          <string>Http links</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="markupCheck">
+         <property name="text">
+          <string>Markup (**bold**, *italic*, `code`, ||spoiler||)</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="colorsCheck">
+         <property name="text">
+          <string>Text colors</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QCheckBox" name="emojiCheck">
+         <property name="text">
+          <string>Emoji</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="featuresSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="modesTab">
+      <attribute name="title">
+       <string>Modes</string>
+      </attribute>
+      <layout class="QGridLayout" name="modesLayout">
+       <item row="0" column="0">
+        <widget class="QCheckBox" name="topicLockCheck">
+         <property name="text">
+          <string>Only moderators change the topic (+t)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QCheckBox" name="moderatedCheck">
+         <property name="text">
+          <string>Moderated: only voiced members talk (+m)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QCheckBox" name="inviteOnlyCheck">
+         <property name="text">
+          <string>Invite only (+i)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QCheckBox" name="membersInviteCheck">
+         <property name="text">
+          <string>Members may invite (+I)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QCheckBox" name="listedCheck">
+         <property name="text">
+          <string>Announce the room to friends (+L)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QCheckBox" name="pgpCheck">
+         <property name="text">
+          <string>Require PGP-signed identities (+p)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0">
+        <widget class="QCheckBox" name="reputationCheck">
+         <property name="text">
+          <string>Refuse negative reputation (+r)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QCheckBox" name="noColorsCheck">
+         <property name="text">
+          <string>Strip colors, no color codes allowed (+c)</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="0">
+        <widget class="QLabel" name="limitLabel">
+         <property name="text">
+          <string>User limit (+l):</string>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <widget class="QSpinBox" name="limitSpin">
+         <property name="specialValueText">
+          <string>none</string>
+         </property>
+         <property name="maximum">
+          <number>10000</number>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <widget class="QLabel" name="slowLabel">
+         <property name="text">
+          <string>Slow mode:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="1">
+        <widget class="QSpinBox" name="slowSpin">
+         <property name="specialValueText">
+          <string>off</string>
+         </property>
+         <property name="suffix">
+          <string> s</string>
+         </property>
+         <property name="maximum">
+          <number>3600</number>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="0">
+        <widget class="QLabel" name="passwordLabel">
+         <property name="text">
+          <string>Password (+k):</string>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="1">
+        <layout class="QHBoxLayout" name="passwordLayout">
+         <item>
+          <widget class="QLineEdit" name="passwordEdit">
+           <property name="echoMode">
+            <enum>QLineEdit::Password</enum>
+           </property>
+           <property name="placeholderText">
+            <string>New password</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="setPasswordButton">
+           <property name="text">
+            <string>Set</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="clearPasswordButton">
+           <property name="text">
+            <string>Remove</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item row="7" column="0">
+        <spacer name="modesSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="rolesTab">
+      <attribute name="title">
+       <string>Roles</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="rolesLayout">
+       <item>
+        <widget class="QLabel" name="rolesHint">
+         <property name="text">
+          <string>Owner (~) has every right. Admins (&amp;) manage name, features, modes, permanent bans and moderators. Moderators (@) kick, mute, voice, ban up to a day, delete messages and set a locked topic. Voice (+) may talk in moderated rooms.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTreeWidget" name="rolesTree">
+         <property name="rootIsDecorated">
+          <bool>false</bool>
+         </property>
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <column>
+          <property name="text">
+           <string>Identity</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Role</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="rolesButtons">
+         <item>
+          <widget class="QPushButton" name="addRoleButton">
+           <property name="toolTip">
+            <string>Give a role to identities that have none yet</string>
+           </property>
+           <property name="text">
+            <string>Add...</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="promoteButton">
+           <property name="text">
+            <string>Make moderator</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="adminButton">
+           <property name="text">
+            <string>Make admin</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="removeRoleButton">
+           <property name="text">
+            <string>Remove role</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="rolesSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="bansTab">
+      <attribute name="title">
+       <string>Bans</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="bansLayout">
+       <item>
+        <widget class="QTreeWidget" name="bansTree">
+         <property name="rootIsDecorated">
+          <bool>false</bool>
+         </property>
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <column>
+          <property name="text">
+           <string>Identity</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Banned by</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Reason</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Expires</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="bansButtons">
+         <item>
+          <widget class="QPushButton" name="unbanButton">
+           <property name="text">
+            <string>Unban</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="bansSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="invitedTab">
+      <attribute name="title">
+       <string>Invited</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="invitedLayout">
+       <item>
+        <widget class="QLabel" name="invitedHint">
+         <property name="text">
+          <string>Identities allowed to join an invite only (+i) room.</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QListWidget" name="invitedList"/>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="invitedButtons">
+         <item>
+          <widget class="QPushButton" name="uninviteButton">
+           <property name="text">
+            <string>Remove</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="invitedSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Apply|QDialogButtonBox::Close|QDialogButtonBox::Ok</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>rejected()</signal>
+   <receiver>RoomSettingsDialog</receiver>
+   <slot>reject()</slot>
+  </connection>
+ </connections>
+</ui>

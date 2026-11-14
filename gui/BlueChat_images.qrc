@@ -1,0 +1,39 @@
+<!DOCTYPE RCC><RCC version="1.0">
+ <qresource prefix="/bluechat">
+  <file>images/add.svg</file>
+  <file>images/admin.svg</file>
+  <file>images/attach.svg</file>
+  <file>images/ban.svg</file>
+  <file>images/bluechat-big.svg</file>
+  <file>images/bluechat-notify.svg</file>
+  <file>images/bluechat-white.svg</file>
+  <file>images/bluechat.svg</file>
+  <file>images/chat.svg</file>
+  <file>images/clear.svg</file>
+  <file>images/color.svg</file>
+  <file>images/emoji.svg</file>
+  <file>images/highlight.svg</file>
+  <file>images/invite.svg</file>
+  <file>images/join.svg</file>
+  <file>images/kick.svg</file>
+  <file>images/leave.svg</file>
+  <file>images/link.svg</file>
+  <file>images/members.svg</file>
+  <file>images/more.svg</file>
+  <file>images/picture.svg</file>
+  <file>images/send.svg</file>
+  <file>images/settings.svg</file>
+  <file>stickers/01-hello.svg</file>
+  <file>stickers/02-lol.svg</file>
+  <file>stickers/03-sad.svg</file>
+  <file>stickers/04-wow.svg</file>
+  <file>stickers/05-cool.svg</file>
+  <file>stickers/06-love.svg</file>
+  <file>stickers/07-heart.svg</file>
+  <file>stickers/08-thumbs-up.svg</file>
+  <file>stickers/09-party.svg</file>
+  <file>stickers/10-coffee.svg</file>
+  <file>stickers/11-fire.svg</file>
+  <file>stickers/12-ok.svg</file>
+ </qresource>
+</RCC>

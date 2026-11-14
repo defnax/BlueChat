@@ -1,0 +1,8 @@
+build/
+temp/
+lib/
+debug/
+release/
+Makefile*
+object_script.*
+*.o
