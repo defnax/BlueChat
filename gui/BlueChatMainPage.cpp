@@ -38,10 +38,14 @@
 #include <QLocale>
 #include <QMenu>
 #include <QMessageBox>
+#include <QFontInfo>
+#include <QFontMetrics>
 #include <QPainter>
 #include <QPainterPath>
 #include <QScrollBar>
 #include <QShowEvent>
+#include <QKeyEvent>
+#include <QWheelEvent>
 #include <QTextBlock>
 #include <QTextCursor>
 #include <QTextDocument>
@@ -145,6 +149,8 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 	ui->replyFrame->hide();
 	ui->chatBrowser->document()->setDocumentMargin(8);
 	ui->chatBrowser->viewport()->installEventFilter(this);
+	ui->chatBrowser->installEventFilter(this);
+	applyChatFont(BlueChatSettings::chatFontSize());
 	ui->previewIdChooser->loadIds(IDCHOOSER_ID_REQUIRED, RsGxsId());
 
 	mRerenderTimer = new QTimer(this);
@@ -321,8 +327,62 @@ void BlueChatMainPage::showEvent(QShowEvent *e)
 	}
 }
 
+static double defaultChatFontSize()
+{
+	const QFont app = QApplication::font();
+	const double pt = app.pointSizeF() > 0 ? app.pointSizeF() : 9.0;
+	return qRound(pt * 1.2 * 2) / 2.0;   // 1.2 x the window font, in half points
+}
+
+void BlueChatMainPage::applyChatFont(double pt)
+{
+	if (pt <= 0) pt = defaultChatFontSize();
+	pt = qBound(6.0, pt, 48.0);
+	QFont f = ui->chatBrowser->font();
+	if (qFuzzyCompare(f.pointSizeF(), pt)) return;
+	f.setPointSizeF(pt);
+	ui->chatBrowser->setFont(f);
+	ui->chatBrowser->document()->setDefaultFont(f);
+	renderRoom(true);   // emoji size and the time column depend on the font
+}
+
 bool BlueChatMainPage::eventFilter(QObject *obj, QEvent *ev)
 {
+	// Ctrl + mouse wheel zooms the chat, Ctrl+0 goes back to the default size.
+	// The size is saved, so it is kept after a restart.
+	if (obj == ui->chatBrowser->viewport() && ev->type() == QEvent::Wheel)
+	{
+		QWheelEvent *we = static_cast<QWheelEvent*>(ev);
+		if (we->modifiers() & Qt::ControlModifier)
+		{
+			const int delta = we->angleDelta().y();
+			if (delta != 0)
+			{
+				const double pt = ui->chatBrowser->font().pointSizeF() + (delta > 0 ? 1.0 : -1.0);
+				applyChatFont(pt);
+				BlueChatSettings::setChatFontSize(ui->chatBrowser->font().pointSizeF());
+			}
+			return true;
+		}
+	}
+	if (obj == ui->chatBrowser && ev->type() == QEvent::KeyPress)
+	{
+		QKeyEvent *ke = static_cast<QKeyEvent*>(ev);
+		if (ke->modifiers() & Qt::ControlModifier)
+		{
+			const double cur = ui->chatBrowser->font().pointSizeF();
+			double pt = -1;
+			if (ke->key() == Qt::Key_0) pt = 0;
+			else if (ke->key() == Qt::Key_Plus || ke->key() == Qt::Key_Equal) pt = cur + 1;
+			else if (ke->key() == Qt::Key_Minus) pt = cur - 1;
+			if (pt >= 0)
+			{
+				applyChatFont(pt);
+				BlueChatSettings::setChatFontSize(pt == 0 ? 0.0 : ui->chatBrowser->font().pointSizeF());
+				return true;
+			}
+		}
+	}
 	// Keep the view at the bottom when the browser is resized.
 	if (obj == ui->chatBrowser->viewport() && ev->type() == QEvent::Resize)
 	{
@@ -356,7 +416,9 @@ QIcon BlueChatMainPage::roomIcon(const QString &roomId, bool active) const
 	f.setPixelSize(30);
 	p.setFont(f);
 	p.setPen(c);
-	p.drawText(pm.rect(), Qt::AlignCenter, QStringLiteral("#"));
+	// "#" is narrower than the square icon: keep it at the right edge so the
+	// gap to the room name is small (the free space goes to the left).
+	p.drawText(pm.rect().adjusted(0, 0, -2, 0), Qt::AlignRight | Qt::AlignVCenter, QStringLiteral("#"));
 	return QIcon(pm);
 }
 
@@ -833,6 +895,75 @@ QImage BlueChatMainPage::avatarFor(const QString &id, const QString &nick)
 	return out;
 }
 
+/* Emoji are drawn at the text size by default, which looks tiny next to the
+ * other clients: wrap them in a bigger span. A message made only of a few
+ * emoji is shown "jumbo", like in other messengers. */
+static bool isEmojiBase(uint c)
+{
+	return (c >= 0x1F000 && c <= 0x1FAFF) || (c >= 0x2600 && c <= 0x27BF)
+	        || (c >= 0x2300 && c <= 0x23FF) || (c >= 0x2B00 && c <= 0x2BFF)
+	        || c == 0x00A9 || c == 0x00AE || c == 0x203C || c == 0x2049 || c == 0x2122
+	        || c == 0x2139 || (c >= 0x2194 && c <= 0x21AA) || c == 0x3030 || c == 0x303D;
+}
+
+static bool isEmojiJoiner(uint c)   // parts that stay with the previous emoji
+{
+	return c == 0x200D || c == 0xFE0F || c == 0xFE0E || c == 0x20E3
+	        || (c >= 0x1F3FB && c <= 0x1F3FF) || (c >= 0xE0020 && c <= 0xE007F);
+}
+
+static uint codePointAt(const QString &s, int i, int &len)
+{
+	const QChar c = s.at(i);
+	if (c.isHighSurrogate() && i + 1 < s.size() && s.at(i + 1).isLowSurrogate())
+	{
+		len = 2;
+		return QChar::surrogateToUcs4(c, s.at(i + 1));
+	}
+	len = 1;
+	return c.unicode();
+}
+
+// Number of emoji if the text is only emoji and spaces, 0 otherwise.
+static int emojiOnlyCount(const QString &text)
+{
+	int count = 0;
+	for (int i = 0; i < text.size();)
+	{
+		int len;
+		const uint c = codePointAt(text, i, len);
+		i += len;
+		if (QChar::isSpace(c) || isEmojiJoiner(c)) continue;
+		if (!isEmojiBase(c)) return 0;
+		// a ZWJ sequence counts as one emoji
+		if (!(i - len >= 1 && text.at(i - len - 1).unicode() == 0x200D)) ++count;
+	}
+	return count;
+}
+
+static QString enlargeEmoji(const QString &html, int px)
+{
+	QString out;
+	out.reserve(html.size() + 64);
+	const QString open = QString("<span style='font-size:%1px'>").arg(px);
+	bool inTag = false, inSpan = false;
+	for (int i = 0; i < html.size();)
+	{
+		int len;
+		const uint c = codePointAt(html, i, len);
+		const QString piece = html.mid(i, len);
+		i += len;
+		if (inTag) { out += piece; if (c == '>') inTag = false; continue; }
+		const bool emoji = isEmojiBase(c) || (inSpan && isEmojiJoiner(c));
+		if (emoji && !inSpan) { out += open; inSpan = true; }
+		else if (!emoji && inSpan) { out += "</span>"; inSpan = false; }
+		if (c == '<') inTag = true;
+		out += piece;
+	}
+	if (inSpan) out += "</span>";
+	return out;
+}
+
 QString BlueChatMainPage::renderText(const std::string &text, const QString &msgId, bool *mention)
 {
 	RenderOptions o;
@@ -846,7 +977,11 @@ QString BlueChatMainPage::renderText(const std::string &text, const QString &msg
 		RsIdentityDetails d;
 		if (rsIdentity->getIdDetails(mCurrentInfo.ownId, d)) o.ownNick = d.mNickname;
 	}
-	return qs(renderToHtml(text, o, mention));
+	const QString html = qs(renderToHtml(text, o, mention));
+	const int base = QFontInfo(ui->chatBrowser->font()).pixelSize();
+	const int n = emojiOnlyCount(qs(stripFormatting(text)));
+	const double scale = (n > 0 && n <= 8) ? 2.4 : 1.4;
+	return enlargeEmoji(html, qMax(16, int(base * scale)));
 }
 
 QString BlueChatMainPage::bodyHtml(const BlueChatMessage &m)
@@ -962,13 +1097,21 @@ QString BlueChatMainPage::messageHtml(const BlueChatMessage &m, const BlueChatMe
 	{
 		const QString nickHtml = QString("<a href='bcuser:%1' style='color:%2; text-decoration:none'><b>%3</b></a>")
 		        .arg(qs(c.authorId), color, esc(nick));
+		// Time column just as wide as "00:00": no gap before the nickname, and
+		// long text / pictures stay indented under the message. The time uses
+		// the text font size: a smaller font in its own cell sits higher than
+		// the nickname (cells are top aligned, Qt has no baseline alignment).
+		const QFontMetrics fm(ui->chatBrowser->font());
+		const QString timeTd = QString("<td width='%1' valign='top' style='white-space:nowrap'>"
+		                               "<a href='bcmsg:%2' style='color:gray; text-decoration:none'>%3</a></td>")
+		        .arg(fm.horizontalAdvance(QStringLiteral("00:00")) + fm.averageCharWidth()).arg(msgId, time);
 		if (blockBody)
-			return QString("<table width='100%' cellspacing='0' cellpadding='1'%1><tr><td width='44' valign='top'>%2</td>"
+			return QString("<table width='100%' cellspacing='0' cellpadding='1'%1><tr>%2"
 			               "<td valign='top'>%3 %4<br/>%5</td></tr></table>")
-			        .arg(rowStyle, timeLink, nickHtml, shield, body);
-		return QString("<table width='100%' cellspacing='0' cellpadding='1'%1><tr><td width='44' valign='top'>%2</td>"
+			        .arg(rowStyle, timeTd, nickHtml, shield, body);
+		return QString("<table width='100%' cellspacing='0' cellpadding='1'%1><tr>%2"
 		               "<td valign='top'>%3 %4 %5</td></tr></table>")
-		        .arg(rowStyle, timeLink, nickHtml, body, shield);
+		        .arg(rowStyle, timeTd, nickHtml, body, shield);
 	}
 
 	if (grouped)

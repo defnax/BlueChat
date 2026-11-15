@@ -119,6 +119,7 @@ private:
 	void updateHeader(const BlueChatRoomInfo &info);
 	void fillMembers(const BlueChatRoomInfo &info);
 	void renderRoom(bool keepScroll);
+	void applyChatFont(double pt);   // 0 = default size, saved for the next start
 	void appendMessage(const BlueChatMessage &m);
 	QString messageHtml(const BlueChatMessage &m, const BlueChatMessage *previous);
 	QString bodyHtml(const BlueChatMessage &m);

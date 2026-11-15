@@ -23,12 +23,39 @@
 #include "gui/AddRoleDialog.h"
 
 #include <QDateTime>
+#include <QFontMetrics>
+#include <QPainter>
+#include <QPainterPath>
 #include <initializer_list>
 #include <QLocale>
 #include <QMessageBox>
 #include <QPushButton>
 
 #include <retroshare/rsidentity.h>
+#include "gui/gxs/GxsIdDetails.h"
+
+// Round avatar of an identity, or its RetroShare identicon when it has none.
+static QIcon identityIcon(const std::string &id)
+{
+	QImage img;
+	RsIdentityDetails d;
+	if (rsIdentity && rsIdentity->getIdDetails(RsGxsId(id), d) && d.mAvatar.mSize > 0)
+		img.loadFromData(d.mAvatar.mData, int(d.mAvatar.mSize));
+	QPixmap src = img.isNull() ? GxsIdDetails::makeDefaultIcon(RsGxsId(id), GxsIdDetails::LARGE)
+	                           : QPixmap::fromImage(img);
+	QPixmap out(64, 64);
+	out.fill(Qt::transparent);
+	if (src.isNull()) return QIcon(out);
+	QPainter p(&out);
+	p.setRenderHint(QPainter::Antialiasing);
+	p.setRenderHint(QPainter::SmoothPixmapTransform);
+	QPainterPath clip;
+	clip.addEllipse(0, 0, 64, 64);
+	p.setClipPath(clip);
+	p.drawPixmap(QRect(0, 0, 64, 64), src.scaled(64, 64, Qt::KeepAspectRatioByExpanding, Qt::SmoothTransformation));
+	p.end();
+	return QIcon(out);
+}
 
 using namespace BlueChat;
 
@@ -105,11 +132,18 @@ void RoomSettingsDialog::load()
 	ui->slowSpin->setValue(int(s.slowMode));
 	ui->passwordLabel->setText(s.hasMode(MODE_KEY) ? tr("Password (+k, set):") : tr("Password (+k):"));
 
+	{
+		const int side = qMax(24, int(QFontMetrics(font()).height() * 1.6));
+		ui->rolesTree->setIconSize(QSize(side, side));
+		ui->bansTree->setIconSize(QSize(side, side));
+		ui->invitedList->setIconSize(QSize(side, side));
+	}
 	ui->rolesTree->clear();
 	for (const auto &r : s.roles)
 	{
 		QTreeWidgetItem *it = new QTreeWidgetItem(ui->rolesTree);
 		it->setText(0, nameOf(r.first));
+		it->setIcon(0, identityIcon(r.first));
 		it->setText(1, qs(roleName(r.second)));
 		it->setData(0, Qt::UserRole, qs(r.first));
 		it->setData(1, Qt::UserRole, int(r.second));
@@ -119,6 +153,7 @@ void RoomSettingsDialog::load()
 	{
 		QTreeWidgetItem *it = new QTreeWidgetItem(ui->bansTree);
 		it->setText(0, nameOf(b.first));
+		it->setIcon(0, identityIcon(b.first));
 		it->setText(1, nameOf(b.second.by));
 		it->setText(2, qs(b.second.reason));
 		it->setText(3, b.second.until ? QLocale().toString(QDateTime::fromSecsSinceEpoch(qint64(b.second.until)), QLocale::ShortFormat)
@@ -129,6 +164,7 @@ void RoomSettingsDialog::load()
 	for (const std::string &i : s.invited)
 	{
 		QListWidgetItem *it = new QListWidgetItem(nameOf(i), ui->invitedList);
+		it->setIcon(identityIcon(i));
 		it->setData(Qt::UserRole, qs(i));
 	}
 

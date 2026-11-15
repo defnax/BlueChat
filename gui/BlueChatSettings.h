@@ -35,6 +35,10 @@ public:
 	static void setShowFormatBar(bool on);
 	static QStringList recentEmoji();
 	static void addRecentEmoji(const QString &emoji);
+	// Chat text size in points, changed with Ctrl+mouse wheel. 0 = default
+	// (1.2 x the RetroShare window font).
+	static double chatFontSize();
+	static void setChatFontSize(double pt);
 	static bool alertOnMention();
 	static void setAlertOnMention(bool on);
 

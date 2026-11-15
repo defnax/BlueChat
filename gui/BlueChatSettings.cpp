@@ -70,3 +70,6 @@ void BlueChatSettings::addRecentEmoji(const QString &emoji)
 
 bool BlueChatSettings::alertOnMention() { return value("alertOnMention", true).toBool(); }
 void BlueChatSettings::setAlertOnMention(bool on) { setValue("alertOnMention", on); }
+
+double BlueChatSettings::chatFontSize() { return value("chatFontSize", 0.0).toDouble(); }
+void BlueChatSettings::setChatFontSize(double pt) { setValue("chatFontSize", pt); }
