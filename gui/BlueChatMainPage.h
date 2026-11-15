@@ -59,6 +59,7 @@ signals:
 
 protected:
 	void showEvent(QShowEvent *e) override;
+	void hideEvent(QHideEvent *e) override;
 	bool eventFilter(QObject *obj, QEvent *ev) override;
 
 private slots:
@@ -108,8 +109,12 @@ private:
 	struct GifAnim { QByteArray data; QBuffer *buffer = nullptr; QMovie *movie = nullptr; QUrl url; QSize size; };
 	void startGif(const QString &msgId, const QByteArray &data, const QUrl &url, const QSize &size);
 	void clearGifs();
+	void scheduleGifPlayback();
+	void updateGifPlayback();   // plays only visible GIFs, at most MAX_PLAYING_GIFS
 	QHash<QString, GifAnim*> mGifs;
 	QStringList mGifOrder;
+	QTimer *mGifTimer = nullptr;
+	QObject *mWatchedWindow = nullptr;
 
 	struct PendingFile { QString roomId; QString path; QString name; qint64 started = 0; };
 

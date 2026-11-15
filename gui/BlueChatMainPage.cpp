@@ -44,6 +44,8 @@
 #include <QPainterPath>
 #include <QScrollBar>
 #include <QShowEvent>
+#include <QHideEvent>
+#include <QTextImageFormat>
 #include <QKeyEvent>
 #include <QWheelEvent>
 #include <QTextBlock>
@@ -150,6 +152,11 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 	ui->chatBrowser->document()->setDocumentMargin(8);
 	ui->chatBrowser->viewport()->installEventFilter(this);
 	ui->chatBrowser->installEventFilter(this);
+	mGifTimer = new QTimer(this);
+	mGifTimer->setSingleShot(true);
+	mGifTimer->setInterval(80);
+	connect(mGifTimer, &QTimer::timeout, this, &BlueChatMainPage::updateGifPlayback);
+	connect(ui->chatBrowser->verticalScrollBar(), &QScrollBar::valueChanged, this, &BlueChatMainPage::scheduleGifPlayback);
 	applyChatFont(BlueChatSettings::chatFontSize());
 	ui->previewIdChooser->loadIds(IDCHOOSER_ID_REQUIRED, RsGxsId());
 
@@ -267,11 +274,13 @@ BlueChatMainPage::~BlueChatMainPage()
 
 // QTextBrowser only shows the first frame of a GIF: play it with a QMovie and
 // replace the image resource on every frame.
+static const int MAX_LOADED_GIFS  = 40;  // movies kept (only the GIF bytes, no frames)
+static const int MAX_PLAYING_GIFS = 8;   // animations running at the same time
+
 void BlueChatMainPage::startGif(const QString &msgId, const QByteArray &data, const QUrl &url, const QSize &size)
 {
 	if (mGifs.contains(msgId)) return;
-	// Keep CPU use low: only the most recent animations play.
-	if (mGifs.size() >= 20)
+	if (mGifs.size() >= MAX_LOADED_GIFS)
 	{
 		GifAnim *oldest = mGifs.take(mGifOrder.takeFirst());
 		if (oldest) { oldest->movie->stop(); delete oldest->movie; delete oldest->buffer; delete oldest; }
@@ -281,7 +290,9 @@ void BlueChatMainPage::startGif(const QString &msgId, const QByteArray &data, co
 	g->buffer = new QBuffer(&g->data);
 	g->buffer->open(QIODevice::ReadOnly);
 	g->movie = new QMovie(g->buffer, QByteArray("gif"));
-	g->movie->setCacheMode(QMovie::CacheAll);
+	// No frame cache: frames are decoded one at a time, straight at display size.
+	g->movie->setCacheMode(QMovie::CacheNone);
+	g->movie->setScaledSize(size);
 	g->url = url;
 	g->size = size;
 	if (!g->movie->isValid() || g->movie->frameCount() == 1)
@@ -290,13 +301,12 @@ void BlueChatMainPage::startGif(const QString &msgId, const QByteArray &data, co
 		return;
 	}
 	connect(g->movie, &QMovie::frameChanged, this, [this, g](int) {
-		const QImage frame = g->movie->currentImage().scaled(g->size, Qt::KeepAspectRatio, Qt::SmoothTransformation);
-		ui->chatBrowser->document()->addResource(QTextDocument::ImageResource, g->url, QVariant(frame));
+		ui->chatBrowser->document()->addResource(QTextDocument::ImageResource, g->url, QVariant(g->movie->currentImage()));
 		ui->chatBrowser->viewport()->update();
 	});
 	mGifs.insert(msgId, g);
 	mGifOrder << msgId;
-	g->movie->start();
+	scheduleGifPlayback();   // started by updateGifPlayback() if visible
 }
 
 void BlueChatMainPage::clearGifs()
@@ -312,14 +322,82 @@ void BlueChatMainPage::clearGifs()
 	mGifOrder.clear();
 }
 
+void BlueChatMainPage::scheduleGifPlayback()
+{
+	if (mGifTimer && !mGifTimer->isActive()) mGifTimer->start();
+}
+
+void BlueChatMainPage::updateGifPlayback()
+{
+	if (mGifs.isEmpty()) return;
+	const bool pageShown = isVisible() && !window()->isMinimized();
+
+	// Which GIF images are inside the visible part of the chat?
+	QSet<QString> visible;
+	if (pageShown)
+	{
+		QHash<QString, QString> byUrl;   // url -> msgId
+		for (auto it = mGifs.constBegin(); it != mGifs.constEnd(); ++it) byUrl.insert(it.value()->url.toString(), it.key());
+		const QRect view = ui->chatBrowser->viewport()->rect();
+		QTextDocument *doc = ui->chatBrowser->document();
+		for (QTextBlock b = doc->begin(); b.isValid(); b = b.next())
+		{
+			for (QTextBlock::iterator f = b.begin(); !f.atEnd(); ++f)
+			{
+				const QTextFragment frag = f.fragment();
+				if (!frag.isValid() || !frag.charFormat().isImageFormat()) continue;
+				const QTextImageFormat img = frag.charFormat().toImageFormat();
+				auto hit = byUrl.constFind(img.name());
+				if (hit == byUrl.constEnd()) continue;
+				QTextCursor c(doc);
+				c.setPosition(frag.position());
+				const QRect r = ui->chatBrowser->cursorRect(c);
+				const QRect imgRect(r.left(), r.bottom() - int(img.height()), int(img.width()), int(img.height()) + r.height());
+				if (imgRect.intersects(view)) visible.insert(hit.value());
+			}
+		}
+	}
+
+	// Newest visible ones play, the rest pause (keeping their current frame).
+	int playing = 0;
+	for (int i = mGifOrder.size() - 1; i >= 0; --i)
+	{
+		GifAnim *g = mGifs.value(mGifOrder.at(i));
+		if (!g) continue;
+		const bool play = visible.contains(mGifOrder.at(i)) && playing < MAX_PLAYING_GIFS;
+		if (play)
+		{
+			++playing;
+			if (g->movie->state() == QMovie::NotRunning) g->movie->start();
+			else if (g->movie->state() == QMovie::Paused) g->movie->setPaused(false);
+		}
+		else if (g->movie->state() == QMovie::Running)
+			g->movie->setPaused(true);
+	}
+}
+
 UserNotify *BlueChatMainPage::createUserNotify(QObject *parent)
 {
 	return new BlueChatUserNotify(this, parent);
 }
 
+void BlueChatMainPage::hideEvent(QHideEvent *e)
+{
+	MainPage::hideEvent(e);
+	updateGifPlayback();   // pauses everything
+}
+
 void BlueChatMainPage::showEvent(QShowEvent *e)
 {
 	MainPage::showEvent(e);
+	// Follow minimize / restore of the RetroShare window.
+	if (window() != mWatchedWindow)
+	{
+		if (mWatchedWindow) mWatchedWindow->removeEventFilter(this);
+		mWatchedWindow = window();
+		mWatchedWindow->installEventFilter(this);
+	}
+	scheduleGifPlayback();
 	if (!mCurrentRoom.isEmpty())
 	{
 		rsBlueChat->markRead(ss(mCurrentRoom));
@@ -348,6 +426,10 @@ void BlueChatMainPage::applyChatFont(double pt)
 
 bool BlueChatMainPage::eventFilter(QObject *obj, QEvent *ev)
 {
+	if (obj == mWatchedWindow && ev->type() == QEvent::WindowStateChange)
+		scheduleGifPlayback();
+	if (obj == ui->chatBrowser->viewport() && ev->type() == QEvent::Resize)
+		scheduleGifPlayback();
 	// Ctrl + mouse wheel zooms the chat, Ctrl+0 goes back to the default size.
 	// The size is saved, so it is kept after a restart.
 	if (obj == ui->chatBrowser->viewport() && ev->type() == QEvent::Wheel)
@@ -1150,6 +1232,7 @@ void BlueChatMainPage::renderRoom(bool keepScroll)
 		prev = &m;
 	}
 	ui->chatBrowser->setHtml(html);
+	scheduleGifPlayback();
 	if (!msgs.empty())
 	{
 		mLastAuthor = qs(msgs.back().msg.authorId);
