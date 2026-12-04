@@ -15,6 +15,19 @@ greaterThan(QT_MAJOR_VERSION, 4) {
 	QT += widgets
 }
 QT += network
+############################ BlueChat own version ################################
+# Version numbers are in bluechat_version.h.in; the git commit is read here.
+BLUECHAT_GIT_REV = 0000000
+exists($$PWD/.git/HEAD) {
+	BLUECHAT_GIT_SHA = $$cat($$PWD/.git/HEAD)
+	contains(BLUECHAT_GIT_SHA, "ref:"): BLUECHAT_GIT_SHA = $$cat($$PWD/.git/$$last(BLUECHAT_GIT_SHA))
+	!isEmpty(BLUECHAT_GIT_SHA): BLUECHAT_GIT_REV = $$str_member($$BLUECHAT_GIT_SHA, 0, 6)
+	# re-run qmake on the next "make" after a commit, pull or checkout
+	QMAKE_INTERNAL_INCLUDED_FILES += $$PWD/.git/HEAD $$PWD/.git/logs/HEAD
+}
+QMAKE_SUBSTITUTES += bluechat_version.h.in
+INCLUDEPATH += $$OUT_PWD
+
 CONFIG += qt uic qrc resources c++17
 DESTDIR = lib
 TARGET = BlueChat

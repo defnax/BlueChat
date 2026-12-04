@@ -90,6 +90,24 @@ add_library(BlueChat MODULE
     ${BLUECHAT_RESOURCES}
 )
 
+# --- BlueChat own version (numbers in bluechat_version.h.in) -----------------
+set(BLUECHAT_GIT_REV 0000000)
+find_package(Git QUIET)
+if(GIT_FOUND AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD")
+    execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --short=7 HEAD
+                    WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
+                    OUTPUT_VARIABLE BLUECHAT_GIT_REV OUTPUT_STRIP_TRAILING_WHITESPACE)
+    # re-run CMake after a commit, pull or checkout
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
+                 "${CMAKE_CURRENT_SOURCE_DIR}/.git/HEAD" "${CMAKE_CURRENT_SOURCE_DIR}/.git/logs/HEAD")
+endif()
+# The template uses qmake's $$BLUECHAT_GIT_REV syntax
+file(READ "${CMAKE_CURRENT_SOURCE_DIR}/bluechat_version.h.in" BLUECHAT_VERSION_H)
+string(REPLACE "$$BLUECHAT_GIT_REV" "${BLUECHAT_GIT_REV}" BLUECHAT_VERSION_H "${BLUECHAT_VERSION_H}")
+file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/bluechat_version.h.tmp" "${BLUECHAT_VERSION_H}")
+configure_file("${CMAKE_CURRENT_BINARY_DIR}/bluechat_version.h.tmp"
+               "${CMAKE_CURRENT_BINARY_DIR}/bluechat_version.h" COPYONLY)
+
 set_target_properties(BlueChat PROPERTIES
     PREFIX "lib"
     LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/plugins"
@@ -154,6 +172,7 @@ target_compile_options(BlueChat PRIVATE
 
 target_include_directories(BlueChat PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}
+    ${CMAKE_CURRENT_BINARY_DIR}   # generated bluechat_version.h
     ${CMAKE_CURRENT_SOURCE_DIR}/services
     ${RS_SUPERPROJECT_ROOT}/libretroshare/src
     ${RS_SUPERPROJECT_ROOT}/retroshare-gui/src

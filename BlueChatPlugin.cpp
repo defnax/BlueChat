@@ -29,6 +29,7 @@
 
 #include "gxs/rsgixs.h"
 #include <retroshare/rsversion.h>
+#include "bluechat_version.h"   // generated from bluechat_version.h.in
 
 #include "gui/BlueChatMainPage.h"
 #include "gui/BlueChatNotify.h"
@@ -63,10 +64,13 @@ BlueChatPlugin::~BlueChatPlugin()
 
 void BlueChatPlugin::getPluginVersion(int &major, int &minor, int &build, int &svn_rev) const
 {
-	major = RS_MAJOR_VERSION;
-	minor = RS_MINOR_VERSION;
-	build = RS_MINI_VERSION;
-	svn_rev = abs(atoi(RS_EXTRA_VERSION));
+	// BlueChat's own version (bluechat_version.h.in); svn_rev is the first
+	// 7 hex digits of the git commit. RETROSHARE_PLUGIN_revision above stays
+	// the RetroShare one: it is the load compatibility check.
+	major = BLUECHAT_VERSION_MAJOR;
+	minor = BLUECHAT_VERSION_MINOR;
+	build = BLUECHAT_VERSION_BUILD;
+	svn_rev = BLUECHAT_GIT_REV_NUM;
 }
 
 void BlueChatPlugin::setPlugInHandler(RsPluginHandler *pgHandler)
@@ -148,7 +152,11 @@ QDialog *BlueChatPlugin::qt_about_page() const
 		        "<li>Every message is signed by its author</li>"
 		        "<li>Owner, admins, moderators and voice, IRC like modes and commands</li>"
 		        "<li>Editable name and topic, chat features chosen by the admins</li>"
-		        "<li>Colors without HTML, markup, emoji, stickers and pictures</li></ul>"));
+		        "<li>Colors without HTML, markup, emoji, stickers and pictures</li></ul>")
+		        + QObject::tr("<p>Version %1.%2.%3 (commit %4)</p>")
+		          .arg(BLUECHAT_VERSION_MAJOR).arg(BLUECHAT_VERSION_MINOR)
+		          .arg(BLUECHAT_VERSION_BUILD)
+		          .arg(BLUECHAT_GIT_REV_NUM, 7, 16, QChar('0')));
 		about->setStandardButtons(QMessageBox::Ok);
 	}
 	return about;

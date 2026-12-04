@@ -6,3 +6,6 @@ release/
 Makefile*
 object_script.*
 *.o
+
+# Generated from bluechat_version.h.in (in-source builds)
+bluechat_version.h
