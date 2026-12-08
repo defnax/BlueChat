@@ -35,7 +35,9 @@ QIcon BlueChatUserNotify::getIcon()
 
 QIcon BlueChatUserNotify::getMainIcon(bool hasNew)
 {
-	return QIcon(hasNew ? ":/bluechat/images/bluechat-notify.svg" : ":/bluechat/images/bluechat.svg");
+	// RetroShare puts this icon on the toolbar: use the 128 px SVGs, the
+	// 24 px bluechat.svg would stay small there.
+	return QIcon(hasNew ? ":/bluechat/images/bluechat-notify.svg" : ":/bluechat/images/bluechat-big.svg");
 }
 
 unsigned int BlueChatUserNotify::getNewCount()

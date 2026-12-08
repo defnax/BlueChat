@@ -127,7 +127,7 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 	ui->setupUi(this);
 
 	setPageName(tr("BlueChat"));
-	setIconPixmap(QIcon(":/bluechat/images/bluechat.svg"));
+	setIconPixmap(QIcon(":/bluechat/images/bluechat-big.svg"));
 
 	ui->mainSplitter->setStretchFactor(0, 0);
 	ui->mainSplitter->setStretchFactor(1, 1);

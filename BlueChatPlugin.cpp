@@ -122,6 +122,9 @@ MainPage *BlueChatPlugin::qt_page() const
 		ensureService();
 		Q_INIT_RESOURCE(BlueChat_images);
 		mPage = new BlueChatMainPage(nullptr, mNotify);
+		// The toolbar and the page list take the page's own icon: give it the
+		// multi-size one, otherwise RetroShare uses a small default size.
+		if (QIcon *icon = qt_icon()) mPage->setIconPixmap(*icon);
 	}
 	return mPage;
 }
@@ -131,7 +134,7 @@ QIcon *BlueChatPlugin::qt_icon() const
 	if (!mIcon)
 	{
 		Q_INIT_RESOURCE(BlueChat_images);
-		mIcon = new QIcon(":/bluechat/images/bluechat.svg");
+		mIcon = new QIcon(":/bluechat/images/bluechat-big.svg");
 	}
 	return mIcon;
 }
