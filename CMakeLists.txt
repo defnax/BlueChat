@@ -90,6 +90,44 @@ add_library(BlueChat MODULE
     ${BLUECHAT_RESOURCES}
 )
 
+# --- Translations (lang/BlueChat_<language>.ts) -------------------------------
+# lrelease makes the .qm files, they are built into the plugin under :/i18n.
+set(BLUECHAT_TS_FILES
+    lang/BlueChat_en.ts
+    lang/BlueChat_de.ts
+    lang/BlueChat_es.ts
+    lang/BlueChat_fr.ts
+    lang/BlueChat_hu.ts
+    lang/BlueChat_it.ts
+    lang/BlueChat_ru.ts
+)
+find_package(Qt${QT_VERSION_MAJOR} QUIET COMPONENTS LinguistTools)
+if(Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)
+    if(QT_VERSION_MAJOR EQUAL 6)
+        qt6_add_translation(BLUECHAT_QM_FILES ${BLUECHAT_TS_FILES})
+    else()
+        qt5_add_translation(BLUECHAT_QM_FILES ${BLUECHAT_TS_FILES})
+    endif()
+    set(BLUECHAT_LANG_QRC "${CMAKE_CURRENT_BINARY_DIR}/BlueChat_lang.qrc")
+    set(_qrc "<RCC>\n  <qresource prefix=\"/i18n\">\n")
+    foreach(_qm ${BLUECHAT_QM_FILES})
+        get_filename_component(_name "${_qm}" NAME)
+        string(APPEND _qrc "    <file>${_name}</file>\n")
+    endforeach()
+    string(APPEND _qrc "  </qresource>\n</RCC>\n")
+    file(WRITE "${BLUECHAT_LANG_QRC}.tmp" "${_qrc}")
+    configure_file("${BLUECHAT_LANG_QRC}.tmp" "${BLUECHAT_LANG_QRC}" COPYONLY)
+    set_source_files_properties("${BLUECHAT_LANG_QRC}" PROPERTIES SKIP_AUTORCC ON)
+    if(QT_VERSION_MAJOR EQUAL 6)
+        qt6_add_resources(BLUECHAT_LANG_RCC "${BLUECHAT_LANG_QRC}")
+    else()
+        qt5_add_resources(BLUECHAT_LANG_RCC "${BLUECHAT_LANG_QRC}")
+    endif()
+    target_sources(BlueChat PRIVATE ${BLUECHAT_QM_FILES} ${BLUECHAT_LANG_RCC})
+else()
+    message(STATUS "BlueChat: Qt LinguistTools not found, building without translations")
+endif()
+
 # --- BlueChat own version (numbers in bluechat_version.h.in) -----------------
 set(BLUECHAT_GIT_REV 0000000)
 find_package(Git QUIET)

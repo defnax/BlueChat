@@ -25,6 +25,7 @@
 #include <QApplication>
 #include <QIcon>
 #include <QMessageBox>
+#include <QStringList>
 #include <QTranslator>
 
 #include "gxs/rsgixs.h"
@@ -165,8 +166,25 @@ QDialog *BlueChatPlugin::qt_about_page() const
 	return about;
 }
 
-QTranslator *BlueChatPlugin::qt_translator(QApplication *, const QString &, const QString &) const
+QTranslator *BlueChatPlugin::qt_translator(QApplication *, const QString &languageCode, const QString &externalDir) const
 {
+	if (languageCode.isEmpty() || languageCode == "en") return nullptr;
+
+	// "de_DE" falls back to "de". A file in RetroShare's translation folder
+	// wins over the one built into the plugin (:/i18n, made by lrelease).
+	QStringList codes{languageCode};
+	const QString shortCode = languageCode.section('_', 0, 0);
+	if (shortCode != languageCode) codes << shortCode;
+
+	QTranslator *translator = new QTranslator();
+	for (const QString &code : codes)
+	{
+		const QString file = "BlueChat_" + code + ".qm";
+		if ((!externalDir.isEmpty() && translator->load(externalDir + "/" + file))
+		        || translator->load(":/i18n/" + file))
+			return translator;
+	}
+	delete translator;
 	return nullptr;
 }
 

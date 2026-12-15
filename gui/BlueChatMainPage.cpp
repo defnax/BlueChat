@@ -869,8 +869,8 @@ void BlueChatMainPage::updateComposerState(const BlueChatRoomInfo &info)
 	if (!connected) ui->composer->setPlaceholderText(tr("Not connected to the room"));
 	else if (why == ErrorCode::Muted) ui->composer->setPlaceholderText(tr("You are muted in this room"));
 	else if (why == ErrorCode::Moderated) ui->composer->setPlaceholderText(tr("The room is moderated (+m): only voiced members can talk"));
-	else ui->composer->setPlaceholderText(tr("Message #%1   (Enter sends, Shift+Enter new line, Tab completes nicknames, /help)")
-	                                      .arg(qs(info.state.name)));
+	else ui->composer->setPlaceholderText(tr("Message #%1   (Enter sends, Shift+Enter new line, Tab completes nicknames, %2)")
+	                                      .arg(qs(info.state.name), QStringLiteral("/help")));
 
 	const bool colors = info.state.hasFeature(FEAT_COLORS) && !info.state.hasMode(MODE_NO_COLORS);
 	ui->colorButton->setVisible(colors);
@@ -1550,7 +1550,7 @@ bool BlueChatMainPage::runCommand(const QString &line)
 	if (cmd == "invite")
 	{
 		if (args.isEmpty()) { inviteClicked(); return true; }
-		if (!isHexId(ss(args.at(0)), 32)) { showSystemNote(tr("Usage: /invite <identity id>"), true); return false; }
+		if (!isHexId(ss(args.at(0)), 32)) { showSystemNote(tr("Usage: %1").arg(QStringLiteral("/invite <identity id>")), true); return false; }
 		if (!rsBlueChat->inviteToRoom(ss(mCurrentRoom), RsGxsId(ss(args.at(0))), error)) { showSystemNote(qs(error), true); return false; }
 		showSystemNote(tr("Invitation sent."));
 		return true;
@@ -1590,12 +1590,14 @@ bool BlueChatMainPage::runCommand(const QString &line)
 	}
 	if (cmd == "help")
 	{
-		showSystemNote(tr("Commands: /me /notice /topic /name /welcome /kick /ban <nick> [10m|2h|1d|perm] [reason] /unban "
-		                  "/mute <nick> [time] /unmute /voice /devoice /op /deop /admin /mode [+-mtiprLIc] [+k pass] [+l n] "
-		                  "/slow <seconds|off> /invite <id> /whois /msg /clear /part /join <link>"));
+		// Commands are not translated: only the "Commands:" label is.
+		showSystemNote(tr("Commands: %1").arg(QStringLiteral(
+		        "/me /notice /topic /name /welcome /kick /ban <nick> [10m|2h|1d|perm] [reason] /unban "
+		        "/mute <nick> [time] /unmute /voice /devoice /op /deop /admin /mode [+-mtiprLIc] [+k pass] [+l n] "
+		        "/slow <seconds|off> /invite <id> /whois /msg /clear /part /join <link>")));
 		return true;
 	}
-	showSystemNote(tr("Unknown command /%1, try /help").arg(cmd), true);
+	showSystemNote(tr("Unknown command %1, try %2").arg("/" + cmd, QStringLiteral("/help")), true);
 	return false;
 }
 

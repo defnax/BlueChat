@@ -98,3 +98,17 @@ FORMS = gui/BlueChatMainPage.ui \
         gui/RoomSettingsDialog.ui
 
 RESOURCES = gui/BlueChat_images.qrc
+
+# Translations: lang/BlueChat_<language>.ts, edited with Qt Linguist.
+# lrelease runs at build time and the .qm files are built into the plugin
+# (":/i18n/BlueChat_<language>.qm"). Refresh the .ts files after changing
+# texts with: lupdate BlueChat.pro
+TRANSLATIONS += \
+            lang/BlueChat_en.ts \
+            lang/BlueChat_de.ts \
+            lang/BlueChat_es.ts \
+            lang/BlueChat_fr.ts \
+            lang/BlueChat_hu.ts \
+            lang/BlueChat_it.ts \
+            lang/BlueChat_ru.ts
+CONFIG += lrelease embed_translations

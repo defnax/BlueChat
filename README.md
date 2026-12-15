@@ -27,6 +27,13 @@ The plugin library is written to `plugins/BlueChat/lib/`.
 
 **Core unit tests** (no Qt needed): `-DBLUECHAT_TESTS=ON`, then `ctest`.
 
+## Translations
+
+Texts are in `lang/BlueChat_<language>.ts`. Open one in Qt Linguist, translate, and rebuild: lrelease runs during the build and the translations are built into the plugin. BlueChat then follows the language chosen in RetroShare.
+
+- After changing texts in the code or the `.ui` files: `lupdate BlueChat.pro` refreshes the `.ts` files.
+- New language: add `lang/BlueChat_<code>.ts` to `TRANSLATIONS` in `BlueChat.pro` and to `BLUECHAT_TS_FILES` in `CMakeLists.txt`, then run `lupdate`.
+
 ## Install
 
 Copy the library (`BlueChat.dll`, `libBlueChat.so` or `libBlueChat.dylib`) into RetroShare's plugin folder:
