@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "gui/BlueChatMainPage.h"
+#include "gui/BlueChatCoreText.h"
 #include "ui_BlueChatMainPage.h"
 
 #include <QApplication>
@@ -561,7 +562,7 @@ void BlueChatMainPage::fillRoomTree()
 		it->setData(0, ROLE_ID, qs(r.roomId));
 		QString tip = QString("<b>%1</b><br/>%2<br/>%3").arg(esc(name),
 		        esc(qs(stripFormatting(r.state.topic))).left(200),
-		        r.hosted ? tr("You own this room") : esc(qs(r.statusText)));
+		        r.hosted ? tr("You own this room") : esc(BlueChatCore::text(r.statusText)));
 		it->setToolTip(0, tip);
 		if (!active) it->setForeground(0, QBrush(QColor(140, 140, 140)));
 		if (r.mentions)
@@ -738,7 +739,7 @@ void BlueChatMainPage::showPreview(int kind, const QString &roomId)
 			ui->previewTitleLabel->setText(qs(p.name));
 			ui->previewTopicLabel->setText(esc(qs(p.topic)));
 			ui->previewInfoLabel->setText(tr("%1 members · modes %2 · features: %3 · host %4")
-			        .arg(p.members).arg(qs(modeString(p.modes))).arg(qs(describeFeatures(p.features))).arg(qs(p.hostId)));
+			        .arg(p.members).arg(qs(modeString(p.modes))).arg(BlueChatCore::features(p.features)).arg(qs(p.hostId)));
 			const RsGxsId def = rsBlueChat->defaultIdentity();
 			if (!def.isNull()) ui->previewIdChooser->setChosenId(def);
 			ui->previewPasswordEdit->setVisible(p.modes & MODE_KEY);
@@ -776,7 +777,7 @@ void BlueChatMainPage::previewJoin()
 		for (const PublicRoom &p : pub) if (qs(p.roomId) == roomId) host = RsGxsId(p.hostId);
 		ok = rsBlueChat->joinRoom(ss(roomId), host, own, ss(ui->previewPasswordEdit->text()), error);
 	}
-	if (!ok) { QMessageBox::warning(this, tr("BlueChat"), qs(error)); return; }
+	if (!ok) { QMessageBox::warning(this, tr("BlueChat"), BlueChatCore::text(error)); return; }
 	fillRoomTree();
 	showRoom(roomId);
 }
@@ -852,7 +853,7 @@ void BlueChatMainPage::updateHeader(const BlueChatRoomInfo &info)
 		ui->bannerFrame->hide();
 	else
 	{
-		ui->bannerLabel->setText(qs(info.statusText.empty() ? std::string("Connecting...") : info.statusText));
+		ui->bannerLabel->setText(BlueChatCore::text(info.statusText.empty() ? std::string("Connecting...") : info.statusText));
 		ui->bannerButton->setVisible(info.status != BlueChatRoomStatus::Connecting);
 		ui->bannerButton->setText(info.status == BlueChatRoomStatus::Removed || info.status == BlueChatRoomStatus::Rejected
 		                          ? tr("Try again") : tr("Reconnect"));
@@ -919,7 +920,7 @@ void BlueChatMainPage::fillMembers(const BlueChatRoomInfo &info)
 			it->setIcon(0, QIcon(QPixmap::fromImage(avatarFor(qs(m.id), nick))));
 			it->setData(0, ROLE_ID, qs(m.id));
 			it->setData(0, ROLE_HOST, nick);
-			it->setToolTip(0, tr("%1\n%2\nRole: %3%4").arg(nick, qs(m.id), qs(roleName(m.role)),
+			it->setToolTip(0, tr("%1\n%2\nRole: %3%4").arg(nick, qs(m.id), BlueChatCore::role(m.role),
 			                                               m.muted ? tr("\nMuted") : QString()));
 			it->setForeground(0, QBrush(m.muted ? QColor(150, 150, 150) : QColor(qs(nickColor(m.id, isDark())))));
 			// Readable nicknames: 20% bigger than the list font, bold for ourselves.
@@ -1140,7 +1141,7 @@ QString BlueChatMainPage::messageHtml(const BlueChatMessage &m, const BlueChatMe
 		        && (c.text.find(" joined the room") != std::string::npos || c.text.find(" left the room") != std::string::npos))
 			return QString();
 		return QString("<table width='100%' cellspacing='0' cellpadding='1'><tr><td align='center' style='color:gray; font-size:small'>"
-		               "%1 · %2</td></tr></table>").arg(esc(qs(c.text)), time);
+		               "%1 · %2</td></tr></table>").arg(esc(BlueChatCore::text(c.text)), time);
 	}
 
 	const QString nick = qs(c.authorNick.empty() ? c.authorId.substr(0, 8) : c.authorNick);
@@ -1432,7 +1433,7 @@ void BlueChatMainPage::sendCurrent()
 	std::string error;
 	if (!rsBlueChat->sendMessage(ss(mCurrentRoom), MsgKind::Text, ss(text), std::string(), std::string(), ss(mReplyTo), error))
 	{
-		showSystemNote(qs(error), true);
+		showSystemNote(BlueChatCore::text(error), true);
 		return;
 	}
 	mSentHistory << plain;
@@ -1476,7 +1477,7 @@ bool BlueChatMainPage::sendAdmin(AdminOp op, const QString &target, const QStrin
 	std::string error;
 	if (!rsBlueChat->sendAdmin(cmd, error))
 	{
-		showSystemNote(qs(error), true);
+		showSystemNote(BlueChatCore::text(error), true);
 		return false;
 	}
 	return true;
@@ -1507,13 +1508,13 @@ bool BlueChatMainPage::runCommand(const QString &line)
 	{
 		if (rest.isEmpty()) return false;
 		if (!rsBlueChat->sendMessage(ss(mCurrentRoom), MsgKind::Action, ss(rest), std::string(), std::string(), std::string(), error))
-		{ showSystemNote(qs(error), true); return false; }
+		{ showSystemNote(BlueChatCore::text(error), true); return false; }
 		return true;
 	}
 	if (cmd == "notice")
 	{
 		if (!rsBlueChat->sendMessage(ss(mCurrentRoom), MsgKind::Notice, ss(rest), std::string(), std::string(), std::string(), error))
-		{ showSystemNote(qs(error), true); return false; }
+		{ showSystemNote(BlueChatCore::text(error), true); return false; }
 		return true;
 	}
 	if (cmd == "topic")
@@ -1551,7 +1552,7 @@ bool BlueChatMainPage::runCommand(const QString &line)
 	{
 		if (args.isEmpty()) { inviteClicked(); return true; }
 		if (!isHexId(ss(args.at(0)), 32)) { showSystemNote(tr("Usage: %1").arg(QStringLiteral("/invite <identity id>")), true); return false; }
-		if (!rsBlueChat->inviteToRoom(ss(mCurrentRoom), RsGxsId(ss(args.at(0))), error)) { showSystemNote(qs(error), true); return false; }
+		if (!rsBlueChat->inviteToRoom(ss(mCurrentRoom), RsGxsId(ss(args.at(0))), error)) { showSystemNote(BlueChatCore::text(error), true); return false; }
 		showSystemNote(tr("Invitation sent."));
 		return true;
 	}
@@ -1784,7 +1785,7 @@ void BlueChatMainPage::showWhois(const QString &id)
 	}
 	for (const MemberInfo &m : mCurrentInfo.members)
 		if (qs(m.id) == id)
-			text += tr("\nRole: %1, in the room since %2").arg(qs(roleName(m.role)),
+			text += tr("\nRole: %1, in the room since %2").arg(BlueChatCore::role(m.role),
 			        QDateTime::fromSecsSinceEpoch(qint64(m.joined)).toString("HH:mm"));
 	showSystemNote(text);
 }
@@ -1885,7 +1886,7 @@ void BlueChatMainPage::sendRawImage(const QByteArray &data, const QString &mime,
 	std::string error;
 	if (!rsBlueChat->sendMessage(ss(mCurrentRoom), kind, kind == MsgKind::Sticker ? ss(name) : std::string(),
 	                             std::string(data.constData(), size_t(data.size())), ss(mime), ss(mReplyTo), error))
-		showSystemNote(qs(error), true);
+		showSystemNote(BlueChatCore::text(error), true);
 	else
 		cancelReply();
 }
@@ -2024,7 +2025,7 @@ void BlueChatMainPage::checkPendingFiles()
 			std::string error;
 			if (!rsBlueChat->sendMessage(ss(p.roomId), MsgKind::File, ss(link.toString()), std::string(), std::string(),
 			                             std::string(), error) && p.roomId == mCurrentRoom)
-				showSystemNote(qs(error), true);
+				showSystemNote(BlueChatCore::text(error), true);
 			mPendingFiles.removeAt(i);
 		}
 		else if (now > p.started + 600)

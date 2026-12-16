@@ -26,6 +26,7 @@ set(BLUECHAT_SOURCES
     services/p3BlueChat.cc
     gui/BlueChatComposer.cpp
     gui/BlueChatMainPage.cpp
+    gui/BlueChatCoreText.cpp
     gui/BlueChatSettings.cpp
     gui/BlueChatSettingsDialog.cpp
     gui/BlueChatUserNotify.cpp
@@ -51,6 +52,7 @@ set(BLUECHAT_HEADERS
     gui/BlueChatComposer.h
     gui/BlueChatMainPage.h
     gui/BlueChatNotify.h
+    gui/BlueChatCoreText.h
     gui/BlueChatSettings.h
     gui/BlueChatSettingsDialog.h
     gui/BlueChatUserNotify.h
@@ -93,13 +95,26 @@ add_library(BlueChat MODULE
 # --- Translations (lang/BlueChat_<language>.ts) -------------------------------
 # lrelease makes the .qm files, they are built into the plugin under :/i18n.
 set(BLUECHAT_TS_FILES
-    lang/BlueChat_en.ts
+    lang/BlueChat_ca_ES.ts
+    lang/BlueChat_cs.ts
+    lang/BlueChat_da.ts
     lang/BlueChat_de.ts
+    lang/BlueChat_el.ts
+    lang/BlueChat_en.ts
     lang/BlueChat_es.ts
+    lang/BlueChat_fi.ts
     lang/BlueChat_fr.ts
     lang/BlueChat_hu.ts
     lang/BlueChat_it.ts
+    lang/BlueChat_ja_JP.ts
+    lang/BlueChat_ko.ts
+    lang/BlueChat_nl.ts
+    lang/BlueChat_pl.ts
+    lang/BlueChat_pt_BR.ts
     lang/BlueChat_ru.ts
+    lang/BlueChat_sv.ts
+    lang/BlueChat_tr.ts
+    lang/BlueChat_zh_CN.ts
 )
 find_package(Qt${QT_VERSION_MAJOR} QUIET COMPONENTS LinguistTools)
 if(Qt${QT_VERSION_MAJOR}LinguistTools_FOUND)

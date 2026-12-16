@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "gui/RoomSettingsDialog.h"
+#include "gui/BlueChatCoreText.h"
 #include "ui_RoomSettingsDialog.h"
 #include "gui/AddRoleDialog.h"
 
@@ -108,7 +109,7 @@ void RoomSettingsDialog::load()
 	ui->topicEdit->setText(qs(s.topic));
 	ui->welcomeEdit->setText(qs(s.welcome));
 	ui->linkEdit->setText(qs(rsBlueChat->roomLink(s.roomId)));
-	ui->roleInfoLabel->setText(tr("Your role: %1").arg(qs(roleName(me))));
+	ui->roleInfoLabel->setText(tr("Your role: %1").arg(BlueChatCore::role(me)));
 
 	ui->filesCheck->setChecked(s.hasFeature(FEAT_FILES));
 	ui->picturesCheck->setChecked(s.hasFeature(FEAT_PICTURES));
@@ -144,7 +145,7 @@ void RoomSettingsDialog::load()
 		QTreeWidgetItem *it = new QTreeWidgetItem(ui->rolesTree);
 		it->setText(0, nameOf(r.first));
 		it->setIcon(0, identityIcon(r.first));
-		it->setText(1, qs(roleName(r.second)));
+		it->setText(1, BlueChatCore::role(r.second));
 		it->setData(0, Qt::UserRole, qs(r.first));
 		it->setData(1, Qt::UserRole, int(r.second));
 	}
@@ -229,7 +230,7 @@ bool RoomSettingsDialog::send(AdminOp op, const std::string &target, const std::
 	std::string error;
 	if (!rsBlueChat->sendAdmin(c, error))
 	{
-		QMessageBox::warning(this, windowTitle(), QString::fromStdString(error));
+		QMessageBox::warning(this, windowTitle(), BlueChatCore::text(error));
 		return false;
 	}
 	return true;
@@ -290,6 +291,6 @@ void RoomSettingsDialog::changeRole(Role role)
 	if (send(AdminOp::SetRole, it->data(0, Qt::UserRole).toString().toStdString(), std::string(), uint64_t(role)))
 	{
 		if (role == Role::Member) delete it;
-		else it->setText(1, qs(roleName(role)));
+		else it->setText(1, BlueChatCore::role(role));
 	}
 }

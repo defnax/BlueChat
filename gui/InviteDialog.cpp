@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "gui/InviteDialog.h"
+#include "gui/BlueChatCoreText.h"
 #include "ui_InviteDialog.h"
 
 #include <QMessageBox>
@@ -67,7 +68,7 @@ void InviteDialog::invite()
 	{
 		std::string error;
 		if (!rsBlueChat->inviteToRoom(mRoomId.toStdString(), id, error))
-			errors << QString::fromStdString(error);
+			errors << BlueChatCore::text(error);
 	}
 	if (!errors.isEmpty())
 		QMessageBox::warning(this, windowTitle(), errors.join("\n"));

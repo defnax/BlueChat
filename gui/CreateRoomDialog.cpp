@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "gui/CreateRoomDialog.h"
+#include "gui/BlueChatCoreText.h"
 #include "ui_CreateRoomDialog.h"
 
 #include <QMessageBox>
@@ -110,7 +111,7 @@ void CreateRoomDialog::create()
 	std::string roomId, error;
 	if (!rsBlueChat->createRoom(p, roomId, error))
 	{
-		QMessageBox::warning(this, windowTitle(), QString::fromStdString(error));
+		QMessageBox::warning(this, windowTitle(), BlueChatCore::text(error));
 		return;
 	}
 	if (rsBlueChat->defaultIdentity().isNull()) rsBlueChat->setDefaultIdentity(owner);

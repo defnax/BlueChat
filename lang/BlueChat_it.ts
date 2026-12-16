@@ -6,22 +6,22 @@
     <message>
         <location filename="../gui/AddRoleDialog.cpp" line="35"/>
         <source>Moderator (@)</source>
-        <translation type="unfinished">Moderatore (@)</translation>
+        <translation>Moderatore (@)</translation>
     </message>
     <message>
         <location filename="../gui/AddRoleDialog.cpp" line="36"/>
         <source>Admin (&amp;)</source>
-        <translation type="unfinished">Admin (&amp;)</translation>
+        <translation>Admin (&amp;)</translation>
     </message>
     <message>
         <location filename="../gui/AddRoleDialog.cpp" line="37"/>
         <source>Voice (+)</source>
-        <translation type="unfinished"></translation>
+        <translation>Voce (+)</translation>
     </message>
     <message>
         <location filename="../gui/AddRoleDialog.cpp" line="42"/>
         <source>Add</source>
-        <translation type="unfinished"></translation>
+        <translation>Aggiungi</translation>
     </message>
     <message>
         <location filename="../gui/AddRoleDialog.cpp" line="67"/>
@@ -59,7 +59,7 @@
     <message>
         <location filename="../gui/BlueChatComposer.cpp" line="43"/>
         <source>Write a message...  (Enter to send, Shift+Enter for a new line, Tab completes nicknames)</source>
-        <translation type="unfinished"></translation>
+        <translation>Scrivi un messaggio...  (Invio per inviare, Maiusc+Invio per una nuova riga, Tab completa i nickname)</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatComposer.cpp" line="369"/>
@@ -73,222 +73,636 @@
     </message>
 </context>
 <context>
+    <name>BlueChatCore</name>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="33"/>
+        <source>Owner</source>
+        <translation>Proprietario</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="34"/>
+        <source>Admin</source>
+        <translation>Admin</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="35"/>
+        <source>Moderator</source>
+        <translation>Moderatore</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="36"/>
+        <source>Voice</source>
+        <translation>Voce</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="39"/>
+        <source>Member</source>
+        <translation>Membro</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="45"/>
+        <source>files</source>
+        <translation>file</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="46"/>
+        <source>pictures</source>
+        <translation>immagini</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="47"/>
+        <source>RetroShare links</source>
+        <translation>link RetroShare</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="48"/>
+        <source>key links</source>
+        <translation>link di chiavi</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="49"/>
+        <source>http links</source>
+        <translation>link http</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="50"/>
+        <source>stickers</source>
+        <translation>sticker</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="51"/>
+        <source>markup</source>
+        <translation>markup</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="52"/>
+        <source>colors</source>
+        <translation>colori</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="53"/>
+        <source>emoji</source>
+        <translation>emoji</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="54"/>
+        <source>plain text only</source>
+        <translation>solo testo semplice</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="63"/>
+        <source>, </source>
+        <comment>list separator</comment>
+        <translation>, </translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="74"/>
+        <source>permanently</source>
+        <translation>per sempre</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="75"/>
+        <source>%1 d</source>
+        <comment>days</comment>
+        <translation>%1 g</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="76"/>
+        <source>%1 h</source>
+        <comment>hours</comment>
+        <translation>%1 h</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="77"/>
+        <source>%1 min</source>
+        <comment>minutes</comment>
+        <translation>%1 min</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="78"/>
+        <source>%1 s</source>
+        <comment>seconds</comment>
+        <translation>%1 s</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="96"/>
+        <source>a regular member</source>
+        <translation>un membro normale</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="107"/>
+        <source> (%1)</source>
+        <comment>reason</comment>
+        <translation> (%1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="124"/>
+        <source>Room created. It lives on the computers of its members and keeps working while you are offline.</source>
+        <translation>Stanza creata. Vive sui computer dei suoi membri e continua a funzionare mentre sei offline.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
+        <source>None of your online friends is in this room: your messages are delivered when one connects.</source>
+        <translation>Nessuno dei tuoi amici online è in questa stanza: i tuoi messaggi verranno consegnati quando uno si connette.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
+        <source>Waiting for a friend who is in this room to come online...</source>
+        <translation>In attesa che un amico presente in questa stanza si connetta...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
+        <source>Asking the members for the room key...</source>
+        <translation>Richiesta della chiave della stanza ai membri...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
+        <source>Waiting for the owner&apos;s identity key to check the room...</source>
+        <translation>In attesa della chiave d&apos;identità del proprietario per verificare la stanza...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
+        <source>Loading the room...</source>
+        <translation>Caricamento della stanza...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
+        <source>Connecting...</source>
+        <translation>Connessione...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
+        <source>Identity service not available</source>
+        <translation>Servizio identità non disponibile</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
+        <source>Could not serialise the signature</source>
+        <translation>Impossibile serializzare la firma</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
+        <source>You do not have the room key yet.</source>
+        <translation>Non hai ancora la chiave della stanza.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
+        <source>Encryption failed.</source>
+        <translation>Cifratura non riuscita.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
+        <source>The room state is not loaded yet.</source>
+        <translation>Lo stato della stanza non è ancora caricato.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
+        <source>Permission denied.</source>
+        <translation>Permesso negato.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
+        <source>Please give the room a name.</source>
+        <translation>Dai un nome alla stanza.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
+        <source>Please choose one of your identities as owner.</source>
+        <translation>Scegli una delle tue identità come proprietario.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
+        <source>Invalid room link.</source>
+        <translation>Link della stanza non valido.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
+        <source>Please choose one of your identities.</source>
+        <translation>Scegli una delle tue identità.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
+        <source>Unknown room.</source>
+        <translation>Stanza sconosciuta.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
+        <source>Not connected to the room yet.</source>
+        <translation>Non ancora connesso alla stanza.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
+        <source>You are muted in this room.</source>
+        <translation>Sei silenziato in questa stanza.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
+        <source>The room is moderated (+m): only voiced members can talk.</source>
+        <translation>La stanza è moderata (+m): possono parlare solo i membri con voce.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
+        <source>You may not talk in this room.</source>
+        <translation>Non puoi parlare in questa stanza.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
+        <source>Colors are disabled in this room (+c).</source>
+        <translation>I colori sono disattivati in questa stanza (+c).</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
+        <source>Only moderators can send notices.</source>
+        <translation>Solo i moderatori possono inviare avvisi.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
+        <source>Picture too big.</source>
+        <translation>Immagine troppo grande.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
+        <source>This invitation expired.</source>
+        <translation>Questo invito è scaduto.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
+        <source>Slow mode disabled</source>
+        <translation>Modalità lenta disattivata</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
+        <source>Invitation removed</source>
+        <translation>Invito rimosso</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
+        <source>Welcome message removed</source>
+        <translation>Messaggio di benvenuto rimosso</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
+        <source>Welcome message updated</source>
+        <translation>Messaggio di benvenuto aggiornato</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
+        <source>The room key was renewed</source>
+        <translation>La chiave della stanza è stata rinnovata</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
+        <source>A message was deleted</source>
+        <translation>Un messaggio è stato eliminato</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="197"/>
+        <source>%1 joined the room</source>
+        <translation>%1 è entrato nella stanza</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="198"/>
+        <source>%1 left the room</source>
+        <translation>%1 ha lasciato la stanza</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="199"/>
+        <source>%1 was kicked by %2</source>
+        <translation>%1 è stato espulso da %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="200"/>
+        <source>%1 was banned permanently by %2</source>
+        <translation>%1 è stato bannato per sempre da %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="201"/>
+        <source>%1 was banned for %2 by %3</source>
+        <translation>%1 è stato bannato per %2 da %3</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="202"/>
+        <source>%1 was unbanned by %2</source>
+        <translation>%1 è stato sbannato da %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="203"/>
+        <source>%1 cleared the topic</source>
+        <translation>%1 ha cancellato l&apos;argomento</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="204"/>
+        <source>%1 changed the topic to: %2</source>
+        <translation>%1 ha cambiato l&apos;argomento in: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="205"/>
+        <source>%1 renamed the room to %2</source>
+        <translation>%1 ha rinominato la stanza in %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="206"/>
+        <source>%1 sets mode %2</source>
+        <translation>%1 imposta la modalità %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="207"/>
+        <source>%1 changed the chat features: %2</source>
+        <translation>%1 ha cambiato le funzioni della chat: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
+        <source>%1 was muted for %2 by %3</source>
+        <translation>%1 è stato silenziato per %2 da %3</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
+        <source>%1 was muted by %2</source>
+        <translation>%1 è stato silenziato da %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
+        <source>%1 was unmuted by %2</source>
+        <translation>%2 ha tolto il silenzio a %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
+        <source>%1 made %2 a regular member</source>
+        <translation>%1 ha reso %2 un membro normale</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
+        <source>%1 made %2 %3</source>
+        <translation>%1 ha dato a %2 il ruolo %3</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
+        <source>The room was closed by %1</source>
+        <translation>La stanza è stata chiusa da %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
+        <source>You were banned by %1</source>
+        <translation>Sei stato bannato da %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
+        <source>You were banned by %1: %2</source>
+        <translation>Sei stato bannato da %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
+        <source>You were kicked by %1</source>
+        <translation>Sei stato espulso da %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
+        <source>You were kicked by %1: %2</source>
+        <translation>Sei stato espulso da %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
+        <source>Slow mode set to %1</source>
+        <translation>Modalità lenta impostata a %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
+        <source>Not allowed in this room: %1.</source>
+        <translation>Non consentito in questa stanza: %1.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
+        <source>Message too long (max %1 bytes).</source>
+        <translation>Messaggio troppo lungo (max %1 byte).</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
+        <source>Could not sign with your identity (error %1)</source>
+        <translation>Impossibile firmare con la tua identità (errore %1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
+        <source>%1 invited %2</source>
+        <translation>%1 ha invitato %2</translation>
+    </message>
+</context>
+<context>
     <name>BlueChatMainPage</name>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="553"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
         <source>MY ROOMS</source>
         <translation>LE MIE STANZE</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="553"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
         <source>ROOMS</source>
         <translation>STANZE</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="564"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="565"/>
         <source>You own this room</source>
         <translation>Sei il proprietario di questa stanza</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="590"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="591"/>
         <source>INVITATIONS</source>
         <translation>INVITI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="598"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="599"/>
         <source>Invited by %1</source>
         <translation>Invitato da %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="614"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="615"/>
         <source>DISCOVER (FROM FRIENDS)</source>
         <translation>SCOPRI (DAGLI AMICI)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="625"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="626"/>
         <source>%1 members, modes %2</source>
         <translation>%1 membri, modalità %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="660"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="661"/>
         <source>Create room...</source>
         <translation>Crea stanza...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="661"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="662"/>
         <source>Join with a link...</source>
         <translation>Entra con un link...</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="472"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="669"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="670"/>
         <source>Copy room link</source>
         <translation>Copia link della stanza</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="586"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="213"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="672"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="858"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="214"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
         <source>Reconnect</source>
         <translation>Riconnetti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="228"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
         <source>Close room for everybody</source>
         <translation>Chiudi la stanza per tutti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="228"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="694"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
         <source>Leave room</source>
         <translation>Esci dalla stanza</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="686"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
         <source>Close room</source>
         <translation>Chiudi stanza</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
         <source>Close &quot;%1&quot; for everybody? Members will be disconnected and the room will be deleted.</source>
         <translation>Chiudere «%1» per tutti? I membri verranno disconnessi e la stanza verrà eliminata.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="694"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
         <source>Leave &quot;%1&quot;?</source>
         <translation>Uscire da «%1»?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="718"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="719"/>
         <source>Invitation from %1</source>
         <translation>Invito da %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="721"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="722"/>
         <source>%1 members · modes %2 · host %3</source>
         <translation>%1 membri · modalità %2 · host %3</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="736"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="737"/>
         <source>Public room announced by a friend</source>
         <translation>Stanza pubblica annunciata da un amico</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="737"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="738"/>
         <source>Public room announced by a friend of a friend</source>
         <translation>Stanza pubblica annunciata da un amico di un amico</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="740"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="741"/>
         <source>%1 members · modes %2 · features: %3 · host %4</source>
         <translation>%1 membri · modalità %2 · funzioni: %3 · host %4</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="13"/>
         <location filename="../gui/BlueChatMainPage.ui" line="95"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="129"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="757"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="779"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="130"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="780"/>
         <source>BlueChat</source>
         <translation>BlueChat</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="757"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
         <source>Please choose one of your identities.</source>
         <translation>Scegli una delle tue identità.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="840"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="841"/>
         <source>No topic</source>
         <translation>Nessun argomento</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="844"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="845"/>
         <source>Set by %1 on %2</source>
         <translation>Impostato da %1 il %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="858"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
         <source>Try again</source>
         <translation>Riprova</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="869"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="870"/>
         <source>Not connected to the room</source>
         <translation>Non connesso alla stanza</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="870"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="871"/>
         <source>You are muted in this room</source>
         <translation>Sei silenziato in questa stanza</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="871"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="872"/>
         <source>The room is moderated (+m): only voiced members can talk</source>
         <translation>La stanza è moderata (+m): possono parlare solo i membri con voce</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="872"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Message #%1   (Enter sends, Shift+Enter new line, Tab completes nicknames, %2)</source>
         <translation>Messaggio a #%1   (Invio invia, Maiusc+Invio nuova riga, Tab completa i nickname, %2)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="256"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="883"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="257"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
         <source>Send a picture...</source>
         <translation>Invia un&apos;immagine...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="883"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
         <source>Send a picture (disabled in this room)</source>
         <translation>Invia un&apos;immagine (disattivato in questa stanza)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="257"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="885"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="258"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
         <source>Share a file...</source>
         <translation>Condividi un file...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="885"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
         <source>Share a file (disabled in this room)</source>
         <translation>Condividi un file (disattivato in questa stanza)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
         <source>Send a picture or share a file. You can also paste a picture with Ctrl+V.</source>
         <translation>Invia un&apos;immagine o condividi un file. Puoi anche incollare un&apos;immagine con Ctrl+V.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>OWNER</source>
         <translation>PROPRIETARIO</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>ADMINS</source>
         <translation>ADMIN</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>MODERATORS</source>
         <translation>MODERATORI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>VOICE</source>
         <translation>VOCE</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>MEMBERS</source>
         <translation>MEMBRI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="922"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="923"/>
         <source>%1
 %2
 Role: %3%4</source>
@@ -297,130 +711,130 @@ Role: %3%4</source>
 Ruolo: %3%4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="923"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="924"/>
         <source>
 Muted</source>
         <translation>
 Silenziato</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1074"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1075"/>
         <source>message deleted</source>
         <translation>messaggio eliminato</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1076"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1077"/>
         <source>Invalid signature: this message was not written by this identity and is hidden.</source>
         <translation>Firma non valida: questo messaggio non è stato scritto da questa identità ed è nascosto.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1086"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1087"/>
         <source>[picture]</source>
         <translation>[immagine]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1097"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1098"/>
         <source>[picture not available]</source>
         <translation>[immagine non disponibile]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1151"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1152"/>
         <source>Signature verified</source>
         <translation>Firma verificata</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1366"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1367"/>
         <source>%1 is typing...</source>
         <translation>%1 sta scrivendo...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1367"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1368"/>
         <source>%1 are typing...</source>
         <translation>%1 stanno scrivendo...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1368"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1369"/>
         <source>Several people are typing...</source>
         <translation>Più persone stanno scrivendo...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1494"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1495"/>
         <source>Usage: /%1 &lt;nick&gt;</source>
         <translation>Uso: /%1 &lt;nick&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1496"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1497"/>
         <source>Unknown or ambiguous nick: %1</source>
         <translation>Nick sconosciuto o ambiguo: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1521"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1522"/>
         <source>Topic: %1</source>
         <translation>Argomento: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1553"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1554"/>
         <source>Usage: %1</source>
         <translation>Uso: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1555"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1556"/>
         <source>Invitation sent.</source>
         <translation>Invito inviato.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1560"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1561"/>
         <source>Modes: %1</source>
         <translation>Modalità: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1569"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
         <source>Unknown mode. Modes: m (moderated) t (topic lock) i (invite only) p (PGP signed ids) r (no bad reputation) L (listed) I (members invite) c (no colors) k &lt;password&gt; l &lt;limit&gt;</source>
         <translation>Modalità sconosciuta. Modalità: m (moderata) t (argomento bloccato) i (solo su invito) p (ID firmati PGP) r (niente cattiva reputazione) L (in elenco) I (i membri invitano) c (niente colori) k &lt;password&gt; l &lt;limite&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1588"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1589"/>
         <source>Nicknames come from your identity. Create another identity in People to use another nickname.</source>
         <translation>I nickname vengono dalla tua identità. Crea un&apos;altra identità in Persone per usare un altro nickname.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1594"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1595"/>
         <source>Commands: %1</source>
         <translation>Comandi: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1600"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1601"/>
         <source>Unknown command %1, try %2</source>
         <translation>Comando sconosciuto %1, prova %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1636"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1672"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1673"/>
         <source>Reply</source>
         <translation>Rispondi</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1638"/>
         <source>Copy text</source>
         <translation>Copia testo</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1648"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
         <source>Delete message</source>
         <translation>Elimina messaggio</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1650"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1651"/>
         <source>Who is %1?</source>
         <translation>Chi è %1?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1659"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
         <source>Open link</source>
         <translation>Apri link</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1659"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
         <source>Open this link in your browser?
 
 %1</source>
@@ -429,118 +843,118 @@ Silenziato</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="221"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1675"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="222"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1676"/>
         <source>Clear my history</source>
         <translation>Cancella la mia cronologia</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="214"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="215"/>
         <source>Join automatically</source>
-        <translation type="unfinished"></translation>
+        <translation>Entra automaticamente</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="219"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="220"/>
         <source>Copy room ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Copia ID della stanza</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="222"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
         <source>Clear history</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancella cronologia</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="222"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
         <source>Remove the messages of this room from this computer?</source>
-        <translation type="unfinished"></translation>
+        <translation>Rimuovere i messaggi di questa stanza da questo computer?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1685"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
         <source>Replying to &lt;b&gt;%1&lt;/b&gt;: %2</source>
         <translation>Risposta a &lt;b&gt;%1&lt;/b&gt;: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1717"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1718"/>
         <source>Mention</source>
         <translation>Menziona</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1719"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1720"/>
         <source>Private chat (distant)</source>
         <translation>Chat privata (distante)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1720"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
         <source>Who is this?</source>
         <translation>Chi è?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1722"/>
         <source>Copy identity ID</source>
         <translation>Copia ID identità</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1726"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1727"/>
         <source>Role</source>
         <translation>Ruolo</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1733"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
         <source>Member</source>
         <translation>Membro</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1735"/>
         <source>Voice (+v)</source>
         <translation>Voce (+v)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1735"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1736"/>
         <source>Moderator (@)</source>
         <translation>Moderatore (@)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1736"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1737"/>
         <source>Admin (&amp;)</source>
         <translation>Admin (&amp;)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1739"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1740"/>
         <source>Unmute</source>
         <translation>Togli silenzio</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1741"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1742"/>
         <source>Mute...</source>
         <translation>Silenzia...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1742"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1743"/>
         <source>Kick...</source>
         <translation>Espelli...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1743"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1744"/>
         <source>Ban...</source>
         <translation>Banna...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1767"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
         <source>Private chat</source>
         <translation>Chat privata</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1767"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
         <source>Could not start a distant chat (error %1).</source>
         <translation>Impossibile avviare una chat distante (errore %1).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1776"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1777"/>
         <source>Identity %1</source>
         <translation>Identità %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1779"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1780"/>
         <source>%1 — %2
 %3
 Created: %4</source>
@@ -549,89 +963,89 @@ Created: %4</source>
 Creata: %4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1781"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
         <source>Signed by a PGP key (%1)</source>
         <translation>Firmata da una chiave PGP (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
         <source>Anonymous identity</source>
         <translation>Identità anonima</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1787"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
         <source>
 Role: %1, in the room since %2</source>
         <translation>
 Ruolo: %1, nella stanza da %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1837"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1838"/>
         <source>Room link copied to the clipboard. Anyone with it can ask to join%1.</source>
         <translation>Link della stanza copiato negli appunti. Chiunque lo abbia può chiedere di entrare%1.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1838"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1839"/>
         <source> (invited identities only: +i)</source>
         <translation> (solo identità invitate: +i)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1937"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1938"/>
         <source>The picture is too big.</source>
         <translation>L&apos;immagine è troppo grande.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1943"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1944"/>
         <source>Send a picture</source>
         <translation>Invia un&apos;immagine</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1944"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1945"/>
         <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
         <translation>Immagini (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1956"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1957"/>
         <source>Cannot read this picture.</source>
         <translation>Impossibile leggere questa immagine.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1962"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
         <source>Pictures are disabled in this room.</source>
         <translation>Le immagini sono disattivate in questa stanza.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
         <source>Send picture</source>
         <translation>Invia immagine</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
         <source>Send the pasted picture to the room?</source>
         <translation>Inviare l&apos;immagine incollata nella stanza?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1987"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1988"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1995"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1996"/>
         <source>Share a file with the room</source>
         <translation>Condividi un file con la stanza</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2001"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2002"/>
         <source>Could not share this file.</source>
         <translation>Impossibile condividere questo file.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2011"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Preparing %1 (hashing)... the link is sent when it is ready.</source>
         <translation>Preparazione di %1 (calcolo dell&apos;hash)... il link viene inviato quando è pronto.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2032"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2033"/>
         <source>Hashing %1 takes too long, giving up.</source>
         <translation>Il calcolo dell&apos;hash di %1 richiede troppo tempo, annullato.</translation>
     </message>
@@ -961,23 +1375,23 @@ Ruolo: %1, nella stanza da %2</translation>
     <message>
         <location filename="../gui/ColorPaletteDialog.cpp" line="36"/>
         <source>Background color</source>
-        <translation type="unfinished">Colore di sfondo</translation>
+        <translation>Colore di sfondo</translation>
     </message>
     <message>
         <location filename="../gui/ColorPaletteDialog.cpp" line="57"/>
         <source>Custom color</source>
-        <translation type="unfinished"></translation>
+        <translation>Colore personalizzato</translation>
     </message>
 </context>
 <context>
     <name>CreateRoomDialog</name>
     <message>
-        <location filename="../gui/CreateRoomDialog.cpp" line="36"/>
+        <location filename="../gui/CreateRoomDialog.cpp" line="37"/>
         <source>Create</source>
-        <translation type="unfinished"></translation>
+        <translation>Crea</translation>
     </message>
     <message>
-        <location filename="../gui/CreateRoomDialog.cpp" line="80"/>
+        <location filename="../gui/CreateRoomDialog.cpp" line="81"/>
         <source>Please choose an identity to own the room.</source>
         <translation>Scegli un&apos;identità proprietaria della stanza.</translation>
     </message>
@@ -1213,57 +1627,57 @@ Ruolo: %1, nella stanza da %2</translation>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="819"/>
         <source>Smileys &amp; Emotion</source>
-        <translation type="unfinished"></translation>
+        <translation>Faccine ed emozioni</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="820"/>
         <source>People &amp; Body</source>
-        <translation type="unfinished"></translation>
+        <translation>Persone e corpo</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="821"/>
         <source>Animals &amp; Nature</source>
-        <translation type="unfinished"></translation>
+        <translation>Animali e natura</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="822"/>
         <source>Food &amp; Drink</source>
-        <translation type="unfinished"></translation>
+        <translation>Cibo e bevande</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="823"/>
         <source>Activities</source>
-        <translation type="unfinished"></translation>
+        <translation>Attività</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="824"/>
         <source>Travel &amp; Places</source>
-        <translation type="unfinished"></translation>
+        <translation>Viaggi e luoghi</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="825"/>
         <source>Objects</source>
-        <translation type="unfinished"></translation>
+        <translation>Oggetti</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="826"/>
         <source>Symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>Simboli</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="827"/>
         <source>Stickers</source>
-        <translation type="unfinished">Sticker</translation>
+        <translation>Sticker</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="865"/>
         <source>BlueChat</source>
-        <translation type="unfinished">BlueChat</translation>
+        <translation>BlueChat</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="868"/>
         <source>My stickers</source>
-        <translation type="unfinished"></translation>
+        <translation>I miei sticker</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
@@ -1354,17 +1768,17 @@ Ruolo: %1, nella stanza da %2</translation>
 <context>
     <name>InviteDialog</name>
     <message>
-        <location filename="../gui/InviteDialog.cpp" line="34"/>
+        <location filename="../gui/InviteDialog.cpp" line="35"/>
         <source>Invite</source>
-        <translation type="unfinished">Invita</translation>
+        <translation>Invita</translation>
     </message>
     <message>
-        <location filename="../gui/InviteDialog.cpp" line="40"/>
+        <location filename="../gui/InviteDialog.cpp" line="41"/>
         <source>Invite to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Invita in %1</translation>
     </message>
     <message>
-        <location filename="../gui/InviteDialog.cpp" line="58"/>
+        <location filename="../gui/InviteDialog.cpp" line="59"/>
         <source>This is not a valid identity ID.</source>
         <translation>Questo non è un ID identità valido.</translation>
     </message>
@@ -1387,29 +1801,29 @@ Ruolo: %1, nella stanza da %2</translation>
 <context>
     <name>JoinRoomDialog</name>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="35"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="36"/>
         <source>Join</source>
-        <translation type="unfinished"></translation>
+        <translation>Entra</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="64"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="65"/>
         <source>Not a valid BlueChat room link</source>
         <translation>Link di stanza BlueChat non valido</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="67"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="68"/>
         <source>%1
 Hosted by identity %2</source>
         <translation>%1
 Ospitata dall&apos;identità %2</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="68"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="69"/>
         <source>(unnamed)</source>
         <translation>(senza nome)</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="79"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="80"/>
         <source>Please choose one of your identities.</source>
         <translation>Scegli una delle tue identità.</translation>
     </message>
@@ -1485,59 +1899,59 @@ Ospitata dall&apos;identità %2</translation>
         <location filename="../gui/ModerationDialog.cpp" line="34"/>
         <location filename="../gui/ModerationDialog.cpp" line="38"/>
         <source>Kick</source>
-        <translation type="unfinished"></translation>
+        <translation>Espelli</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="35"/>
         <source>Kick %1 out of the room? They can join again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Espellere %1 dalla stanza? Potrà rientrare.</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="41"/>
         <location filename="../gui/ModerationDialog.cpp" line="43"/>
         <source>Ban</source>
-        <translation type="unfinished"></translation>
+        <translation>Banna</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="42"/>
         <source>Ban %1 from the room?</source>
-        <translation type="unfinished"></translation>
+        <translation>Bannare %1 dalla stanza?</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="46"/>
         <location filename="../gui/ModerationDialog.cpp" line="48"/>
         <source>Mute</source>
-        <translation type="unfinished"></translation>
+        <translation>Silenzia</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="47"/>
         <source>Mute %1? They stay in the room but cannot talk.</source>
-        <translation type="unfinished"></translation>
+        <translation>Silenziare %1? Resta nella stanza ma non può parlare.</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="51"/>
         <source>10 minutes</source>
-        <translation type="unfinished"></translation>
+        <translation>10 minuti</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="52"/>
         <source>1 hour</source>
-        <translation type="unfinished"></translation>
+        <translation>1 ora</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="53"/>
         <source>1 day</source>
-        <translation type="unfinished"></translation>
+        <translation>1 giorno</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="57"/>
         <source>1 week</source>
-        <translation type="unfinished"></translation>
+        <translation>1 settimana</translation>
     </message>
     <message>
         <location filename="../gui/ModerationDialog.cpp" line="58"/>
         <source>Permanently</source>
-        <translation type="unfinished"></translation>
+        <translation>Per sempre</translation>
     </message>
 </context>
 <context>
@@ -1594,33 +2008,33 @@ Ospitata dall&apos;identità %2</translation>
 <context>
     <name>RoomSettingsDialog</name>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="105"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="106"/>
         <source>Administrate %1</source>
         <translation>Amministra %1</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="111"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="112"/>
         <source>Your role: %1</source>
         <translation>Il tuo ruolo: %1</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="133"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="134"/>
         <source>Password (+k, set):</source>
         <translation>Password (+k, impostata):</translation>
     </message>
     <message>
         <location filename="../gui/RoomSettingsDialog.ui" line="292"/>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="133"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="134"/>
         <source>Password (+k):</source>
         <translation>Password (+k):</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="160"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="161"/>
         <source>never</source>
         <translation>mai</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="265"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="266"/>
         <source>Password set. Members already in the room stay connected.</source>
         <translation>Password impostata. I membri già nella stanza restano connessi.</translation>
     </message>

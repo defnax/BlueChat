@@ -4,6 +4,26 @@
 <context>
     <name>AddRoleDialog</name>
     <message>
+        <location filename="../gui/AddRoleDialog.cpp" line="35"/>
+        <source>Moderator (@)</source>
+        <translation>Moderátor (@)</translation>
+    </message>
+    <message>
+        <location filename="../gui/AddRoleDialog.cpp" line="36"/>
+        <source>Admin (&amp;)</source>
+        <translation>Admin (&amp;)</translation>
+    </message>
+    <message>
+        <location filename="../gui/AddRoleDialog.cpp" line="37"/>
+        <source>Voice (+)</source>
+        <translation>Hang (+)</translation>
+    </message>
+    <message>
+        <location filename="../gui/AddRoleDialog.cpp" line="42"/>
+        <source>Add</source>
+        <translation>Hozzáadás</translation>
+    </message>
+    <message>
         <location filename="../gui/AddRoleDialog.cpp" line="67"/>
         <source>This is not a valid identity ID.</source>
         <translation>Ez nem érvényes identitásazonosító.</translation>
@@ -37,6 +57,11 @@
 <context>
     <name>BlueChatComposer</name>
     <message>
+        <location filename="../gui/BlueChatComposer.cpp" line="43"/>
+        <source>Write a message...  (Enter to send, Shift+Enter for a new line, Tab completes nicknames)</source>
+        <translation>Írj egy üzenetet...  (Enter: küldés, Shift+Enter: új sor, Tab: becenév kiegészítése)</translation>
+    </message>
+    <message>
         <location filename="../gui/BlueChatComposer.cpp" line="369"/>
         <source>Insert code block (Ctrl+Shift+C)</source>
         <translation>Kódblokk beszúrása (Ctrl+Shift+C)</translation>
@@ -48,216 +73,636 @@
     </message>
 </context>
 <context>
-    <name>BlueChatMainPage</name>
+    <name>BlueChatCore</name>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="553"/>
-        <source>MY ROOMS</source>
-        <translation>SAJÁT SZOBÁK</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="33"/>
+        <source>Owner</source>
+        <translation>Tulajdonos</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="553"/>
-        <source>ROOMS</source>
-        <translation>SZOBÁK</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="34"/>
+        <source>Admin</source>
+        <translation>Admin</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="564"/>
-        <source>You own this room</source>
-        <translation>Ez a szoba a tiéd</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="35"/>
+        <source>Moderator</source>
+        <translation>Moderátor</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="590"/>
-        <source>INVITATIONS</source>
-        <translation>MEGHÍVÁSOK</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="36"/>
+        <source>Voice</source>
+        <translation>Hang</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="598"/>
-        <source>Invited by %1</source>
-        <translation>Meghívta: %1</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="39"/>
+        <source>Member</source>
+        <translation>Tag</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="614"/>
-        <source>DISCOVER (FROM FRIENDS)</source>
-        <translation>FELFEDEZÉS (BARÁTOKTÓL)</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="45"/>
+        <source>files</source>
+        <translation>fájlok</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="625"/>
-        <source>%1 members, modes %2</source>
-        <translation>%1 tag, módok: %2</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="46"/>
+        <source>pictures</source>
+        <translation>képek</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="660"/>
-        <source>Create room...</source>
-        <translation>Szoba létrehozása...</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="47"/>
+        <source>RetroShare links</source>
+        <translation>RetroShare linkek</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="661"/>
-        <source>Join with a link...</source>
-        <translation>Csatlakozás linkkel...</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="48"/>
+        <source>key links</source>
+        <translation>kulcslinkek</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="669"/>
-        <location filename="../gui/BlueChatMainPage.ui" line="472"/>
-        <source>Copy room link</source>
-        <translation>Szobalink másolása</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="49"/>
+        <source>http links</source>
+        <translation>http linkek</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="672"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="858"/>
-        <location filename="../gui/BlueChatMainPage.ui" line="586"/>
-        <source>Reconnect</source>
-        <translation>Újracsatlakozás</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="50"/>
+        <source>stickers</source>
+        <translation>matricák</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
-        <source>Close room for everybody</source>
-        <translation>Szoba bezárása mindenkinek</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="51"/>
+        <source>markup</source>
+        <translation>markup</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="694"/>
-        <source>Leave room</source>
-        <translation>Kilépés a szobából</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="52"/>
+        <source>colors</source>
+        <translation>színek</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="686"/>
-        <source>Close room</source>
-        <translation>Szoba bezárása</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="53"/>
+        <source>emoji</source>
+        <translation>emoji</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
-        <source>Close &quot;%1&quot; for everybody? Members will be disconnected and the room will be deleted.</source>
-        <translation>Bezárod a(z) „%1” szobát mindenkinek? A tagok kapcsolata megszakad, és a szoba törlődik.</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="54"/>
+        <source>plain text only</source>
+        <translation>csak egyszerű szöveg</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="694"/>
-        <source>Leave &quot;%1&quot;?</source>
-        <translation>Kilépsz a(z) „%1” szobából?</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="63"/>
+        <source>, </source>
+        <comment>list separator</comment>
+        <translation>, </translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="718"/>
-        <source>Invitation from %1</source>
-        <translation>Meghívás tőle: %1</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="74"/>
+        <source>permanently</source>
+        <translation>véglegesen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="721"/>
-        <source>%1 members · modes %2 · host %3</source>
-        <translation>%1 tag · módok: %2 · gazda: %3</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="75"/>
+        <source>%1 d</source>
+        <comment>days</comment>
+        <translation>%1 nap</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="736"/>
-        <source>Public room announced by a friend</source>
-        <translation>Egy barát által meghirdetett nyilvános szoba</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="76"/>
+        <source>%1 h</source>
+        <comment>hours</comment>
+        <translation>%1 óra</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="737"/>
-        <source>Public room announced by a friend of a friend</source>
-        <translation>Egy barát barátja által meghirdetett nyilvános szoba</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="77"/>
+        <source>%1 min</source>
+        <comment>minutes</comment>
+        <translation>%1 perc</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="740"/>
-        <source>%1 members · modes %2 · features: %3 · host %4</source>
-        <translation>%1 tag · módok: %2 · funkciók: %3 · gazda: %4</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="78"/>
+        <source>%1 s</source>
+        <comment>seconds</comment>
+        <translation>%1 mp</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="757"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="779"/>
-        <location filename="../gui/BlueChatMainPage.ui" line="2"/>
-        <location filename="../gui/BlueChatMainPage.ui" line="2"/>
-        <source>BlueChat</source>
-        <translation>BlueChat</translation>
+        <location filename="../gui/BlueChatCoreText.cpp" line="96"/>
+        <source>a regular member</source>
+        <translation>egyszerű tag</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="757"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="107"/>
+        <source> (%1)</source>
+        <comment>reason</comment>
+        <translation> (%1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="124"/>
+        <source>Room created. It lives on the computers of its members and keeps working while you are offline.</source>
+        <translation>A szoba létrejött. A tagjai számítógépein él, és akkor is működik, ha offline vagy.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
+        <source>None of your online friends is in this room: your messages are delivered when one connects.</source>
+        <translation>Egyik online barátod sincs ebben a szobában: az üzeneteid akkor érkeznek meg, amikor valamelyik csatlakozik.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
+        <source>Waiting for a friend who is in this room to come online...</source>
+        <translation>Várakozás, hogy egy ebben a szobában lévő barát online legyen...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
+        <source>Asking the members for the room key...</source>
+        <translation>A szobakulcs kérése a tagoktól...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
+        <source>Waiting for the owner&apos;s identity key to check the room...</source>
+        <translation>Várakozás a tulajdonos identitáskulcsára a szoba ellenőrzéséhez...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
+        <source>Loading the room...</source>
+        <translation>A szoba betöltése...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
+        <source>Connecting...</source>
+        <translation>Csatlakozás...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
+        <source>Identity service not available</source>
+        <translation>Az identitásszolgáltatás nem érhető el</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
+        <source>Could not serialise the signature</source>
+        <translation>Nem sikerült szerializálni az aláírást</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
+        <source>You do not have the room key yet.</source>
+        <translation>Még nincs meg a szobakulcsod.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
+        <source>Encryption failed.</source>
+        <translation>A titkosítás sikertelen.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
+        <source>The room state is not loaded yet.</source>
+        <translation>A szoba állapota még nincs betöltve.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
+        <source>Permission denied.</source>
+        <translation>Hozzáférés megtagadva.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
+        <source>Please give the room a name.</source>
+        <translation>Adj nevet a szobának.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
+        <source>Please choose one of your identities as owner.</source>
+        <translation>Válassz egyet az identitásaid közül tulajdonosnak.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
+        <source>Invalid room link.</source>
+        <translation>Érvénytelen szobalink.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
         <source>Please choose one of your identities.</source>
         <translation>Válassz egyet az identitásaid közül.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="840"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
+        <source>Unknown room.</source>
+        <translation>Ismeretlen szoba.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
+        <source>Not connected to the room yet.</source>
+        <translation>Még nincs kapcsolat a szobával.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
+        <source>You are muted in this room.</source>
+        <translation>Le vagy némítva ebben a szobában.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
+        <source>The room is moderated (+m): only voiced members can talk.</source>
+        <translation>A szoba moderált (+m): csak a hanggal rendelkező tagok írhatnak.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
+        <source>You may not talk in this room.</source>
+        <translation>Ebben a szobában nem írhatsz.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
+        <source>Colors are disabled in this room (+c).</source>
+        <translation>A színek le vannak tiltva ebben a szobában (+c).</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
+        <source>Only moderators can send notices.</source>
+        <translation>Csak moderátorok küldhetnek közleményt.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
+        <source>Picture too big.</source>
+        <translation>A kép túl nagy.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
+        <source>This invitation expired.</source>
+        <translation>Ez a meghívás lejárt.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
+        <source>Slow mode disabled</source>
+        <translation>Lassú mód kikapcsolva</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
+        <source>Invitation removed</source>
+        <translation>Meghívás visszavonva</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
+        <source>Welcome message removed</source>
+        <translation>Üdvözlő üzenet eltávolítva</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
+        <source>Welcome message updated</source>
+        <translation>Üdvözlő üzenet frissítve</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
+        <source>The room key was renewed</source>
+        <translation>A szobakulcs megújult</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
+        <source>A message was deleted</source>
+        <translation>Egy üzenet törölve lett</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="197"/>
+        <source>%1 joined the room</source>
+        <translation>%1 belépett a szobába</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="198"/>
+        <source>%1 left the room</source>
+        <translation>%1 elhagyta a szobát</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="199"/>
+        <source>%1 was kicked by %2</source>
+        <translation>%2 kirúgta: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="200"/>
+        <source>%1 was banned permanently by %2</source>
+        <translation>%2 véglegesen kitiltotta: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="201"/>
+        <source>%1 was banned for %2 by %3</source>
+        <translation>%3 kitiltotta %2 időre: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="202"/>
+        <source>%1 was unbanned by %2</source>
+        <translation>%2 feloldotta %1 kitiltását</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="203"/>
+        <source>%1 cleared the topic</source>
+        <translation>%1 törölte a témát</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="204"/>
+        <source>%1 changed the topic to: %2</source>
+        <translation>%1 megváltoztatta a témát: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="205"/>
+        <source>%1 renamed the room to %2</source>
+        <translation>%1 átnevezte a szobát erre: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="206"/>
+        <source>%1 sets mode %2</source>
+        <translation>%1 beállítja a módot: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="207"/>
+        <source>%1 changed the chat features: %2</source>
+        <translation>%1 megváltoztatta a csevegési funkciókat: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
+        <source>%1 was muted for %2 by %3</source>
+        <translation>%3 lenémította %2 időre: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
+        <source>%1 was muted by %2</source>
+        <translation>%2 lenémította: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
+        <source>%1 was unmuted by %2</source>
+        <translation>%2 feloldotta %1 némítását</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
+        <source>%1 made %2 a regular member</source>
+        <translation>%1 egyszerű taggá tette: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
+        <source>%1 made %2 %3</source>
+        <translation>%1 szerepet adott %2 számára: %3</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
+        <source>The room was closed by %1</source>
+        <translation>%1 bezárta a szobát</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
+        <source>You were banned by %1</source>
+        <translation>%1 kitiltott</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
+        <source>You were banned by %1: %2</source>
+        <translation>%1 kitiltott: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
+        <source>You were kicked by %1</source>
+        <translation>%1 kirúgott</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
+        <source>You were kicked by %1: %2</source>
+        <translation>%1 kirúgott: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
+        <source>Slow mode set to %1</source>
+        <translation>Lassú mód beállítva: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
+        <source>Not allowed in this room: %1.</source>
+        <translation>Nem engedélyezett ebben a szobában: %1.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
+        <source>Message too long (max %1 bytes).</source>
+        <translation>Az üzenet túl hosszú (legfeljebb %1 bájt).</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
+        <source>Could not sign with your identity (error %1)</source>
+        <translation>Nem sikerült aláírni az identitásoddal (hiba: %1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
+        <source>%1 invited %2</source>
+        <translation>%1 meghívta: %2</translation>
+    </message>
+</context>
+<context>
+    <name>BlueChatMainPage</name>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <source>MY ROOMS</source>
+        <translation>SAJÁT SZOBÁK</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <source>ROOMS</source>
+        <translation>SZOBÁK</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="565"/>
+        <source>You own this room</source>
+        <translation>Ez a szoba a tiéd</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="591"/>
+        <source>INVITATIONS</source>
+        <translation>MEGHÍVÁSOK</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="599"/>
+        <source>Invited by %1</source>
+        <translation>Meghívta: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="615"/>
+        <source>DISCOVER (FROM FRIENDS)</source>
+        <translation>FELFEDEZÉS (BARÁTOKTÓL)</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="626"/>
+        <source>%1 members, modes %2</source>
+        <translation>%1 tag, módok: %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="661"/>
+        <source>Create room...</source>
+        <translation>Szoba létrehozása...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="662"/>
+        <source>Join with a link...</source>
+        <translation>Csatlakozás linkkel...</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.ui" line="472"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="670"/>
+        <source>Copy room link</source>
+        <translation>Szobalink másolása</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.ui" line="586"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="214"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
+        <source>Reconnect</source>
+        <translation>Újracsatlakozás</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
+        <source>Close room for everybody</source>
+        <translation>Szoba bezárása mindenkinek</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <source>Leave room</source>
+        <translation>Kilépés a szobából</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <source>Close room</source>
+        <translation>Szoba bezárása</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
+        <source>Close &quot;%1&quot; for everybody? Members will be disconnected and the room will be deleted.</source>
+        <translation>Bezárod a(z) „%1” szobát mindenkinek? A tagok kapcsolata megszakad, és a szoba törlődik.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <source>Leave &quot;%1&quot;?</source>
+        <translation>Kilépsz a(z) „%1” szobából?</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="719"/>
+        <source>Invitation from %1</source>
+        <translation>Meghívás tőle: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="722"/>
+        <source>%1 members · modes %2 · host %3</source>
+        <translation>%1 tag · módok: %2 · gazda: %3</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="737"/>
+        <source>Public room announced by a friend</source>
+        <translation>Egy barát által meghirdetett nyilvános szoba</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="738"/>
+        <source>Public room announced by a friend of a friend</source>
+        <translation>Egy barát barátja által meghirdetett nyilvános szoba</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="741"/>
+        <source>%1 members · modes %2 · features: %3 · host %4</source>
+        <translation>%1 tag · módok: %2 · funkciók: %3 · gazda: %4</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.ui" line="13"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="95"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="130"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="780"/>
+        <source>BlueChat</source>
+        <translation>BlueChat</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
+        <source>Please choose one of your identities.</source>
+        <translation>Válassz egyet az identitásaid közül.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="841"/>
         <source>No topic</source>
         <translation>Nincs téma</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="844"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="845"/>
         <source>Set by %1 on %2</source>
         <translation>Beállította: %1, %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="858"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
         <source>Try again</source>
         <translation>Újra</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="869"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="870"/>
         <source>Not connected to the room</source>
         <translation>Nincs kapcsolat a szobával</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="870"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="871"/>
         <source>You are muted in this room</source>
         <translation>Le vagy némítva ebben a szobában</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="871"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="872"/>
         <source>The room is moderated (+m): only voiced members can talk</source>
         <translation>A szoba moderált (+m): csak a hanggal rendelkező tagok írhatnak</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="872"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Message #%1   (Enter sends, Shift+Enter new line, Tab completes nicknames, %2)</source>
         <translation>Üzenet ide: #%1   (Enter: küldés, Shift+Enter: új sor, Tab: becenév kiegészítése, %2)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="883"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="257"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
         <source>Send a picture...</source>
         <translation>Kép küldése...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="883"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
         <source>Send a picture (disabled in this room)</source>
         <translation>Kép küldése (ebben a szobában letiltva)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="885"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="258"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
         <source>Share a file...</source>
         <translation>Fájl megosztása...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="885"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
         <source>Share a file (disabled in this room)</source>
         <translation>Fájl megosztása (ebben a szobában letiltva)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
         <source>Send a picture or share a file. You can also paste a picture with Ctrl+V.</source>
         <translation>Küldj egy képet vagy ossz meg egy fájlt. Képet Ctrl+V-vel is beilleszthetsz.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>OWNER</source>
         <translation>TULAJDONOS</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>ADMINS</source>
         <translation>ADMINOK</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>MODERATORS</source>
         <translation>MODERÁTOROK</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>VOICE</source>
         <translation>HANG</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
         <source>MEMBERS</source>
         <translation>TAGOK</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="922"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="923"/>
         <source>%1
 %2
 Role: %3%4</source>
@@ -266,130 +711,130 @@ Role: %3%4</source>
 Szerep: %3%4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="923"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="924"/>
         <source>
 Muted</source>
         <translation>
 Lenémítva</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1074"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1075"/>
         <source>message deleted</source>
         <translation>üzenet törölve</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1076"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1077"/>
         <source>Invalid signature: this message was not written by this identity and is hidden.</source>
         <translation>Érvénytelen aláírás: ezt az üzenetet nem ez az identitás írta, ezért el van rejtve.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1086"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1087"/>
         <source>[picture]</source>
         <translation>[kép]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1097"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1098"/>
         <source>[picture not available]</source>
         <translation>[a kép nem érhető el]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1151"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1152"/>
         <source>Signature verified</source>
         <translation>Aláírás ellenőrizve</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1366"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1367"/>
         <source>%1 is typing...</source>
         <translation>%1 éppen ír...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1367"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1368"/>
         <source>%1 are typing...</source>
         <translation>%1 éppen írnak...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1368"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1369"/>
         <source>Several people are typing...</source>
         <translation>Többen is írnak...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1494"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1495"/>
         <source>Usage: /%1 &lt;nick&gt;</source>
         <translation>Használat: /%1 &lt;becenév&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1496"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1497"/>
         <source>Unknown or ambiguous nick: %1</source>
         <translation>Ismeretlen vagy nem egyértelmű becenév: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1521"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1522"/>
         <source>Topic: %1</source>
         <translation>Téma: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1553"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1554"/>
         <source>Usage: %1</source>
         <translation>Használat: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1555"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1556"/>
         <source>Invitation sent.</source>
         <translation>Meghívás elküldve.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1560"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1561"/>
         <source>Modes: %1</source>
         <translation>Módok: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1569"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
         <source>Unknown mode. Modes: m (moderated) t (topic lock) i (invite only) p (PGP signed ids) r (no bad reputation) L (listed) I (members invite) c (no colors) k &lt;password&gt; l &lt;limit&gt;</source>
         <translation>Ismeretlen mód. Módok: m (moderált) t (zárolt téma) i (csak meghívással) p (PGP-vel aláírt azonosítók) r (nincs rossz hírnév) L (listázott) I (tagok meghívhatnak) c (nincsenek színek) k &lt;jelszó&gt; l &lt;korlát&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1588"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1589"/>
         <source>Nicknames come from your identity. Create another identity in People to use another nickname.</source>
         <translation>A becenév az identitásodból származik. Hozz létre egy másik identitást az Emberek részben, ha más becenevet szeretnél.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1594"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1595"/>
         <source>Commands: %1</source>
         <translation>Parancsok: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1600"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1601"/>
         <source>Unknown command %1, try %2</source>
         <translation>Ismeretlen parancs: %1, próbáld ezt: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1636"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1672"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1673"/>
         <source>Reply</source>
         <translation>Válasz</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1638"/>
         <source>Copy text</source>
         <translation>Szöveg másolása</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1648"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
         <source>Delete message</source>
         <translation>Üzenet törlése</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1650"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1651"/>
         <source>Who is %1?</source>
         <translation>Ki az a %1?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1659"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
         <source>Open link</source>
         <translation>Link megnyitása</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1659"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
         <source>Open this link in your browser?
 
 %1</source>
@@ -398,97 +843,118 @@ Lenémítva</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1675"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="222"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1676"/>
         <source>Clear my history</source>
         <translation>Saját előzményeim törlése</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1685"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="215"/>
+        <source>Join automatically</source>
+        <translation>Automatikus csatlakozás</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="220"/>
+        <source>Copy room ID</source>
+        <translation>Szobaazonosító másolása</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <source>Clear history</source>
+        <translation>Előzmények törlése</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <source>Remove the messages of this room from this computer?</source>
+        <translation>Eltávolítod ennek a szobának az üzeneteit erről a számítógépről?</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
         <source>Replying to &lt;b&gt;%1&lt;/b&gt;: %2</source>
         <translation>Válasz neki: &lt;b&gt;%1&lt;/b&gt;: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1717"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1718"/>
         <source>Mention</source>
         <translation>Megemlítés</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1719"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1720"/>
         <source>Private chat (distant)</source>
         <translation>Privát csevegés (távoli)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1720"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
         <source>Who is this?</source>
         <translation>Ki ez?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1722"/>
         <source>Copy identity ID</source>
         <translation>Identitásazonosító másolása</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1726"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1727"/>
         <source>Role</source>
         <translation>Szerep</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1733"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
         <source>Member</source>
         <translation>Tag</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1735"/>
         <source>Voice (+v)</source>
         <translation>Hang (+v)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1735"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1736"/>
         <source>Moderator (@)</source>
         <translation>Moderátor (@)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1736"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1737"/>
         <source>Admin (&amp;)</source>
         <translation>Admin (&amp;)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1739"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1740"/>
         <source>Unmute</source>
         <translation>Némítás feloldása</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1741"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1742"/>
         <source>Mute...</source>
         <translation>Némítás...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1742"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1743"/>
         <source>Kick...</source>
         <translation>Kirúgás...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1743"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1744"/>
         <source>Ban...</source>
         <translation>Kitiltás...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1767"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
         <source>Private chat</source>
         <translation>Privát csevegés</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1767"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
         <source>Could not start a distant chat (error %1).</source>
         <translation>Nem sikerült távoli csevegést indítani (hiba: %1).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1776"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1777"/>
         <source>Identity %1</source>
         <translation>Identitás: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1779"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1780"/>
         <source>%1 — %2
 %3
 Created: %4</source>
@@ -497,89 +963,89 @@ Created: %4</source>
 Létrehozva: %4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1781"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
         <source>Signed by a PGP key (%1)</source>
         <translation>PGP-kulccsal aláírva (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
         <source>Anonymous identity</source>
         <translation>Névtelen identitás</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1787"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
         <source>
 Role: %1, in the room since %2</source>
         <translation>
 Szerep: %1, a szobában ekkor óta: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1837"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1838"/>
         <source>Room link copied to the clipboard. Anyone with it can ask to join%1.</source>
         <translation>A szobalink a vágólapra került. Bárki, akinél megvan, kérheti a csatlakozást%1.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1838"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1839"/>
         <source> (invited identities only: +i)</source>
         <translation> (csak meghívott identitások: +i)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1937"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1938"/>
         <source>The picture is too big.</source>
         <translation>A kép túl nagy.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1943"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1944"/>
         <source>Send a picture</source>
         <translation>Kép küldése</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1944"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1945"/>
         <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
         <translation>Képek (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1956"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1957"/>
         <source>Cannot read this picture.</source>
         <translation>Ez a kép nem olvasható.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1962"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
         <source>Pictures are disabled in this room.</source>
         <translation>A képek le vannak tiltva ebben a szobában.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
         <source>Send picture</source>
         <translation>Kép küldése</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
         <source>Send the pasted picture to the room?</source>
         <translation>Elküldöd a beillesztett képet a szobába?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1987"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1988"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1995"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1996"/>
         <source>Share a file with the room</source>
         <translation>Fájl megosztása a szobával</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2001"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2002"/>
         <source>Could not share this file.</source>
         <translation>Nem sikerült megosztani ezt a fájlt.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2011"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Preparing %1 (hashing)... the link is sent when it is ready.</source>
         <translation>%1 előkészítése (hash számítása)... a link akkor megy el, amikor elkészült.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2032"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2033"/>
         <source>Hashing %1 takes too long, giving up.</source>
         <translation>%1 hash számítása túl sokáig tart, megszakítva.</translation>
     </message>
@@ -605,7 +1071,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="206"/>
-        <location filename="../gui/BlueChatMainPage.ui" line="206"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="408"/>
         <source>Room</source>
         <translation>Szoba</translation>
     </message>
@@ -670,7 +1136,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Félkövér (Ctrl+B)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.ui" line="2"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="691"/>
         <source>B</source>
         <translation>F</translation>
     </message>
@@ -680,7 +1146,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Dőlt (Ctrl+I)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.ui" line="195"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="707"/>
         <source>I</source>
         <translation>D</translation>
     </message>
@@ -690,7 +1156,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Aláhúzott (Ctrl+U)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.ui" line="1"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="723"/>
         <source>U</source>
         <translation>A</translation>
     </message>
@@ -700,7 +1166,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Áthúzott (Ctrl+Shift+S)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.ui" line="32"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="739"/>
         <source>S</source>
         <translation>Á</translation>
     </message>
@@ -775,7 +1241,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Csatlakozás mint</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.ui" line="988"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="990"/>
         <source>Password</source>
         <translation>Jelszó</translation>
     </message>
@@ -790,7 +1256,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Csatlakozás a szobához</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.ui" line="1020"/>
+        <location filename="../gui/BlueChatMainPage.ui" line="1022"/>
         <source>Decline</source>
         <translation>Elutasítás</translation>
     </message>
@@ -877,6 +1343,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
     </message>
     <message>
         <location filename="../gui/ColorPaletteDialog.ui" line="38"/>
+        <location filename="../gui/ColorPaletteDialog.cpp" line="36"/>
         <source>Text color</source>
         <translation>Szövegszín</translation>
     </message>
@@ -905,11 +1372,26 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <source>Custom...</source>
         <translation>Egyéni...</translation>
     </message>
+    <message>
+        <location filename="../gui/ColorPaletteDialog.cpp" line="36"/>
+        <source>Background color</source>
+        <translation>Háttérszín</translation>
+    </message>
+    <message>
+        <location filename="../gui/ColorPaletteDialog.cpp" line="57"/>
+        <source>Custom color</source>
+        <translation>Egyéni szín</translation>
+    </message>
 </context>
 <context>
     <name>CreateRoomDialog</name>
     <message>
-        <location filename="../gui/CreateRoomDialog.cpp" line="80"/>
+        <location filename="../gui/CreateRoomDialog.cpp" line="37"/>
+        <source>Create</source>
+        <translation>Létrehozás</translation>
+    </message>
+    <message>
+        <location filename="../gui/CreateRoomDialog.cpp" line="81"/>
         <source>Please choose an identity to own the room.</source>
         <translation>Válassz egy identitást a szoba tulajdonosának.</translation>
     </message>
@@ -1049,12 +1531,12 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Lassú mód:</translation>
     </message>
     <message>
-        <location filename="../gui/CreateRoomDialog.ui" line="71"/>
+        <location filename="../gui/CreateRoomDialog.ui" line="274"/>
         <source>off</source>
         <translation>ki</translation>
     </message>
     <message>
-        <location filename="../gui/CreateRoomDialog.ui" line="20"/>
+        <location filename="../gui/CreateRoomDialog.ui" line="277"/>
         <source> s</source>
         <translation> mp</translation>
     </message>
@@ -1109,7 +1591,7 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Emoji</translation>
     </message>
     <message>
-        <location filename="../gui/CreateRoomDialog.ui" line="71"/>
+        <location filename="../gui/CreateRoomDialog.ui" line="383"/>
         <source>Invite</source>
         <translation>Meghívás</translation>
     </message>
@@ -1137,9 +1619,65 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
         <translation>Legutóbb használt (még semmi)</translation>
     </message>
     <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="818"/>
         <location filename="../gui/EmojiStickerPicker.cpp" line="953"/>
         <source>Recently used</source>
         <translation>Legutóbb használt</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="819"/>
+        <source>Smileys &amp; Emotion</source>
+        <translation>Hangulatjelek és érzelmek</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="820"/>
+        <source>People &amp; Body</source>
+        <translation>Emberek és test</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="821"/>
+        <source>Animals &amp; Nature</source>
+        <translation>Állatok és természet</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="822"/>
+        <source>Food &amp; Drink</source>
+        <translation>Étel és ital</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="823"/>
+        <source>Activities</source>
+        <translation>Tevékenységek</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="824"/>
+        <source>Travel &amp; Places</source>
+        <translation>Utazás és helyek</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="825"/>
+        <source>Objects</source>
+        <translation>Tárgyak</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="826"/>
+        <source>Symbols</source>
+        <translation>Szimbólumok</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="827"/>
+        <source>Stickers</source>
+        <translation>Matricák</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="865"/>
+        <source>BlueChat</source>
+        <translation>BlueChat</translation>
+    </message>
+    <message>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="868"/>
+        <source>My stickers</source>
+        <translation>Saját matricák</translation>
     </message>
     <message>
         <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
@@ -1230,7 +1768,17 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
 <context>
     <name>InviteDialog</name>
     <message>
-        <location filename="../gui/InviteDialog.cpp" line="58"/>
+        <location filename="../gui/InviteDialog.cpp" line="35"/>
+        <source>Invite</source>
+        <translation>Meghívás</translation>
+    </message>
+    <message>
+        <location filename="../gui/InviteDialog.cpp" line="41"/>
+        <source>Invite to %1</source>
+        <translation>Meghívás ide: %1</translation>
+    </message>
+    <message>
+        <location filename="../gui/InviteDialog.cpp" line="59"/>
         <source>This is not a valid identity ID.</source>
         <translation>Ez nem érvényes identitásazonosító.</translation>
     </message>
@@ -1253,24 +1801,29 @@ Szerep: %1, a szobában ekkor óta: %2</translation>
 <context>
     <name>JoinRoomDialog</name>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="64"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="36"/>
+        <source>Join</source>
+        <translation>Csatlakozás</translation>
+    </message>
+    <message>
+        <location filename="../gui/JoinRoomDialog.cpp" line="65"/>
         <source>Not a valid BlueChat room link</source>
         <translation>Nem érvényes BlueChat szobalink</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="67"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="68"/>
         <source>%1
 Hosted by identity %2</source>
         <translation>%1
 Üzemelteti: %2 identitás</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="68"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="69"/>
         <source>(unnamed)</source>
         <translation>(névtelen)</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.cpp" line="79"/>
+        <location filename="../gui/JoinRoomDialog.cpp" line="80"/>
         <source>Please choose one of your identities.</source>
         <translation>Válassz egyet az identitásaid közül.</translation>
     </message>
@@ -1290,7 +1843,7 @@ Hosted by identity %2</source>
         <translation>Szobalink:</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.ui" line="20"/>
+        <location filename="../gui/JoinRoomDialog.ui" line="39"/>
         <source>bluechat://room/...</source>
         <translation>bluechat://room/...</translation>
     </message>
@@ -1300,7 +1853,7 @@ Hosted by identity %2</source>
         <translation>Szoba:</translation>
     </message>
     <message>
-        <location filename="../gui/JoinRoomDialog.ui" line="1"/>
+        <location filename="../gui/JoinRoomDialog.ui" line="56"/>
         <source>-</source>
         <translation>-</translation>
     </message>
@@ -1323,7 +1876,7 @@ Hosted by identity %2</source>
 <context>
     <name>ModerationDialog</name>
     <message>
-        <location filename="../gui/ModerationDialog.ui" line="3"/>
+        <location filename="../gui/ModerationDialog.ui" line="14"/>
         <source>Moderation</source>
         <translation>Moderálás</translation>
     </message>
@@ -1342,6 +1895,64 @@ Hosted by identity %2</source>
         <source>Optional, shown to everybody</source>
         <translation>Nem kötelező, mindenki látja</translation>
     </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="34"/>
+        <location filename="../gui/ModerationDialog.cpp" line="38"/>
+        <source>Kick</source>
+        <translation>Kirúgás</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="35"/>
+        <source>Kick %1 out of the room? They can join again.</source>
+        <translation>Kirúgod %1 felhasználót a szobából? Újra csatlakozhat.</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="41"/>
+        <location filename="../gui/ModerationDialog.cpp" line="43"/>
+        <source>Ban</source>
+        <translation>Kitiltás</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="42"/>
+        <source>Ban %1 from the room?</source>
+        <translation>Kitiltod %1 felhasználót a szobából?</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="46"/>
+        <location filename="../gui/ModerationDialog.cpp" line="48"/>
+        <source>Mute</source>
+        <translation>Némítás</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="47"/>
+        <source>Mute %1? They stay in the room but cannot talk.</source>
+        <translation>Lenémítod %1 felhasználót? A szobában marad, de nem írhat.</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="51"/>
+        <source>10 minutes</source>
+        <translation>10 perc</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="52"/>
+        <source>1 hour</source>
+        <translation>1 óra</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="53"/>
+        <source>1 day</source>
+        <translation>1 nap</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="57"/>
+        <source>1 week</source>
+        <translation>1 hét</translation>
+    </message>
+    <message>
+        <location filename="../gui/ModerationDialog.cpp" line="58"/>
+        <source>Permanently</source>
+        <translation>Végleg</translation>
+    </message>
 </context>
 <context>
     <name>PictureViewerDialog</name>
@@ -1356,7 +1967,7 @@ Hosted by identity %2</source>
         <translation>Nem sikerült menteni a képet.</translation>
     </message>
     <message>
-        <location filename="../gui/PictureViewerDialog.ui" line="3"/>
+        <location filename="../gui/PictureViewerDialog.ui" line="14"/>
         <source>Picture</source>
         <translation>Kép</translation>
     </message>
@@ -1379,17 +1990,17 @@ Hosted by identity %2</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="148"/>
+        <location filename="../BlueChatPlugin.cpp" line="149"/>
         <source>About BlueChat</source>
         <translation>A BlueChat névjegye</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="149"/>
+        <location filename="../BlueChatPlugin.cpp" line="150"/>
         <source>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;Secure group chat rooms between distant identities.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;No central server: rooms live on the computers of their members, like chat lobbies, and keep working while the owner is offline&lt;/li&gt;&lt;li&gt;Everything said in a room is encrypted with a room key; friends that only relay cannot read it&lt;/li&gt;&lt;li&gt;Every message is signed by its author&lt;/li&gt;&lt;li&gt;Owner, admins, moderators and voice, IRC like modes and commands&lt;/li&gt;&lt;li&gt;Editable name and topic, chat features chosen by the admins&lt;/li&gt;&lt;li&gt;Colors without HTML, markup, emoji, stickers and pictures&lt;/li&gt;&lt;/ul&gt;</source>
         <translation>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;Biztonságos csoportos csevegőszobák távoli identitások között.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Nincs központi szerver: a szobák a tagjaik számítógépein élnek, mint a csevegőszobák, és akkor is működnek, ha a tulajdonos offline&lt;/li&gt;&lt;li&gt;Minden, ami egy szobában elhangzik, szobakulccsal van titkosítva; a csak továbbító barátok nem tudják elolvasni&lt;/li&gt;&lt;li&gt;Minden üzenetet a szerzője ír alá&lt;/li&gt;&lt;li&gt;Tulajdonos, adminok, moderátorok és hang, IRC-szerű módok és parancsok&lt;/li&gt;&lt;li&gt;Szerkeszthető név és téma, az adminok által választott csevegési funkciók&lt;/li&gt;&lt;li&gt;Színek HTML nélkül, markup, emoji, matricák és képek&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="159"/>
+        <location filename="../BlueChatPlugin.cpp" line="160"/>
         <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
         <translation>&lt;p&gt;Verzió: %1.%2.%3 (commit: %4)&lt;/p&gt;</translation>
     </message>
@@ -1397,33 +2008,33 @@ Hosted by identity %2</source>
 <context>
     <name>RoomSettingsDialog</name>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="105"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="106"/>
         <source>Administrate %1</source>
         <translation>%1 kezelése</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="111"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="112"/>
         <source>Your role: %1</source>
         <translation>Szereped: %1</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="133"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="134"/>
         <source>Password (+k, set):</source>
         <translation>Jelszó (+k, beállítva):</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="133"/>
         <location filename="../gui/RoomSettingsDialog.ui" line="292"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="134"/>
         <source>Password (+k):</source>
         <translation>Jelszó (+k):</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="160"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="161"/>
         <source>never</source>
         <translation>soha</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.cpp" line="265"/>
+        <location filename="../gui/RoomSettingsDialog.cpp" line="266"/>
         <source>Password set. Members already in the room stay connected.</source>
         <translation>Jelszó beállítva. A szobában már bent lévő tagok kapcsolatban maradnak.</translation>
     </message>
@@ -1583,7 +2194,7 @@ Hosted by identity %2</source>
         <translation>ki</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.ui" line="181"/>
+        <location filename="../gui/RoomSettingsDialog.ui" line="282"/>
         <source> s</source>
         <translation> mp</translation>
     </message>
@@ -1593,13 +2204,13 @@ Hosted by identity %2</source>
         <translation>Új jelszó</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.ui" line="3"/>
+        <location filename="../gui/RoomSettingsDialog.ui" line="311"/>
         <source>Set</source>
         <translation>Beállítás</translation>
     </message>
     <message>
         <location filename="../gui/RoomSettingsDialog.ui" line="318"/>
-        <location filename="../gui/RoomSettingsDialog.ui" line="318"/>
+        <location filename="../gui/RoomSettingsDialog.ui" line="508"/>
         <source>Remove</source>
         <translation>Eltávolítás</translation>
     </message>
@@ -1615,12 +2226,12 @@ Hosted by identity %2</source>
     </message>
     <message>
         <location filename="../gui/RoomSettingsDialog.ui" line="364"/>
-        <location filename="../gui/RoomSettingsDialog.ui" line="364"/>
+        <location filename="../gui/RoomSettingsDialog.ui" line="439"/>
         <source>Identity</source>
         <translation>Identitás</translation>
     </message>
     <message>
-        <location filename="../gui/RoomSettingsDialog.ui" line="341"/>
+        <location filename="../gui/RoomSettingsDialog.ui" line="369"/>
         <source>Role</source>
         <translation>Szerep</translation>
     </message>
