@@ -9,6 +9,28 @@ Rooms work like RetroShare chat lobbies: no central server, room objects hop fro
 
 **Limit (same as lobbies):** to join, one of your friends must be in the room.
 
+## Dice roller
+
+BlueChat supports dice rolls directly in a room with the `/roll` command. The
+general format is:
+
+```
+/roll [count]d[sides]
+```
+
+Multiple dice groups can be combined with `+`:
+
+```
+/roll d20
+/roll 2d6
+/roll 3d8 + 1d20
+/roll 4d4 + 2d10 + d100
+```
+
+The result is sent to the room as a normal signed BlueChat message and is
+displayed as a dice result card with the individual rolls and the total.
+Dice rolls are limited to 100 dice per command and 1000 sides per die.
+
 ## Build
 
 Requires the RetroShare sources (libretroshare and retroshare-gui), Qt 5 or Qt 6 and a C++17 compiler.
