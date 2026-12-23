@@ -44,6 +44,7 @@ win32 {
 SOURCES = BlueChatPlugin.cpp \
           services/BlueChatProtocol.cc \
           services/BlueChatMarkup.cc \
+          services/BlueChatDiceRoller.cpp \
           services/BlueChatMesh.cc \
           services/rsBlueChatItems.cc \
           services/p3BlueChat.cc \
@@ -67,6 +68,7 @@ HEADERS = BlueChatPlugin.h \
           interface/rsBlueChat.h \
           services/BlueChatProtocol.h \
           services/BlueChatMarkup.h \
+          services/BlueChatDiceRoller.h \
           services/BlueChatMesh.h \
           services/rsBlueChatItems.h \
           services/p3BlueChat.h \

@@ -20,6 +20,7 @@
 
 #include "gui/BlueChatMainPage.h"
 #include "gui/BlueChatCoreText.h"
+#include "services/BlueChatDiceRoller.h"
 #include "ui_BlueChatMainPage.h"
 
 #include <QApplication>
@@ -1075,6 +1076,32 @@ QString BlueChatMainPage::bodyHtml(const BlueChatMessage &m)
 		return QString("<i style='color:gray'>%1</i>").arg(tr("message deleted"));
 	if (m.verify == BlueChatVerify::Invalid)
 		return QString("<span style='color:#d33'>⚠ %1</span>").arg(tr("Invalid signature: this message was not written by this identity and is hidden."));
+	// Dice results are sent as a small, backwards-compatible text payload and
+	// rendered as a visual card by BlueChat clients that know this format.
+	const QString rawText = qs(c.text);
+	if (rawText.startsWith(QStringLiteral("DICE:")))
+	{
+		const QStringList fields = rawText.mid(5).split('|');
+		if (fields.size() == 3)
+		{
+			QString dice = "<table cellspacing='0' cellpadding='0'><tr>";
+			for (const QString& value : fields.at(1).split(',', Qt::SkipEmptyParts))
+				dice += QString("<td width='44' align='center' bgcolor='%1'><table cellspacing='0' cellpadding='0' width='38'><tr><td align='center'><font size='+2'><b>%2</b></font></td></tr></table></td><td width='6'></td>")
+				        .arg(isDark() ? "#332653" : "#eee4ff", esc(value));
+			dice += "</tr></table>";
+			return QString("<table width='430px' align='left' cellspacing='0' cellpadding='0' bgcolor='%1' style='margin-top:6px; border:1px solid %2'>"
+			               "<tr><td colspan='2' bgcolor='%3' style='padding:12px'>"
+			               "<font color='%4' size='+2'><b>🎲 %5</b></font><br/>"
+			               "<font color='%6'>%7</font></td></tr>"
+			               "<tr><td colspan='2' style='padding:14px 12px 10px'>%8</td></tr>"
+			               "<tr><td colspan='2' bgcolor='%9' align='center' style='padding:10px'>"
+			               "<font color='%10' size='+2'><b>%11: %12</b></font></td></tr></table>")
+			        .arg(isDark() ? "#211936" : "#ffffff", isDark() ? "#7650a8" : "#c9b8a0",
+			             isDark() ? "#302044" : "#f4ead8", isDark() ? "#f5e8ff" : "#4d4034",
+			             esc(fields.at(0)), isDark() ? "#cbb8df" : "#816b54", tr("Dice result"), dice,
+			             isDark() ? "#2b2140" : "#f7f0e5", isDark() ? "#ffd76a" : "#70552d", tr("Total"), esc(fields.at(2)));
+		}
+	}
 
 	QString reply;
 	if (!c.replyTo.empty())
@@ -1503,6 +1530,14 @@ bool BlueChatMainPage::runCommand(const QString &line)
 		return l.join(' ');
 	};
 	QString id, nick;
+	if (cmd == "roll")
+	{
+		QString rolled, diceError;
+		if (!BlueChatDiceRoller::roll(rest, rolled, diceError)) { showSystemNote(diceError, true); return false; }
+		if (!rsBlueChat->sendMessage(ss(mCurrentRoom), MsgKind::Text, ss(rolled), std::string(), std::string(), std::string(), error))
+		{ showSystemNote(BlueChatCore::text(error), true); return false; }
+		return true;
+	}
 
 	if (cmd == "me")
 	{
