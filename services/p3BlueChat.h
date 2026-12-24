@@ -154,6 +154,7 @@ private:
 		uint64_t lastPresenceSent = 0;
 		uint64_t lastKeyRequest = 0;
 		uint64_t lastSyncRequest = 0;
+		uint64_t clearedAt = 0;      // "Clear history": older messages are not shown or synced again
 		uint64_t lastTypingSent = 0;
 		uint32_t unread = 0;
 		uint32_t mentions = 0;

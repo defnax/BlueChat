@@ -656,6 +656,8 @@ bool p3BlueChat::locked_handleObject(Room &room, const Envelope &e, const std::s
 		}
 		if (room.deleted.count(m.msgId)) { bm.deleted = true; bm.msg.text.clear(); bm.msg.blob.clear(); }
 
+		// Cleared by the user: don't bring older messages back (sync, relays).
+		if (room.clearedAt && bm.msg.hostTs <= room.clearedAt) return true;
 		room.messageRaws.emplace_back(e.ts, raw);
 		while (room.messageRaws.size() > MAX_HISTORY) room.messageRaws.pop_front();
 		locked_addMessage(room, bm, !trusted || bm.local);
@@ -1029,6 +1031,7 @@ void p3BlueChat::locked_requestSync(Room &room, const RsPeerId &only)
 	req.roomId = room.roomId;
 	for (const BlueChatMessage &m : room.history)
 		if (!m.msg.authorId.empty()) req.since = std::max(req.since, m.msg.hostTs);
+	req.since = std::max(req.since, room.clearedAt);   // don't ask again for cleared messages
 	req.wantState = true;
 	const std::string frame = encode(req);
 	for (const RsPeerId &p : locked_friendsInRoom(room.roomId))
@@ -1053,6 +1056,7 @@ void p3BlueChat::locked_addMessage(Room &room, BlueChatMessage m, bool notify)
 			return;
 		}
 	const bool system = m.msg.authorId.empty();
+	if (!system && room.clearedAt && m.msg.hostTs <= room.clearedAt) return;
 	if (!system && !m.local)
 	{
 		RenderOptions o;
@@ -1608,6 +1612,11 @@ void p3BlueChat::clearHistory(const std::string &roomId)
 	RS_STACK_MUTEX(mMtx);
 	auto it = mRooms.find(roomId);
 	if (it == mRooms.end()) return;
+	// Remember up to where it was cleared, so friends don't sync it back.
+	uint64_t last = it->second.clearedAt;
+	for (const BlueChatMessage &m : it->second.history)
+		if (!m.msg.authorId.empty()) last = std::max(last, m.msg.hostTs);
+	it->second.clearedAt = last;
 	it->second.history.clear();
 	it->second.messageRaws.clear();
 	it->second.unread = it->second.mentions = 0;
@@ -1920,6 +1929,7 @@ bool p3BlueChat::saveList(bool &cleanup, std::list<RsItem*> &lst)
 		}
 		w.u32(uint32_t(msgs.size()));
 		for (auto m = msgs.rbegin(); m != msgs.rend(); ++m) w.str(**m);
+		w.u64(r.clearedAt);   // optional trailing field (older configs end before it)
 		const std::string b64 = base64Encode(w.data());
 		const size_t parts = std::max<size_t>(1, (b64.size() + CHUNK - 1) / CHUNK);
 		for (size_t i = 0; i < parts; ++i)
@@ -2019,6 +2029,8 @@ bool p3BlueChat::loadList(std::list<RsItem*> &load)
 					for (uint32_t i = 0; i < nc && ok; ++i) { std::string s; ok = r.str(s, MAX_FRAME); if (ok) raws.push_back(s); }
 				if (ok && r.u32(nm))
 					for (uint32_t i = 0; i < nm && ok; ++i) { std::string s; ok = r.str(s, MAX_FRAME); if (ok) raws.push_back(s); }
+				uint64_t clearedAt = 0;
+				if (ok && r.remaining() >= 8 && r.u64(clearedAt)) room.clearedAt = clearedAt;
 				// Stored objects were verified when they were received.
 				for (const std::string &raw : raws) locked_processEnvelope(raw, RsPeerId(), true, false, true);
 				room.unread = room.mentions = 0;

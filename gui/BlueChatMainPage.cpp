@@ -128,6 +128,16 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 {
 	ui->setupUi(this);
 
+	// Put the quick actions on the left, like the BlueChat composer mockup.
+	ui->inputLayout->removeWidget(ui->emojiButton);
+	ui->inputLayout->removeWidget(ui->attachButton);
+	ui->inputLayout->removeWidget(ui->composer);
+	ui->inputLayout->removeWidget(ui->sendButton);
+	ui->inputLayout->addWidget(ui->emojiButton);
+	ui->inputLayout->addWidget(ui->attachButton);
+	ui->inputLayout->addWidget(ui->composer, 1);
+	ui->inputLayout->addWidget(ui->sendButton);
+
 	setPageName(tr("BlueChat"));
 	setIconPixmap(QIcon(":/bluechat/images/bluechat-big.svg"));
 
@@ -223,7 +233,10 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 		more->addAction(QIcon(":/bluechat/images/clear.svg"), tr("Clear my history"), this, [this, roomId]() {
 			if (QMessageBox::question(this, tr("Clear history"), tr("Remove the messages of this room from this computer?"))
 			        == QMessageBox::Yes)
+			{
 				rsBlueChat->clearHistory(ss(roomId));
+				if (roomId == mCurrentRoom) renderRoom(false);   // the room-changed signal doesn't redraw the messages
+			}
 		});
 		more->addSeparator();
 		more->addAction(QIcon(":/bluechat/images/leave.svg"),
@@ -1616,7 +1629,7 @@ bool BlueChatMainPage::runCommand(const QString &line)
 	}
 	if (cmd == "whois") { if (needTarget(id, nick)) showWhois(id); return true; }
 	if (cmd == "msg" || cmd == "query") { if (needTarget(id, nick)) privateChat(id); return true; }
-	if (cmd == "clear") { rsBlueChat->clearHistory(ss(mCurrentRoom)); return true; }
+	if (cmd == "clear") { rsBlueChat->clearHistory(ss(mCurrentRoom)); renderRoom(false); return true; }
 	if (cmd == "part" || cmd == "leave") { leaveOrClose(mCurrentRoom); return true; }
 	if (cmd == "join") { joinWithLink(rest); return true; }
 	if (cmd == "nick")
@@ -1708,7 +1721,7 @@ void BlueChatMainPage::chatContextMenu(const QPoint &pos)
 		menu->addAction(tr("Reply"), this, [this, msgId]() { startReply(msgId); });
 	}
 	menu->addSeparator();
-	menu->addAction(tr("Clear my history"), this, [this]() { rsBlueChat->clearHistory(ss(mCurrentRoom)); });
+	menu->addAction(tr("Clear my history"), this, [this]() { rsBlueChat->clearHistory(ss(mCurrentRoom)); renderRoom(false); });
 	menu->exec(ui->chatBrowser->viewport()->mapToGlobal(pos));
 	delete menu;
 }
