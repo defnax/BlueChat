@@ -190,519 +190,569 @@
         <translation>普通成员</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="107"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="108"/>
         <source> (%1)</source>
         <comment>reason</comment>
         <translation>（%1）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="124"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
         <source>Room created. It lives on the computers of its members and keeps working while you are offline.</source>
         <translation>房间已创建。它存在于成员的电脑上，你离线时也能继续运行。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
         <source>None of your online friends is in this room: your messages are delivered when one connects.</source>
         <translation>你的在线好友都不在此房间：有人连接时会送达你的消息。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
         <source>Waiting for a friend who is in this room to come online...</source>
         <translation>正在等待此房间中的好友上线...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
         <source>Asking the members for the room key...</source>
         <translation>正在向成员请求房间密钥...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
         <source>Waiting for the owner&apos;s identity key to check the room...</source>
         <translation>正在等待所有者的身份密钥以验证房间...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
         <source>Loading the room...</source>
         <translation>正在加载房间...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
         <source>Connecting...</source>
         <translation>正在连接...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
         <source>Identity service not available</source>
         <translation>身份服务不可用</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
         <source>Could not serialise the signature</source>
         <translation>无法序列化签名</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
         <source>You do not have the room key yet.</source>
         <translation>你还没有房间密钥。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
         <source>Encryption failed.</source>
         <translation>加密失败。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
         <source>The room state is not loaded yet.</source>
         <translation>房间状态尚未加载。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
         <source>Permission denied.</source>
         <translation>权限被拒绝。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
         <source>Please give the room a name.</source>
         <translation>请给房间起个名字。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
         <source>Please choose one of your identities as owner.</source>
         <translation>请选择你的一个身份作为所有者。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
         <source>Invalid room link.</source>
         <translation>无效的房间链接。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
         <source>Please choose one of your identities.</source>
         <translation>请选择你的一个身份。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
         <source>Unknown room.</source>
         <translation>未知房间。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
         <source>Not connected to the room yet.</source>
         <translation>尚未连接到房间。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
         <source>You are muted in this room.</source>
         <translation>你在这个房间被禁言了。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
         <source>The room is moderated (+m): only voiced members can talk.</source>
         <translation>此房间处于审核模式 (+m)：只有有发言权的成员可以发言。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
         <source>You may not talk in this room.</source>
         <translation>你不能在这个房间发言。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
         <source>Colors are disabled in this room (+c).</source>
         <translation>此房间已禁用颜色 (+c)。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
         <source>Only moderators can send notices.</source>
         <translation>只有版主可以发送公告。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
         <source>Picture too big.</source>
         <translation>图片太大。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
         <source>This invitation expired.</source>
         <translation>此邀请已过期。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
         <source>Slow mode disabled</source>
         <translation>慢速模式已关闭</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
         <source>Invitation removed</source>
         <translation>邀请已撤销</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
         <source>Welcome message removed</source>
         <translation>欢迎消息已删除</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
         <source>Welcome message updated</source>
         <translation>欢迎消息已更新</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
         <source>The room key was renewed</source>
         <translation>房间密钥已更新</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="156"/>
         <source>A message was deleted</source>
         <translation>一条消息已被删除</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="197"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="157"/>
+        <source>The room is closed.</source>
+        <translation>房间已关闭。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="158"/>
+        <source>Malformed command.</source>
+        <translation>命令格式错误。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="159"/>
+        <source>Banned identities cannot moderate.</source>
+        <translation>被封禁的身份不能进行管理。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="160"/>
+        <source>Unknown identity.</source>
+        <translation>未知身份。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="161"/>
+        <source>The owner cannot be targeted.</source>
+        <translation>不能对所有者执行此操作。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="162"/>
+        <source>The room name cannot be empty.</source>
+        <translation>房间名称不能为空。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="163"/>
+        <source>This identity is not banned.</source>
+        <translation>此身份未被封禁。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="164"/>
+        <source>This identity is not muted.</source>
+        <translation>此身份未被禁言。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="165"/>
+        <source>Bad key id.</source>
+        <translation>无效的密钥 ID。</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
         <source>%1 joined the room</source>
         <translation>%1 加入了房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="198"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
         <source>%1 left the room</source>
         <translation>%1 离开了房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="199"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
         <source>%1 was kicked by %2</source>
         <translation>%1 被 %2 踢出</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="200"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
         <source>%1 was banned permanently by %2</source>
         <translation>%1 被 %2 永久封禁</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="201"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
         <source>%1 was banned for %2 by %3</source>
         <translation>%1 被 %3 封禁 %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="202"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
         <source>%1 was unbanned by %2</source>
         <translation>%1 被 %2 解除封禁</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="203"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
         <source>%1 cleared the topic</source>
         <translation>%1 清除了话题</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="204"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
         <source>%1 changed the topic to: %2</source>
         <translation>%1 将话题改为：%2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="205"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
         <source>%1 renamed the room to %2</source>
         <translation>%1 将房间重命名为 %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="206"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
         <source>%1 sets mode %2</source>
         <translation>%1 设置模式 %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="207"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
         <source>%1 changed the chat features: %2</source>
         <translation>%1 更改了聊天功能：%2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
         <source>%1 was muted for %2 by %3</source>
         <translation>%1 被 %3 禁言 %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
         <source>%1 was muted by %2</source>
         <translation>%1 被 %2 禁言</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
         <source>%1 was unmuted by %2</source>
         <translation>%1 被 %2 解除禁言</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
         <source>%1 made %2 a regular member</source>
         <translation>%1 将 %2 设为普通成员</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="223"/>
         <source>%1 made %2 %3</source>
         <translation>%1 给予 %2 角色 %3</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="224"/>
         <source>The room was closed by %1</source>
         <translation>房间已被 %1 关闭</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="225"/>
         <source>You were banned by %1</source>
         <translation>你被 %1 封禁</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="226"/>
         <source>You were banned by %1: %2</source>
         <translation>你被 %1 封禁：%2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="227"/>
         <source>You were kicked by %1</source>
         <translation>你被 %1 踢出</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="228"/>
         <source>You were kicked by %1: %2</source>
         <translation>你被 %1 踢出：%2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="229"/>
         <source>Slow mode set to %1</source>
         <translation>慢速模式设为 %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="230"/>
         <source>Not allowed in this room: %1.</source>
         <translation>此房间不允许：%1。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="231"/>
         <source>Message too long (max %1 bytes).</source>
         <translation>消息太长（最多 %1 字节）。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="232"/>
         <source>Could not sign with your identity (error %1)</source>
         <translation>无法用你的身份签名（错误 %1）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="233"/>
         <source>%1 invited %2</source>
         <translation>%1 邀请了 %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="234"/>
+        <source>Permission denied for the role %1.</source>
+        <translation>角色 %1 的权限被拒绝。</translation>
     </message>
 </context>
 <context>
     <name>BlueChatMainPage</name>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="568"/>
         <source>MY ROOMS</source>
         <translation>我的房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="568"/>
         <source>ROOMS</source>
         <translation>房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="565"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="579"/>
         <source>You own this room</source>
         <translation>你是这个房间的所有者</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="591"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="605"/>
         <source>INVITATIONS</source>
         <translation>邀请</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="599"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="613"/>
         <source>Invited by %1</source>
         <translation>由 %1 邀请</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="615"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="629"/>
         <source>DISCOVER (FROM FRIENDS)</source>
         <translation>发现（来自好友）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="626"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="640"/>
         <source>%1 members, modes %2</source>
         <translation>%1 位成员，模式 %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="661"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="675"/>
         <source>Create room...</source>
         <translation>创建房间...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="662"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="676"/>
         <source>Join with a link...</source>
         <translation>通过链接加入...</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="472"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="670"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="684"/>
         <source>Copy room link</source>
         <translation>复制房间链接</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="586"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="214"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="225"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Reconnect</source>
         <translation>重新连接</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="243"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
         <source>Close room for everybody</source>
         <translation>为所有人关闭房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="243"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="709"/>
         <source>Leave room</source>
         <translation>离开房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="701"/>
         <source>Close room</source>
         <translation>关闭房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="702"/>
         <source>Close &quot;%1&quot; for everybody? Members will be disconnected and the room will be deleted.</source>
         <translation>为所有人关闭“%1”？成员将被断开连接，房间将被删除。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="709"/>
         <source>Leave &quot;%1&quot;?</source>
         <translation>离开“%1”？</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="719"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="733"/>
         <source>Invitation from %1</source>
         <translation>来自 %1 的邀请</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="722"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="736"/>
         <source>%1 members · modes %2 · host %3</source>
         <translation>%1 位成员 · 模式 %2 · 主机 %3</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="737"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="751"/>
         <source>Public room announced by a friend</source>
         <translation>好友公布的公开房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="738"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="752"/>
         <source>Public room announced by a friend of a friend</source>
         <translation>好友的好友公布的公开房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="741"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="755"/>
         <source>%1 members · modes %2 · features: %3 · host %4</source>
         <translation>%1 位成员 · 模式 %2 · 功能：%3 · 主机 %4</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="13"/>
         <location filename="../gui/BlueChatMainPage.ui" line="95"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="130"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="780"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="141"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="772"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="794"/>
         <source>BlueChat</source>
         <translation>BlueChat</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="772"/>
         <source>Please choose one of your identities.</source>
         <translation>请选择你的一个身份。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="841"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="855"/>
         <source>No topic</source>
         <translation>无话题</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="845"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
         <source>Set by %1 on %2</source>
         <translation>由 %1 于 %2 设置</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Try again</source>
         <translation>重试</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="870"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
         <source>Not connected to the room</source>
         <translation>未连接到房间</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="871"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="885"/>
         <source>You are muted in this room</source>
         <translation>你在这个房间被禁言了</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="872"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
         <source>The room is moderated (+m): only voiced members can talk</source>
         <translation>此房间处于审核模式 (+m)：只有有发言权的成员可以发言</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
         <source>Message #%1   (Enter sends, Shift+Enter new line, Tab completes nicknames, %2)</source>
         <translation>发送到 #%1 的消息   （Enter 发送，Shift+Enter 换行，Tab 补全昵称，%2）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="257"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="271"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
         <source>Send a picture...</source>
         <translation>发送图片...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
         <source>Send a picture (disabled in this room)</source>
         <translation>发送图片（此房间已禁用）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="258"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="272"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="900"/>
         <source>Share a file...</source>
         <translation>分享文件...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="900"/>
         <source>Share a file (disabled in this room)</source>
         <translation>分享文件（此房间已禁用）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="901"/>
         <source>Send a picture or share a file. You can also paste a picture with Ctrl+V.</source>
         <translation>发送图片或分享文件。你也可以用 Ctrl+V 粘贴图片。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>OWNER</source>
         <translation>所有者</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>ADMINS</source>
         <translation>管理员</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>MODERATORS</source>
         <translation>版主</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>VOICE</source>
         <translation>发言权</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>MEMBERS</source>
         <translation>成员</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="923"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="937"/>
         <source>%1
 %2
 Role: %3%4</source>
@@ -711,130 +761,130 @@ Role: %3%4</source>
 角色：%3%4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="924"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="938"/>
         <source>
 Muted</source>
         <translation>
 已禁言</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1075"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1089"/>
         <source>message deleted</source>
         <translation>消息已删除</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1077"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1091"/>
         <source>Invalid signature: this message was not written by this identity and is hidden.</source>
         <translation>签名无效：此消息不是由该身份所写，已被隐藏。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1087"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1127"/>
         <source>[picture]</source>
         <translation>[图片]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1098"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1138"/>
         <source>[picture not available]</source>
         <translation>[图片不可用]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1152"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1192"/>
         <source>Signature verified</source>
         <translation>签名已验证</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1367"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1407"/>
         <source>%1 is typing...</source>
         <translation>%1 正在输入...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1368"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1408"/>
         <source>%1 are typing...</source>
         <translation>%1 正在输入...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1369"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1409"/>
         <source>Several people are typing...</source>
         <translation>多人正在输入...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1495"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1535"/>
         <source>Usage: /%1 &lt;nick&gt;</source>
         <translation>用法：/%1 &lt;昵称&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1497"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1537"/>
         <source>Unknown or ambiguous nick: %1</source>
         <translation>未知或不明确的昵称：%1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1522"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
         <source>Topic: %1</source>
         <translation>话题：%1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1602"/>
         <source>Usage: %1</source>
         <translation>用法：%1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1556"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1604"/>
         <source>Invitation sent.</source>
         <translation>邀请已发送。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1561"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1609"/>
         <source>Modes: %1</source>
         <translation>模式：%1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1618"/>
         <source>Unknown mode. Modes: m (moderated) t (topic lock) i (invite only) p (PGP signed ids) r (no bad reputation) L (listed) I (members invite) c (no colors) k &lt;password&gt; l &lt;limit&gt;</source>
         <translation>未知模式。模式：m（审核）t（锁定话题）i（仅限邀请）p（PGP 签名 ID）r（无不良信誉）L（公开列出）I（成员可邀请）c（无颜色）k &lt;密码&gt; l &lt;上限&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1589"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
         <source>Nicknames come from your identity. Create another identity in People to use another nickname.</source>
         <translation>昵称来自你的身份。要使用其他昵称，请在“人员”中创建另一个身份。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1595"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1643"/>
         <source>Commands: %1</source>
         <translation>命令：%1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1601"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
         <source>Unknown command %1, try %2</source>
         <translation>未知命令 %1，请尝试 %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1673"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1685"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
         <source>Reply</source>
         <translation>回复</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1638"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
         <source>Copy text</source>
         <translation>复制文本</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1697"/>
         <source>Delete message</source>
         <translation>删除消息</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1651"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1699"/>
         <source>Who is %1?</source>
         <translation>%1 是谁？</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1708"/>
         <source>Open link</source>
         <translation>打开链接</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1708"/>
         <source>Open this link in your browser?
 
 %1</source>
@@ -843,118 +893,128 @@ Muted</source>
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="222"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1676"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="233"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1724"/>
         <source>Clear my history</source>
         <translation>清除我的历史记录</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="215"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="226"/>
         <source>Join automatically</source>
         <translation>自动加入</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="220"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="231"/>
         <source>Copy room ID</source>
         <translation>复制房间 ID</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="234"/>
         <source>Clear history</source>
         <translation>清除历史记录</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="234"/>
         <source>Remove the messages of this room from this computer?</source>
         <translation>从这台电脑上删除此房间的消息？</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1114"/>
+        <source>Dice result</source>
+        <translation>掷骰结果</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1115"/>
+        <source>Total</source>
+        <translation>总计</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
         <source>Replying to &lt;b&gt;%1&lt;/b&gt;: %2</source>
         <translation>回复 &lt;b&gt;%1&lt;/b&gt;：%2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1718"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1766"/>
         <source>Mention</source>
         <translation>提及</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1720"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
         <source>Private chat (distant)</source>
         <translation>私聊（远程）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1769"/>
         <source>Who is this?</source>
         <translation>这是谁？</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1722"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1770"/>
         <source>Copy identity ID</source>
         <translation>复制身份 ID</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1727"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1775"/>
         <source>Role</source>
         <translation>角色</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
         <source>Member</source>
         <translation>成员</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1735"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
         <source>Voice (+v)</source>
         <translation>发言权 (+v)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1736"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1784"/>
         <source>Moderator (@)</source>
         <translation>版主 (@)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1737"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1785"/>
         <source>Admin (&amp;)</source>
         <translation>管理员 (&amp;)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1740"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
         <source>Unmute</source>
         <translation>解除禁言</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1742"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1790"/>
         <source>Mute...</source>
         <translation>禁言...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1743"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1791"/>
         <source>Kick...</source>
         <translation>踢出...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1744"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1792"/>
         <source>Ban...</source>
         <translation>封禁...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1816"/>
         <source>Private chat</source>
         <translation>私聊</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1816"/>
         <source>Could not start a distant chat (error %1).</source>
         <translation>无法开始远程聊天（错误 %1）。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1777"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1825"/>
         <source>Identity %1</source>
         <translation>身份 %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1780"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1828"/>
         <source>%1 — %2
 %3
 Created: %4</source>
@@ -963,89 +1023,89 @@ Created: %4</source>
 创建于：%4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1830"/>
         <source>Signed by a PGP key (%1)</source>
         <translation>由 PGP 密钥签名 (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1831"/>
         <source>Anonymous identity</source>
         <translation>匿名身份</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1836"/>
         <source>
 Role: %1, in the room since %2</source>
         <translation>
 角色：%1，自 %2 起在房间中</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1838"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1886"/>
         <source>Room link copied to the clipboard. Anyone with it can ask to join%1.</source>
         <translation>房间链接已复制到剪贴板。任何拥有它的人都可以请求加入%1。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1839"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1887"/>
         <source> (invited identities only: +i)</source>
         <translation>（仅限受邀身份：+i）</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1938"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1986"/>
         <source>The picture is too big.</source>
         <translation>图片太大。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1944"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1992"/>
         <source>Send a picture</source>
         <translation>发送图片</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1945"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1993"/>
         <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
         <translation>图片 (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1957"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2005"/>
         <source>Cannot read this picture.</source>
         <translation>无法读取此图片。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2011"/>
         <source>Pictures are disabled in this room.</source>
         <translation>此房间已禁用图片。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Send picture</source>
         <translation>发送图片</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Send the pasted picture to the room?</source>
         <translation>将粘贴的图片发送到房间？</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1988"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2036"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1996"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2044"/>
         <source>Share a file with the room</source>
         <translation>与房间分享文件</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2002"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2050"/>
         <source>Could not share this file.</source>
         <translation>无法分享此文件。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2060"/>
         <source>Preparing %1 (hashing)... the link is sent when it is ready.</source>
         <translation>正在准备 %1（计算哈希）... 准备好后会发送链接。</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2033"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2081"/>
         <source>Hashing %1 takes too long, giving up.</source>
         <translation>%1 的哈希计算耗时过长，已放弃。</translation>
     </message>
@@ -1614,78 +1674,78 @@ Role: %1, in the room since %2</source>
 <context>
     <name>EmojiStickerPicker</name>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="953"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="991"/>
         <source>Recently used (nothing yet)</source>
         <translation>最近使用（暂无）</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="818"/>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="953"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="854"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="991"/>
         <source>Recently used</source>
         <translation>最近使用</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="819"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="855"/>
         <source>Smileys &amp; Emotion</source>
         <translation>笑脸和情感</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="820"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="856"/>
         <source>People &amp; Body</source>
         <translation>人物和身体</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="821"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="857"/>
         <source>Animals &amp; Nature</source>
         <translation>动物和自然</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="822"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="858"/>
         <source>Food &amp; Drink</source>
         <translation>食物和饮料</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="823"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="859"/>
         <source>Activities</source>
         <translation>活动</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="824"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="860"/>
         <source>Travel &amp; Places</source>
         <translation>旅行和地点</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="825"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="861"/>
         <source>Objects</source>
         <translation>物品</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="826"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="862"/>
         <source>Symbols</source>
         <translation>符号</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="827"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="863"/>
         <source>Stickers</source>
         <translation>贴纸</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="865"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="901"/>
         <source>BlueChat</source>
         <translation>BlueChat</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="868"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="904"/>
         <source>My stickers</source>
         <translation>我的贴纸</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="1015"/>
         <source>No emoji found</source>
         <translation>未找到表情</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="1015"/>
         <source>Search results</source>
         <translation>搜索结果</translation>
     </message>
@@ -1990,19 +2050,44 @@ Hosted by identity %2</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="149"/>
+        <location filename="../BlueChatPlugin.cpp" line="150"/>
         <source>About BlueChat</source>
         <translation>关于 BlueChat</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="150"/>
+        <location filename="../BlueChatPlugin.cpp" line="151"/>
         <source>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;Secure group chat rooms between distant identities.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;No central server: rooms live on the computers of their members, like chat lobbies, and keep working while the owner is offline&lt;/li&gt;&lt;li&gt;Everything said in a room is encrypted with a room key; friends that only relay cannot read it&lt;/li&gt;&lt;li&gt;Every message is signed by its author&lt;/li&gt;&lt;li&gt;Owner, admins, moderators and voice, IRC like modes and commands&lt;/li&gt;&lt;li&gt;Editable name and topic, chat features chosen by the admins&lt;/li&gt;&lt;li&gt;Colors without HTML, markup, emoji, stickers and pictures&lt;/li&gt;&lt;/ul&gt;</source>
         <translation>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;远程身份之间的安全群聊房间。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;没有中央服务器：房间像聊天大厅一样存在于成员的电脑上，所有者离线时也能继续运行&lt;/li&gt;&lt;li&gt;房间中所说的一切都用房间密钥加密；只负责转发的好友无法读取&lt;/li&gt;&lt;li&gt;每条消息都由作者签名&lt;/li&gt;&lt;li&gt;所有者、管理员、版主和发言权，类似 IRC 的模式和命令&lt;/li&gt;&lt;li&gt;可编辑的名称和话题，由管理员选择的聊天功能&lt;/li&gt;&lt;li&gt;无需 HTML 的颜色、标记、表情、贴纸和图片&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="160"/>
+        <location filename="../BlueChatPlugin.cpp" line="161"/>
         <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
         <translation>&lt;p&gt;版本 %1.%2.%3（提交 %4）&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <location filename="../BlueChatPlugin.cpp" line="195"/>
+        <source>BlueChat: secure, encrypted group chat rooms between distant identities, with moderation.</source>
+        <translation>BlueChat：远程身份之间安全、加密的群聊房间，带管理功能。</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="28"/>
+        <source>Usage: /roll [count]d[sides] [+ ...]</source>
+        <translation>用法：/roll [数量]d[面数] [+ ...]</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="29"/>
+        <source>Invalid dice expression.</source>
+        <translation>无效的骰子表达式。</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="31"/>
+        <source>Invalid dice: %1</source>
+        <translation>无效的骰子：%1</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="31"/>
+        <source>Dice limits: 1-100 dice, 2-1000 sides.</source>
+        <translation>骰子限制：1-100 个骰子，2-1000 面。</translation>
     </message>
 </context>
 <context>

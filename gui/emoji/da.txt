@@ -1,0 +1,742 @@
+😀	grinende ansigt	grinende ansigt|glad|smilende ansigt|smiley
+😃	grinende ansigt med store øjne	grinende ansigt med store øjne|glad|smiler|smiley
+😄	grinende ansigt med smilende øjne	grinende ansigt med smilende øjne|glad|smil|smileøjne|smiley
+😁	strålende ansigt med smilende øjne	strålende ansigt med smilende øjne|ansigt der griner|glad|smiley
+😆	grinende ansigt med lukkede øjne	grinende ansigt med lukkede øjne|glad|grinende ansigt med åben mund og lukkede øjne|lukkede øjne|smil|smil med lukkede øjne
+😅	grinende ansigt med sveddråbe	grinende ansigt med sveddråbe|åben mund|grine|sved
+🤣	ruller rundt på gulvet af grin	ruller rundt på gulvet af grin|ansigt|griner|gulv|ler|ruller
+😂	ansigt med glædestårer	ansigt med glædestårer|glad|glæde|tårer
+🙂	let smilende ansigt	let smilende ansigt|ansigt|smil
+🙃	omvendt ansigt	omvendt ansigt|ansigt|omvendt|på hovedet
+😉	blinkende ansigt	blinkende ansigt|ansigt|ansigt der blinker|blink
+😊	smilende ansigt og øjne	smilende ansigt og øjne|smil med smileøjne|smileøjne
+😇	smilende ansigt med glorie	smilende ansigt med glorie|engel|glorie|smil|uskyldig
+🥰	smilende ansigt med tre hjerter	smilende ansigt med tre hjerter|forelsket|forgude|kærlighed|være lun på
+😍	smilende ansigt med hjerteøjne	smilende ansigt med hjerteøjne|hjerteøjne|hjerter|kærlighed
+🤩	benovet	benovet|ansigt|leende|øjne|stjerne
+😘	kyssende ansigt	kyssende ansigt|ansigt|sender kys
+😗	kysseansigt	kysseansigt|ansigt|kys|kysser
+😚	kysseansigt med lukkede øjne	kysseansigt med lukkede øjne|ansigt|kys|lukkede øjne
+😙	kysseansigt med smilende øjne	kysseansigt med smilende øjne|ansigt|smilende øjne
+😋	nydende ansigt	nydende ansigt|ansigt|god mad|smil
+😛	ansigt med tungen ude	ansigt med tungen ude|ansigt|række tunge
+😜	ansigt med tungen ude og blinkende øje	ansigt med tungen ude og blinkende øje|blink|blinke|drille|række tunge
+🤪	skørt ansigt	skørt ansigt|fjoget|fjollet|lille|øje|stort
+😝	ansigt med tungen ude og sammenknebne øjne	ansigt med tungen ude og sammenknebne øjne|ansigt|rækker tunge
+🤑	ansigt med dollartegn	ansigt med dollartegn|ansigt|mund|penge
+🤗	krammende ansigt	krammende ansigt|ansigt|knus|knuser|kram|kramme
+🤭	ansigt med hånd over munden	ansigt med hånd over munden|ups
+🤫	tyssende ansigt	tyssende ansigt|stille|tysse
+🤔	tænkende ansigt	tænkende ansigt|ansigt|tænkende|tanker
+🤐	ansigt med lynlåsmund	ansigt med lynlåsmund|ansigt|lynlås|mund
+🤨	ansigt med løftet øjenbryn	ansigt med løftet øjenbryn|mistro|skepsis
+😐	neutralt ansigt	neutralt ansigt|ingen kommentar|pokeransigt
+😑	udtryksløst ansigt	udtryksløst ansigt|ingen kommentar|pokeransigt
+😶	ansigt uden mund	ansigt uden mund|ansigt|mund|stille|tavs
+😏	ansigt med smørret grin	ansigt med smørret grin|ansigt|smørret
+😒	uimponeret ansigt	uimponeret ansigt|ansigt|ikke glad
+🙄	ansigt med rullende øjne	ansigt med rullende øjne|ansigt|øjne|rullende
+😬	sammenbidt ansigt	sammenbidt ansigt|ansigt|lave grimasse
+🤥	løgneransigt	løgneransigt|ansigt|lang næse|løgn|lyver|pinocchio
+😌	lettet ansigt	lettet ansigt|ansigt|lettelse
+😔	eftertænksomt ansigt	eftertænksomt ansigt|ansigt|eftertænksom|nedslået
+😪	søvnigt ansigt	søvnigt ansigt|ansigt|dyb søvn|træt
+🤤	savlende ansigt	savlende ansigt|ansigt|savl|savler
+😴	sovende ansigt	sovende ansigt|ansigt|sove|søvn|zzz
+😷	ansigt med mundbind	ansigt med mundbind|doktor|forkølet|læge|maske|mundbind|syg
+🤒	ansigt med termometer	ansigt med termometer|ansigt|syg|termometer
+🤕	ansigt med bandage	ansigt med bandage|ansigt|bandage|skade|smerte
+🤢	ansigt med kvalme	ansigt med kvalme|bræk|kaste op|kvalme|opkast|syg
+🤮	ansigt, der kaster op	ansigt, der kaster op|ansigt|der kaster op|opkast|syg
+🤧	nysende ansigt	nysende ansigt|forkølet|lommetørklæde|nys|nyser|prosit|pudser næse|syg|sygdom
+🥵	svedende ansigt	svedende ansigt|feber|hedeslag|rød i hovedet|svede|varm
+🥶	frysende ansigt	frysende ansigt|blåfrossen|forfrysning|fryse|istap|kold
+🥴	ørt ansigt	ørt ansigt|beruset|bølget mund|småfuld|svimmel|uens øjne
+😵	svimmelt ansigt	svimmelt ansigt|ansigt|ør|svimmel
+🤯	hoved, der eksploderer	hoved, der eksploderer|chokeret|der eksploderer|hoved
+🤠	ansigt med cowboyhat	ansigt med cowboyhat|ansigt|cowboy|cowboyhat|cowgirl|hat
+🥳	festansigt	festansigt|fejring|fest|hat|truthorn
+😎	smilende ansigt med solbriller	smilende ansigt med solbriller|cool|sej|smil med solbriller|solbriller
+🤓	nørdansigt	nørdansigt|ansigt|nørd
+🧐	ansigt med monokel	ansigt med monokel|gammeldags
+😕	forvirret ansigt	forvirret ansigt|ansigt
+😟	bekymret ansigt	bekymret ansigt|ansigt|bekymret|bekymring
+🙁	lidt trist ansigt	lidt trist ansigt|ansigt|trist
+☹️	trist ansigt	trist ansigt|ansigt|trist
+😮	ansigt med åben mund	ansigt med åben mund|ansigt
+😯	tavst ansigt	tavst ansigt|stille ansigt
+😲	overrasket ansigt	overrasket ansigt|chokeret
+😳	rødmende ansigt	rødmende ansigt|omtumlet|ør|røde kinder|rødme
+🥺	bønfaldende ansigt	bønfaldende ansigt|barmhjertighed|bede|hundeøjne|trygle
+😦	måbende ansigt med åben mund	måbende ansigt med åben mund|åben mund|ansigt
+😧	forpint ansigt	forpint ansigt|ansigt|lider|smerte
+😨	bange ansigt	bange ansigt|frygt
+😰	ansigt med åben mund og koldsved	ansigt med åben mund og koldsved|åben mund|blå i ansigtet|koldsved
+😥	skuffet men lettet ansigt	skuffet men lettet ansigt|puha|skuffet med lettet
+😢	grædende ansigt	grædende ansigt|ansigt|ked af det|tårer
+😭	stortudende ansigt	stortudende ansigt|græde|hulke|stortude|ulykkelig
+😱	skrigende ansigt	skrigende ansigt|angst|skriget
+😖	forbistret ansigt	forbistret ansigt|ansigt|forbandet
+😣	stædigt ansigt	stædigt ansigt|udholdenhed
+😞	skuffet ansigt	skuffet ansigt|ansigt
+😓	ansigt med koldsved	ansigt med koldsved|ansigt
+😩	udmattet ansigt	udmattet ansigt|udkørt|udmattet
+😫	træt ansigt	træt ansigt|ansigt
+🥱	gabende ansigt	gabende ansigt|gab|træt|uinteresseret
+😤	fnysende ansigt	fnysende ansigt|hånligt ansigt|jeg vandt
+😡	surt ansigt	surt ansigt|rød|vred|vredt ansigt
+😠	vredt ansigt	vredt ansigt|ansigt|vred
+🤬	ansigt med symboler på munden	ansigt med symboler på munden|bande
+😈	glad lilla djævel	glad lilla djævel|fantasi|griner|smil
+👿	sur lilla djævel	sur lilla djævel|dæmon|horn|sur
+💀	kranium	kranium|dødningehoved|kranie
+☠️	kranium og korslagte knogler	kranium og korslagte knogler|død|korslagte knogler|kranie|kranium|monster
+💩	bæ	bæ|bunke bæ|dynge lort|lort
+🤡	klovneansigt	klovneansigt|ansigt|klovn
+👹	uhyre	uhyre|japansk uhyre|monster|trold
+👺	ånd	ånd|japansk ånd
+👻	spøgelse	spøgelse|ansigt|eventyr|fantasi|gespenst|monster|væsen
+👽	rumvæsen	rumvæsen|alien|ufo
+👾	alien-monster	alien-monster|alien|rummet|rumvæsen|ufo
+🤖	robot	robot|ansigt|monster|robotansigt
+😺	smilende kat	smilende kat|glad kat
+😸	grinende kat	grinende kat|kat
+😹	kat med glædestårer	kat med glædestårer|kat
+😻	glad kat med hjerteøjne	glad kat med hjerteøjne|kat smiler
+😼	kat med ironisk smil	kat med ironisk smil|ironisk kat
+😽	kyssende kat	kyssende kat|kat|kysser
+🙀	overrasket kat	overrasket kat|chokeret kat
+😿	grædende kat	grædende kat|kat græder
+😾	sur kat	sur kat|surmulende kat
+❤️	rødt hjerte	rødt hjerte|hjerte
+🧡	orange hjerte	orange hjerte|følelser|hjerte|orange
+💛	gult hjerte	gult hjerte|følelser|gul|hjerte
+💚	grønt hjerte	grønt hjerte|følelser|grøn|hjerte
+💙	blåt hjerte	blåt hjerte|blå|følelser|hjerte
+💜	violet hjerte	violet hjerte|følelser|hjerte|violet
+🖤	sort hjerte	sort hjerte|hjerte|ondskab|ondt|sort
+🤍	hvidt hjerte	hvidt hjerte|hjerte|hvid
+🤎	brunt hjerte	brunt hjerte|brun|hjerte
+💔	knust hjerte	knust hjerte|ulykkelig kærlighed
+❣️	hjerte som udråbstegn	hjerte som udråbstegn|hjerte|tegnsætning|udråbstegn
+💕	to hjerter	to hjerter|kærlighed|romantik
+💞	roterende hjerter	roterende hjerter|følelser|hjerter
+💓	bankende hjerte	bankende hjerte|hjerte|kærlighed|romantik
+💗	voksende hjerte	voksende hjerte|følelser|hjerte|kærlighed|nervøs
+💖	hjerte med stjerner	hjerte med stjerner|følelser|funkle|kærlighed
+💘	hjerte med pil	hjerte med pil|amor|følelser|hjerte|kærlighed
+💝	hjerte med bånd	hjerte med bånd|bånd|følelser|hjerte
+💯	100 point	100 point|100|alle rigtige|hundrede|point
+💢	vrede	vrede|følelse|tegn for vrede
+💥	kollision	kollision|følelser|kollitionstegn
+💫	svimmel	svimmel|følelser|se stjerner
+💦	sveddråber	sveddråber|følelser|sved
+💨	smutter	smutter|er løbet|følelser|løber væk
+💬	taleboble	taleboble|tale
+💭	tankeboble	tankeboble|tanke
+💤	søvnig	søvnig|følelse|snorke|sove
+👋	vinker	vinker|hånd
+🤚	løftet håndryg	løftet håndryg|bagside af hånd|hånd|håndryg|løftet hånd
+🖐️	hånd med spredte fingre	hånd med spredte fingre|finger|hånd|krop|spredte
+✋	løftet hånd	løftet hånd|hånd|krop
+🖖	vulcan-hilsen	vulcan-hilsen|finger|hånd|krop|spock|vulcan
+👌	ok-tegn	ok-tegn|OK-håndtegn|OK-tegn
+🤌	samlede fingre	samlede fingre|fingre|gestus|håndtegn|sammenknebne|sarkastisk|udspørge
+🤏	lidt vist med tommel- og pegefinger	lidt vist med tommel- og pegefinger|lidt
+✌️	v-tegn	v-tegn|V-tegn|yeah
+🤞	krydsede fingre	krydsede fingre|finger|håb|hånd|held og lykke|krop|krydser fingre
+🤟	elsker dig-gestus	elsker dig-gestus|Elsker dig|Hånd
+🤘	djævletegn	djævletegn|finger|hånd|heavy metal|horn|metal|rock
+🤙	ring til mig-hånd	ring til mig-hånd|hånd|krop|opringning|ringer|telefonhånd
+👈	peger mod venstre	peger mod venstre|finger|finger peger til venstre|pegefinger|peger til venstre
+👉	peger mod højre	peger mod højre|finger|finger peger til højre|pegefinger|peger til højre
+👆	peger opad	peger opad|finger|finger peger op|pegefinger|peger op
+🖕	langefinger	langefinger|finger|hånd|krop
+👇	peger nedad	peger nedad|finger|finger peger ned|pegefinger|peger ned
+☝️	rækker finger op	rækker finger op|finger|hånd|krop|op|pege|pegefinger
+👍	tommelfinger op	tommelfinger op|håndtegn|OK
+👎	tommelfinger ned	tommelfinger ned|håndtegn|nedstemt
+✊	løftet knytnæve	løftet knytnæve|hånd|knytnæve|knyttet|slå
+👊	knytnæve	knytnæve|hånd|knyttet hånd
+🤛	venstrevendt knytnæve	venstrevendt knytnæve|hånd|hånd knyttet mod venstre|knytnæve|knyttet hånd|venstre|venstrevendt
+🤜	højrevendt knytnæve	højrevendt knytnæve|hånd|hånd knyttet mod højre|højre|højrevendt|knytnæve|knyttet hånd
+👏	klappende hænder	klappende hænder|applaus|bifald|klapper|klapsalve
+🙌	løftede hænder	løftede hænder|begge hænder oppe|hænderne over hovedet|hurra|juhu
+👐	åbne hænder	åbne hænder|åbne hænder-tegn|håndtegn
+🤲	håndflader samlet og løftet	håndflader samlet og løftet|bøn
+🤝	håndtryk	håndtryk|aftale|enighed|hænder|hilsen|mødes
+🙏	foldede hænder	foldede hænder|bøn|namaste|namasté
+✍️	skrivende hånd	skrivende hånd|hånd|skrive
+💅	neglelak	neglelak|kosmetik|manicure|negle
+🤳	selfie	selfie|arm|foto|kamera|mobiltelefon|tager selfies|telefon
+💪	armmuskler	armmuskler|muskel|stærk
+🧠	hjerne	hjerne|intelligent
+👀	øjne	øjne|ansigt|se
+👁️	øje	øje|krop
+👅	tunge	tunge|krop|smage
+👄	mund	mund|ansigt|krop|læber
+👶	baby	baby|barn|menneske
+🧒	barn	barn|ungt menneske
+👦	dreng	dreng|menneske|person|ung
+👧	pige	pige|menneske|person|ung
+🧑	voksen	voksen|person
+👨	mand	mand|menneske|person
+👩	kvinde	kvinde|menneske|person
+🧓	ældre menneske	ældre menneske|gammel person|voksen
+👴	gammel mand	gammel mand|mand|menneske
+👵	gammel kvinde	gammel kvinde|kvinde|menneske
+🙍	Utilfreds person	Utilfreds person|alvorlig mine|udtryk|utilfreds
+🙎	surmulende person	surmulende person|gestus|surmule
+🙅	signalerer nej	signalerer nej|forbudt|nej
+🙆	signalerer ok	signalerer ok|allright|ansigt
+💁	person vender håndfladen op	person vender håndfladen op|hjælp
+🙋	person med løftet hånd	person med løftet hånd|hej|løftet hånd
+🙇	bukker	bukker|undskyld
+🤦	slå sig for panden	slå sig for panden|ansigt|dumt|facepalm|hånd|irriteret|skepsis
+🤷	trækker på skuldrene	trækker på skuldrene|aner det ikke|ligeglad|ligegyldigt|pas|tvivl|ved det ikke
+👮	politibetjent	politibetjent|betjent|politi
+🕵️	detektiv	detektiv|spion
+💂	garder	garder|garderofficer|gardist
+👷	bygningsarbejder	bygningsarbejder|arbejder|byggeri
+🤴	prins	prins|kongelig|kongesøn|krone|royal
+👸	prinsesse	prinsesse|eventyr|menneske
+🧙	magiker	magiker|magi|mand
+🧚	fe	fe|magi
+🧛	vampyr	vampyr|Dracula|levende død
+🧜	havvæsen	havvæsen|hav|havfolk|havfrue
+🧝	elver	elver|magi
+🧞	magisk ånd	magisk ånd|lampe|magi
+🧟	zombie	zombie|levende død
+🏃	løber	løber|løbetræning|maraton|sport
+💃	danser	danser|dans
+🕺	dansende mand	dansende mand|dans|danser|mand
+👯	personer med kaninører	personer med kaninører|kvinder|ører
+🧘	lotusstilling	lotusstilling|meditation|yoga
+🛌	person i seng	person i seng|hotel|sove
+👪	familie	familie|barn|far|menneske|mor
+👫	mand og kvinde hånd i hånd	mand og kvinde hånd i hånd|par
+🐶	hundehoved	hundehoved|dyr|hoved|hund|kæledyr
+🐱	kattehoved	kattehoved|dyr|hoved|kat
+🐭	musehoved	musehoved|dyr|hoved|mus
+🐹	hamsterhoved	hamsterhoved|hamster|kæledyr
+🐰	kaninhoved	kaninhoved|dyr|hoved|kanin
+🦊	rævehoved	rævehoved|ræv
+🐻	bjørnehoved	bjørnehoved|bjørn
+🐼	pandahoved	pandahoved|panda
+🐨	koala	koala|dyr
+🐯	tigerhoved	tigerhoved|dyr|hoved|tiger
+🦁	løvehoved	løvehoved|hoved|løve|løven|stjernetegn
+🐮	kohoved	kohoved|dyr|hoved|ko
+🐷	grisehoved	grisehoved|dyr|gris|hoved
+🐸	frø	frø|frøhoved
+🐵	abehoved	abehoved|abe|dyr|hoved
+🙈	ikke se	ikke se|tre vise aber
+🙉	ikke høre	ikke høre|tre vise aber
+🙊	ikke tale	ikke tale|tre vise aber
+🐔	høne	høne|dyr
+🐧	pingvin	pingvin|dyr
+🐦	fugl	fugl|dyr
+🐤	kylling	kylling|dyr
+🦆	and	and|andrik|dyr|fugl|svømmefugl
+🦅	ørn	ørn|dyr|fugl
+🦉	ugle	ugle|dyr|fugl|klog|klogskab|vis|visdom
+🦇	flagermus	flagermus|dyr|nat|vampyr
+🐺	ulvehoved	ulvehoved|ulv
+🐗	vildsvin	vildsvin|dyr
+🐴	hestehoved	hestehoved|dyr|hest
+🦄	enhjørningehoved	enhjørningehoved|hoved
+🐝	honningbi	honningbi|bi|dyr
+🐛	larve	larve|dyr|sommerfuglelarve|tusindben
+🦋	sommerfugl	sommerfugl|dyr|insekt|sommer|vinger
+🐌	snegl	snegl|dyr|langsom
+🐞	mariehøne	mariehøne|dyr
+🐜	myre	myre|dyr
+🕷️	edderkop	edderkop|insekt
+🐢	skildpadde	skildpadde|dyr
+🐍	slange	slange|dyr
+🦎	firben	firben|dyr|krybdyr|reptil
+🦖	T-Rex	T-Rex|Tyrannosaurus Rex
+🐙	blæksprutte	blæksprutte|dyr
+🦑	sprutte	sprutte|arme|blæk|blæksprutte|bløddyr|flerarmet|havdyr|mad|multitasking
+🦀	krabbe	krabbe|krebsen|stjernetegn
+🐠	tropisk fisk	tropisk fisk|dyr|fisk
+🐬	delfin	delfin|dyr
+🐳	hval med vandsprøjt	hval med vandsprøjt|dyr|hval
+🦈	haj	haj|dyr|fisk
+🐊	krokodille	krokodille|dyr
+🐘	elefant	elefant|dyr
+🦒	giraf	giraf|dyr|pletter
+🐪	dromedar	dromedar|dyr|pukkel
+🐿️	jordegern	jordegern|egern
+🦔	pindsvin	pindsvin|pigge
+🌵	kaktus	kaktus|kaktusplante|plante
+🎄	juletræ	juletræ|jul|træ
+🌲	nåletræ	nåletræ|stedsegrøn|træ
+🌳	løvtræ	løvtræ|løvfældende træ
+🌴	palme	palme|palmetræ
+🌱	spire	spire|plantespire
+🌿	urt	urt|blade
+☘️	kløver	kløver|plante
+🍀	firkløver	firkløver|held|heldig|kløver
+🍁	ahornblad	ahornblad|ahorn|efterår|efterårsblad
+🍂	faldende blade	faldende blade|blade|efterårsblade
+🍄	svamp	svamp|plante
+🌷	tulipan	tulipan|blomst
+🌹	rose	rose|blomst
+🥀	vissen blomst	vissen blomst|afblomstret|blomst|visnet|vissen
+🌺	hibiscus	hibiscus|blomst|hawaiiblomst
+🌸	kirsebærblomst	kirsebærblomst|blomst|blomstrende kirsebær|kirsebær
+🌼	blomst	blomst|gul blomst
+🌻	solsikke	solsikke|blomst
+🌞	sol med ansigt	sol med ansigt|ansigt|sol
+🌝	fuldmåne med ansigt	fuldmåne med ansigt|fuldmåne|fuldmåneansigt|måne med ansigt|måneansigt
+🌙	halvmåne	halvmåne|tiltagende måne
+⭐	stjerne	stjerne
+🌟	blinkende stjerne	blinkende stjerne|lysende stjerne|lyser|skinner|stjerneskin
+✨	stjerner	stjerner|skinne|stjerne
+⚡	højspænding	højspænding|advarsel|fare
+🔥	ild	ild|flamme
+🌈	regnbue	regnbue|regn|vejr
+☀️	sol	sol|lys|solskin|stråler|vejr
+⛅	sol bag sky	sol bag sky|sky|sol
+☁️	sky	sky|vejr
+🌧️	sky med regn	sky med regn|regn|sky|vejr
+⛈️	sky med lyn og regn	sky med lyn og regn|regn|sky|torden|vejr
+❄️	snefnug	snefnug|kulde|sne|vejr
+☃️	snemand	snemand|kulde|sne|vejr
+🌊	bølge	bølge|havbølge|vandbølge
+💧	dråbe	dråbe|dråbe sved|følelser|koldsved
+🌍	globus med Europa og Afrika	globus med Europa og Afrika|Afrika|Europa|jorden
+🍏	grønt æble	grønt æble|æble|frugt|grøn
+🍎	rødt æble	rødt æble|æble|frugt|rød
+🍐	pære	pære|frugt
+🍊	appelsin	appelsin|citrus|frugt|mandarin
+🍋	citron	citron|citrus|frugt|gul
+🍌	banan	banan|frugt
+🍉	vandmelon	vandmelon|frugt|sommer
+🍇	vindruer	vindruer|frugt|vin
+🍓	jordbær	jordbær|bær|frugt
+🫐	blåbær	blåbær|bær|blå
+🍒	kirsebær	kirsebær|frugt
+🍑	fersken	fersken|frugt
+🥭	mango	mango|frugt|tropisk
+🍍	ananas	ananas|frugt
+🥥	kokosnød	kokosnød|palme
+🥝	kiwifrugt	kiwifrugt|frugt|kiwi|mad
+🍅	tomat	tomat|grøntsag
+🥑	avokado	avokado|avocado|frugt|mad
+🍆	aubergine	aubergine|grøntsag
+🥔	kartoffel	kartoffel|grøntsag|mad|rodfrugt
+🥕	gulerod	gulerod|grøntsag|mad|rodfrugt
+🌽	majs	majs|majskolbe
+🌶️	chili	chili|peber|plante|stærk
+🥒	agurk	agurk|grøntsag|mad|pickle
+🥦	broccoli	broccoli|kål
+🧄	hvidløg	hvidløg|smag
+🧅	løg	løg|give smag
+🥜	jordnødder	jordnødder|jordnød|nød|nødder|peanut|peanuts|snack
+🍞	brød	brød|bage
+🥐	croissant	croissant|brød|fransk|mad|morgenbrød|morgenmad
+🥖	flute	flute|baguette|brød|franskbrød|mad
+🥨	kringle	kringle|saltkringle
+🧀	et stykke ost	et stykke ost|ost
+🥚	æg	æg|mad
+🍳	stegepande	stegepande|madlavning|spejlæg|stegepande med æg
+🥓	bacon	bacon|gris|kød|mad|svinekød
+🥩	kødudskæring	kødudskæring|bøf|kotelet|lammekotelet|svinekotelet
+🍗	kyllingelår	kyllingelår|kylling
+🍖	kød	kød|kødben
+🌭	hotdog	hotdog|frankfurter|pølse
+🍔	hamburger	hamburger|burger
+🍟	pomfritter	pomfritter|pomfrit|pommes frites
+🍕	pizza	pizza|pizzastykke|stykke pizza
+🥪	sandwich	sandwich|brød
+🌮	taco	taco|mexicansk
+🌯	burrito	burrito|mexicansk
+🥗	grøn salat	grøn salat|grøn|mad|salat
+🍝	spaghetti	spaghetti|pasta|restaurant
+🍜	nudler	nudler|ramen-nudler|restaurant|skål nudler
+🍲	gryde med mad	gryde med mad|gryde|gryderet|suppe
+🍛	ris og karry	ris og karry|curry|ris
+🍣	sushi	sushi|sushi-restaurant
+🍱	bento	bento|bentoboks|boks
+🥟	dumpling	dumpling|gyōza|jiaozi|pierogi|potsticker
+🍤	dybstegt reje	dybstegt reje|reje
+🍙	riskugle	riskugle|onigiri|ris
+🍚	ris	ris|restaurant|skål ris
+🍦	softice	softice|is
+🍩	donut	donut|kage
+🍪	småkage	småkage|kage
+🎂	fødselsdagskage	fødselsdagskage|kage|lagkage
+🍰	lagkage	lagkage|et stykke kage|kage
+🧁	cupcake	cupcake|bagværk|kager|muffin
+🍫	chokolade	chokolade|et stykke chokolade
+🍬	bolsje	bolsje|slik
+🍭	slikkepind	slikkepind|slik
+🍯	honning	honning|honningkrukke|krukke honning
+🍼	sutteflaske	sutteflaske|flaske|mælk
+🥛	glas mælk	glas mælk|drik|drikke|glas|mælk
+☕	varm drik	varm drik|dampende|drik|drikkevare|kaffe|te|varm
+🍵	tekrus	tekrus|kop|te|varm te
+🍶	sake	sake|flaske sake|sakeflaske|sakekop
+🍾	flaske med flyvende prop	flaske med flyvende prop|bar|drik|flaske|prop
+🍷	vinglas	vinglas|et glas vin|hvidvin|rødvin
+🍸	cocktailglas	cocktailglas|cocktail|martini
+🍹	tropisk drink	tropisk drink|cocktail
+🍺	ølkrus	ølkrus|krus|krus øl|ølglas
+🍻	skålende ølkrus	skålende ølkrus|krus|krus øl|ølglas|ølkrus|skål
+🥂	skål	skål|drikke|fejring|glas|skåle
+🥃	fladbundet glas	fladbundet glas|shotglas|shots|spiritus|sprut|whisky
+🧃	brik	brik|juicebrik
+🧉	mate	mate|drik
+🧊	isterning	isterning|isbjerg|kold
+⚽	fodbold	fodbold|bold
+🏀	basketball	basketball|bold|sport
+🏈	amerikansk fodbold	amerikansk fodbold|football|sport
+⚾	baseball	baseball|bold
+🎾	tennis	tennis|bold|sport|tennisbold|tennisbold og ketsjer
+🏐	volleyball	volleyball|bold|spil
+🏉	rugbybold	rugbybold|bold|rugby|sport
+🎱	billard	billard|billardkugle|pool
+🏓	bordtennis	bordtennis|bat|bold|bord|pingpong|spil|tennis
+🏸	badminton	badminton|fjerbold|ketsjer|spil
+🏒	ishockey	ishockey|hockey|is|ishockeystav og puck|puck|spil|stav
+🥅	målnet	målnet|mål|net|sport
+⛳	golfhul med flag	golfhul med flag|golf
+🏹	bue og pil	bue og pil|bue|bueskytte|pil|skytten|stjernetegn|våben
+🎣	fiskestang	fiskestang|fiskeri|fiskestang med fisk
+🥊	boksehandske	boksehandske|bokse|boksning|handske|sport
+🥋	karatedragt	karatedragt|judo|kampsport|karate|sport|taekwondo|uniform
+⛸️	skøjte	skøjte|is
+🎿	ski	ski|skisport
+🛷	kælk	kælk|slæde
+🏂	snowboarder	snowboarder|snowboard|snowboarding|sport
+🏋️	vægtløfter	vægtløfter|løfter|vægt
+🤸	person slår vejrmølle	person slår vejrmølle|gymnastik|menneske|person|sport|vejrmølle
+⛹️	person, der dribler med en bold	person, der dribler med en bold|bold|der dibler med en bold|der dribler med en bold|drible|person
+🤺	fægter	fægter|fægtning|person|sport|sværd
+🏇	hestevæddeløb	hestevæddeløb|galop|hest|hestesport|jockey|væddeløbshest
+🏊	svømmer	svømmer|sport|svømme|svømning
+🏄	surfer	surfer|sport|surfing
+🚴	cyklist	cyklist|cykel
+🏆	pokal	pokal|præmie|trofæ
+🥇	guldmedalje	guldmedalje|førsteplads|førstepræmie|guld|medalje|vinder
+🥈	sølvmedalje	sølvmedalje|andenplads|andenpræmie|medalje|sølv|vinder
+🥉	bronzemedalje	bronzemedalje|bronze|medalje|tredjeplads|tredjepræmie|vinder
+🏅	sportsmedalje	sportsmedalje|medalje
+🎖️	militærmedalje	militærmedalje|dekoreret|fejring|medalje|militær
+🎗️	mindebånd	mindebånd|bånd|fejring|minde
+🎫	billet	billet|entré|forlystelse|underholdning
+🎟️	adgangsbillet	adgangsbillet|adgang|billet|entré|entrébillet
+🎪	cirkus	cirkus|cirkustelt|telt
+🎭	masker	masker|teater
+🎨	palet	palet|farver|kunstner|maler
+🎬	klaptræ	klaptræ|film|filmklapper|klapper
+🎤	mikrofon	mikrofon|karaoke|sang|synge
+🎧	hovedtelefon	hovedtelefon|høretelefon|lytte|musik
+🎼	partitur	partitur|g-nøgle|musik
+🎹	klaver	klaver|instrument|keyboard|musik|musikinstrument
+🥁	tromme	tromme|musik|rytme|trommestikker
+🎷	saxofon	saxofon|instrument|musik|musikinstrument|sax
+🎺	trompet	trompet|instrument|musik|musikinstrument
+🎸	guitar	guitar|instrument|musik|musikinstrument|strengeinstrument
+🎻	violin	violin|instrument|musik|musikinstrument|strengeinstrument
+🎲	terning	terning|terningspil
+♟️	skakbrik	skakbrik|bonde|skak|undværlig
+🎯	pletskud	pletskud|plet
+🎳	bowling	bowling|bowlingkugle|spille
+🎮	videospil	videospil|controller|håndcontroller
+🕹️	joystick	joystick|spil|videospil
+🧩	brik til puslespil	brik til puslespil|brik|puslespil|sammenhængende|spor
+🎉	bordbombe	bordbombe|fest|nytår
+🎊	konfetti	konfetti|fest|konfettidåse|konfettiregn
+🎈	ballon	ballon|fest|fødselsdag
+🎁	gave	gave|fødselsdag|overraskelse|pakke
+🎀	sløjfe	sløjfe|fejring
+🎃	græskarmand	græskarmand|græskar|græskarlygte|halloween
+🎆	fyrværkeri	fyrværkeri|fest|nytår
+🎇	stjernekaster	stjernekaster|fyrværkeri|nytår
+🧨	kanonslag	kanonslag|dynamit|eksplosiv|fyrværkeri
+🚗	bil	bil|køretøj
+🚕	taxa	taxa|bil|køretøj|taxi
+🚙	firehjulstrækker	firehjulstrækker|fritid|jeep|køretøj
+🚌	bus	bus|køretøj
+🚎	trolleybus	trolleybus|bus|køretøj|sporvogn|trolley
+🏎️	racerbil	racerbil|bil|racerløb
+🚓	politibil	politibil|politi
+🚑	ambulance	ambulance|køretøj
+🚒	brandbil	brandbil|brand|køretøj
+🚐	minibus	minibus|bus
+🚚	lastbil	lastbil|køretøj|levering|transport|truck
+🚜	traktor	traktor|køretøj
+🛴	løbehjul	løbehjul|transportmiddel
+🚲	cykel	cykel|tohjulet
+🛵	scooter	scooter|transportmiddel
+🏍️	motorcykel	motorcykel|racerløb
+🚨	politiblink	politiblink|politi|politilys|rødt blink|rotorblink
+🚔	politibil forfra	politibil forfra|kørende politibil|politi
+🚍	bus forfra	bus forfra|bus|forfra|kørende|køretøj
+🚘	bil forfra	bil forfra|bil|fartøj|kørende
+🚖	taxa forfra	taxa forfra|kørende taxa
+🚡	svævebane	svævebane|fartøj|gondol|kabel|svæve
+🚠	kabelbane	kabelbane|bjerg|fartøj|gondol|kabel
+🚟	luftbane	luftbane|fartøj|hængende|togbane
+🚃	togvogn	togvogn|tog
+🚋	vogn	vogn|køretøj|sporvogn|trolleybus
+🚞	bjergbane	bjergbane|svævebane
+🚝	monorail	monorail|køretøj
+🚄	lyntog	lyntog|tog
+🚅	højhastighedstog	højhastighedstog|tog
+🚈	letbane	letbane|køretøj|tog
+🚂	lokomotiv	lokomotiv|damplokomotiv|tog
+🚆	tog	tog|køretøj
+🚇	metro	metro|køretøj|undergrund|undergrundsbane
+🚊	sporvogn	sporvogn|køretøj|trolleybus
+🚉	togstation	togstation|station|tog
+✈️	fly	fly|flyvemaskine
+🛫	flyafgang	flyafgang|afgang|afrejse|fartøj|fly|indtjekning
+🛬	flyankomst	flyankomst|ankomme|ankomst|fartøj|fly|landing
+🛩️	lille fly	lille fly|fly|lille flyvemaskine
+💺	sæde	sæde|plads|stol
+🛰️	satellit	satellit|fartøj|rummet
+🚀	raket	raket|fartøj|rumfartøj|rummet|rumskib
+🛸	ufo	ufo|flyvende tallerken
+🚁	helikopter	helikopter|fartøj
+🛶	kano	kano|båd|transportmiddel
+⛵	sejlbåd	sejlbåd|båd
+🚤	speedbåd	speedbåd|båd
+🛳️	passagerskib	passagerskib|fartøj|passager|skib
+⛴️	færge	færge|båd
+🚢	skib	skib|fartøj
+⚓	anker	anker|båd|skib|værktøj
+⛽	tankstation	tankstation|benzinpumpe
+🚧	byggeri	byggeri|spærring
+🚦	trafiklys	trafiklys|lys|signal|trafik
+🗺️	verdenskort	verdenskort|kort|verden
+🗿	statue	statue|Moai|Moai-statue|stenstatue
+🗽	Frihedsgudinden	Frihedsgudinden|frihed|gudinde
+🗼	Tokyo Tower	Tokyo Tower|Tokyo
+🏰	slot	slot|bygning
+🏯	japansk slot	japansk slot|bygning|slot
+🏟️	stadion	stadion
+🎡	pariserhjul	pariserhjul|forlystelse|forlystelsespark|tivoli
+🎢	rutsjebane	rutsjebane|forlystelse|forlystelsespark|tivoli
+🎠	karrusel	karrusel|karruselhest|karruseltur|køre i karrusel
+⛲	springvand	springvand|fontæne
+⛱️	parasol	parasol|paraply|regn|sol|vejr
+🏖️	strand med parasol	strand med parasol|parasol|strand
+🏝️	øde ø	øde ø|ø|øde
+🏜️	ørken	ørken|kaktus|sol
+🌋	vulkan	vulkan|vulkanudbrud
+⛰️	bjerg	bjerg
+🏔️	sneklædt bjerg	sneklædt bjerg|bjerg|koldt|sne
+🗻	Fuji-bjerget	Fuji-bjerget|bjerg|Fuji
+🏕️	camping	camping|telt
+⛺	telt	telt|camping
+🏠	hus	hus|bygning|hjem
+🏡	hus med have	hus med have|have|hjem
+🏢	kontorbygning	kontorbygning|bygning|kontor
+🏥	hospital	hospital|bygning|doktor|læge|medicin|sygehus
+🏦	bank	bank|bygning
+🏨	hotel	hotel|bygning
+🏪	døgnkiosk	døgnkiosk|kiosk|købmand
+🏫	skole	skole|bygning
+⛪	kirke	kirke|bygning|kors|kristen|religion
+🕌	moské	moské|islam|muslim|religion
+🌃	stjernehimmel	stjernehimmel|nat|stjerner
+🌆	by i solnedgang	by i solnedgang|aften|by|højhuse|solnedgang
+🌅	solopgang	solopgang|morgensol
+🌄	solopgang over bjerge	solopgang over bjerge|bjerge|morgensol
+🌉	bro i mørke	bro i mørke|bro i natten|nat
+⌚	ur	ur|armbåndsur
+📱	mobil	mobil|mobiltelefon
+💻	bærbar computer	bærbar computer|pc
+⌨️	tastatur	tastatur|computer|keyboard
+🖥️	stationær computer	stationær computer|computer|stationær
+🖨️	printer	printer|computer|stationær
+🖱️	computermus	computermus|computer|knap|mus
+💽	cd-rom	cd-rom|disk
+💾	diskette	diskette|computer
+💿	cd	cd|dvd
+📀	dvd	dvd|blu-ray|cd|computer|disk|optisk
+📷	kamera	kamera|video
+📸	kamera med blitz	kamera med blitz|blitz|kamera|video
+📹	videokamera	videokamera|kamera|video
+🎥	filmkamera	filmkamera|biograf|film|filme
+📞	telefonrør	telefonrør|kommunikation
+☎️	telefon	telefon|fastnet
+📺	tv	tv|fjernsyn
+📻	radio	radio|æteren
+🎙️	studiemikrofon	studiemikrofon|mikrofon|musik|studie
+⏰	vækkeur	vækkeur|alarm|ur
+⏳	timeglas med løbende sand	timeglas med løbende sand|sand|tid|timeglas
+📡	parabolantenne	parabolantenne|parabol|satellit
+🔋	batteri	batteri|opladet|opladning
+🔌	stik	stik|elektricitet|elektrisk|ledning
+💡	elpære	elpære|ide|idé|lys ide
+🔦	lommelygte	lommelygte|lygte
+🕯️	stearinlys	stearinlys|lys
+💸	flyvende penge	flyvende penge|forbrug|penge|penge med vinger
+💵	dollarseddel	dollarseddel|dollar|penge
+💶	euroseddel	euroseddel|euro|penge
+💰	pengepose	pengepose|dollar|penge
+💳	kreditkort	kreditkort|bank|kort|kredit|penge
+💎	ædelsten	ædelsten|juvel|romantik
+⚖️	vægt	vægt|balance|jura|retfærdighed|stjernetegn|værktøj
+🔧	skruenøgle	skruenøgle|svensknøgle|værktøj
+🔨	hammer	hammer|værktøj
+⚒️	hammer og hakke	hammer og hakke|hakke|hammer|værktøj
+🛠️	hammer og skruenøgle	hammer og skruenøgle|hammer|skruenøgle|svensknøgle|værktøj
+⛏️	hakke	hakke|mine|værktøj
+🔩	møtrik og bolt	møtrik og bolt|bolt|møtrik|værktøj
+⚙️	tandhjul	tandhjul|gear|værktøj
+🧲	magnet	magnet|hestesko|magnetisk|tiltrækning
+🔫	vandpistol	vandpistol|pistol|revolver|våben
+💣	bombe	bombe|følelse
+🔪	køkkenkniv	køkkenkniv|kniv
+🗡️	dolk	dolk|daggert|kniv|våben
+⚔️	korslagte sværd	korslagte sværd|korslagt|sværd|våben
+🛡️	skjold	skjold|våben
+🔮	krystalkugle	krystalkugle|spådom|spådomskunst
+🧿	nazaramulet	nazaramulet|det onde øje|lykkebringer|nazar|perle|talisman
+💈	barber	barber|barbersalon
+⚗️	kolbe	kolbe|kemi|værktøj
+🔭	teleskop	teleskop|astronomi|redskab|værktøj|videnskab
+🔬	mikroskop	mikroskop|naturfag|redskab|værktøj|videnskab
+💊	pille	pille|læge|medicin
+💉	sprøjte	sprøjte|indsprøjtning|injektion|læge|medicin
+🧬	dna	dna|biolog|evolution|gen|genetik|liv
+🦠	mikrobe	mikrobe|amøbe|bakterie|virus
+🧪	reagensglas	reagensglas|eksperiment|forskning|kemi|kemiker|laboratorium
+🌡️	termometer	termometer|vejr
+🧹	kost	kost|feje|heks|rengøring
+🧺	kurv	kurv|indkøb|picnic|vasketøj
+🧻	papirrulle	papirrulle|køkkenrulle|toiletpapir
+🚽	toilet	toilet|wc
+🛁	badekar	badekar|bad|karbad
+🔑	nøgle	nøgle|adgangskode|password
+🗝️	gammel nøgle	gammel nøgle|gammel|lås|nøgle
+🚪	dør	dør|lukket dør
+🛋️	sofa og lampe	sofa og lampe|hotel|lampe|sofa
+🛏️	seng	seng|hotel|sove
+🧸	bamse	bamse|bjørn|legetøj|plys
+🖼️	ramme med billede	ramme med billede|billede|kunst|maleri|museum|ramme
+🛍️	indkøbsposer	indkøbsposer|hotel|pose|shopping
+🛒	indkøbsvogn	indkøbsvogn|butik|forretning|indkøb|køb|shopping|vogn
+✉️	konvolut	konvolut|brev|e-mail|mail
+📧	mail	mail|brev|kommunikation
+📦	pakke	pakke|kasse
+📫	lukket postkasse med hævet flag	lukket postkasse med hævet flag|post|postkasse med flag op
+📝	notat	notat|blyant|kommunikation|memo
+📄	dokument	dokument|side
+📅	kalender	kalender|dato
+📆	kalenderblok	kalenderblok|afrivningskalender|kalender
+📈	opadgående graf	opadgående graf|graf|tendens
+📉	nedadgående graf	nedadgående graf|graf|tendens
+📊	søjlediagram	søjlediagram|diagram
+📋	clipboard	clipboard|udklipsholder
+📌	tegnestift	tegnestift|stift
+📍	rund tegnestift	rund tegnestift|stift|tegnestift
+📎	papirclips	papirclips|clips
+✂️	saks	saks|værktøj
+🗑️	papirkurv	papirkurv|skraldespand
+🔒	lukket hængelås	lukket hængelås|låst
+🔓	åben hængelås	åben hængelås|åben lås|låst op
+🔐	lukket hængelås med nøgle	lukket hængelås med nøgle|lås med nøgle|låst|sikker
+📚	bøger	bøger|bog
+📖	åben bog	åben bog|bog|læse
+🔗	link	link|link-tegn
+✏️	blyant	blyant|skrive
+🖊️	kuglepen	kuglepen|pen
+🔍	forstørrelsesglas til venstre	forstørrelsesglas til venstre|forstørrelse|forstørrelsesglas|søgning|værktøj
+🔎	forstørrelsesglas til højre	forstørrelsesglas til højre|forstørrelse|forstørrelsesglas|søgning|værktøj
+✅	hvidt flueben	hvidt flueben|markering
+☑️	afkrydsningsfelt med flueben	afkrydsningsfelt med flueben|✓|felt|flueben
+✔️	flueben	flueben|✓|markering
+❌	kryds	kryds|×|annuller|gange|markering|multiplikation|x
+❎	krydsknap	krydsknap|kvadrat|mærke|x
+➕	plus	plus|+|matematik|plustegn|tegn
+➖	minus	minus|-|−|matematik|minustegn|tegn
+➗	dividere	dividere|÷|division|divisionstegn|matematik|tegn
+✖️	gange	gange|×|annuller|multiplikation|multiplikationstegn|tegn|x
+♾️	uendelig	uendelig|ubegrænset|uendelighed|uendelighedstegn|universel
+❓	rødt spørgsmålstegn	rødt spørgsmålstegn|?|spørgsmål|spørgsmålstegn|tegn|tegnsætning
+❔	hvidt spørgsmålstegn	hvidt spørgsmålstegn|omrids|spørgsmål|tegn|tegnsætning
+❗	rødt udråbstegn	rødt udråbstegn|!|tegnsætning|udråbstegn
+❕	hvidt udråbstegn	hvidt udråbstegn|omrids|tegnsætning|udråb|udråbstegn
+‼️	dobbelt udråbstegn	dobbelt udråbstegn|!|!!|tegnsætning|udråbstegn
+⁉️	udråbstegn og spørgsmålstegn	udråbstegn og spørgsmålstegn|spørgsmål|tegn|tegnsætning|udråbstegn
+⚠️	advarselsskilt	advarselsskilt|advarsel
+🚫	ingen adgang	ingen adgang|adgang forbudt
+⛔	adgang forbudt	adgang forbudt|adgang|forbudt|ingen adgang|trafik
+📛	navneskilt	navneskilt|navn|skilt
+🔞	forbudt for under 18	forbudt for under 18|ingen under 18
+📵	mobiltelefoner forbudt	mobiltelefoner forbudt|ingen mobiltelefoner
+🚭	rygning forbudt	rygning forbudt|rygning ikke tilladt
+♻️	genbrug	genbrug|genbrugssymbol
+🔰	japansk begyndersymbol	japansk begyndersymbol|grønt og gult
+💠	ruder med prik	ruder med prik|geometisk|ruder
+🌀	cyklon	cyklon|svimmel|tornado|tyfon
+🔴	rød cirkel	rød cirkel|cirkel|geometrisk|rød
+🟠	orange cirkel	orange cirkel|cirkel|orange
+🟡	gul cirkel	gul cirkel|cirkel|gul
+🟢	grøn cirkel	grøn cirkel|cirkel|grøn
+🔵	blå cirkel	blå cirkel|blå|cirkel|geometrisk
+🟣	lilla cirkel	lilla cirkel|cirkel|lilla
+⚫	sort cirkel	sort cirkel|cirkel|geometrisk
+⚪	hvid cirkel	hvid cirkel|cirkel|geometrisk
+🟥	rødt kvadrat	rødt kvadrat|kvadrat|rød
+🟩	grønt kvadrat	grønt kvadrat|grøn|grønt|kvadrat
+🟦	blåt kvadrat	blåt kvadrat|blå|blåt|kvadrat
+⬛	stort sort kvadrat	stort sort kvadrat|geometrisk|kvadrat
+⬜	stort hvidt kvadrat	stort hvidt kvadrat|geometrisk|kvadrat
+🔶	stor orange ruder	stor orange ruder|geometrisk|orange|ruder
+🔷	stor blå ruder	stor blå ruder|blå|geometrisk|ruder
+🔺	op-trekant	op-trekant|op|rød trekant|trekant
+🔻	ned-trekant	ned-trekant|ned|rød trekant|trekant
+➡️	pil mod højre	pil mod højre|øst|pil|retning|verdenshjørne
+⬅️	pil mod venstre	pil mod venstre|pil|retning|verdenshjørne|vest
+⬆️	opadvendt pil	opadvendt pil|nord|pil|pil op|retning|verdenshjørne
+⬇️	nedadvendt pil	nedadvendt pil|ned|pil|retning|syd|verdenshjørne
+↗️	opadvendt pil mod højre	opadvendt pil mod højre|nordøst|pil|retning
+↘️	nedadvendt pil mod højre	nedadvendt pil mod højre|pil|retning|sydøst
+↙️	nedadvendt pil mod venstre	nedadvendt pil mod venstre|pil|retning|sydvest
+↖️	opadvendt pil mod venstre	opadvendt pil mod venstre|nordvest|pil|retning
+↕️	op- og nedadvendt pil	op- og nedadvendt pil|pil
+↔️	pil mod venstre og højre	pil mod venstre og højre|pil
+🔄	vandrette cirkulære pile mod uret	vandrette cirkulære pile mod uret|cirkulære pile|mod uret|vandrette pile
+🔃	lodrette cirkulære pile med uret	lodrette cirkulære pile med uret|cirkulære pile|genindlæs|lodrette pile|med uret|vertikale pile
+🔙	BACK-pil	BACK-pil|tilbage-pil|venstrepil
+🔚	END-pil	END-pil|venstrepil
+🔛	ON!-dobbeltpil	ON!-dobbeltpil|dobbeltpil|ON!|ON!-pil
+🔜	SOON-pil	SOON-pil|snart med højrepil|snart-tegn
+🔝	TOP-pil	TOP-pil|pil peger op|toppil
+🆗	OK	OK|OK-tegn
+🆒	COOL-knap	COOL-knap|cool-tegn
+🆕	NEW-knap	NEW-knap|nyhed|nyt-tegn
+🆓	FREE-knap	FREE-knap|gratis-tegn
+🆙	UP!-knap	UP!-knap|OP!-tegn|UP!-tegn
+🆘	SOS	SOS|hjælp|SOS-signal|SOS-tegn
+🔢	tal	tal|1234|symbol for tal
+🔤	latinske alfabet	latinske alfabet|abc|symbol for latinske alfabet
+©️	copyright	copyright|copyright-tegn|ophavsret
+®️	registreret varemærke	registreret varemærke|registreret
+™️	varemærke	varemærke|TM
+ℹ️	information	information|i|informationskilde|turistinformation
+🔔	klokke	klokke
+🔕	ingen klokke	ingen klokke|ingen lyd|klokke med streg over
+📢	elektrisk megafon	elektrisk megafon|højttaler|offentlig tale|tale
+📣	megafon	megafon|kommunikation
+🎵	node	node|musik
+🎶	noder	noder|musik|node
+💲	dollartegn	dollartegn|dollar
+✳️	ottetakket spids stjerne	ottetakket spids stjerne|*|asterisk
+❇️	funkle	funkle|*
+〰️	bølgestreg	bølgestreg|bølget|tegn|tegnsætning
+➰	krølle	krølle|løkke|loop
+🏁	ternet flag	ternet flag|motorsport|ternet
+🚩	trekantet flag	trekantet flag|post
+🏳️	hvidt flag	hvidt flag|blafrende
+🏴	sort flag	sort flag|blafrende
+🏳️‍🌈	regnbueflag	regnbueflag|pride|regnbue
+🏴‍☠️	piratflag	piratflag|pirat|plyndre|skat|sørøver|sørøverflag

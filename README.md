@@ -54,6 +54,7 @@ The plugin library is written to `plugins/BlueChat/lib/`.
 Texts are in `lang/BlueChat_<language>.ts`. Open one in Qt Linguist, translate, and rebuild: lrelease runs during the build and the translations are built into the plugin. BlueChat then follows the language chosen in RetroShare.
 
 - After changing texts in the code or the `.ui` files: `lupdate BlueChat.pro` refreshes the `.ts` files.
+- Emoji names and search keywords are in `gui/emoji/<language>.txt` (from Unicode CLDR, one emoji per line). A language without a file uses the English keywords.
 - New language: add `lang/BlueChat_<code>.ts` to `TRANSLATIONS` in `BlueChat.pro` and to `BLUECHAT_TS_FILES` in `CMakeLists.txt`, then run `lupdate`.
 
 ## Install

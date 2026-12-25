@@ -1,0 +1,755 @@
+😀	leveä hymy	leveä hymy|hymy|kasvot|naama|virnistys
+😃	hymy suu auki	hymy suu auki|auki|hymy|kasvot|naama|suu
+😄	hymyilevät silmät ja suu	hymyilevät silmät ja suu|auki|hymy|kasvot|naama|silmä|suu
+😁	virnistys ja hymyilevät silmät	virnistys ja hymyilevät silmät|hymy|kasvot|naama|silmä|virnistys
+😆	hymy ja tiukasti suljetut silmät	hymy ja tiukasti suljetut silmät|auki|hymy|naama|nauru|suu|tyytyväinen
+😅	hymy ja kylmänhiki	hymy ja kylmänhiki|auki|hiki|hymy|kylmä|naama
+🤣	nauraa kippurassa	nauraa kippurassa|kasvot|kippura|naama|nauraa
+😂	kasvot naurunkyynelissä	kasvot naurunkyynelissä|ilo|itkunauru|naama|naurunkyyneleet
+🙂	pieni hymy	pieni hymy|hymy|naama
+🙃	ylösalainen naama	ylösalainen naama|naama|väärinpäin|ylösalainen
+😉	silmänisku	silmänisku|flirtti|huumori|kasvot|naama|salaisuus|silmä
+😊	punastunut hymy	punastunut hymy|hymy|naama|punastunut|silmä
+😇	hymy ja sädekehä	hymy ja sädekehä|enkeli|hymy|naama|sädekehä|satu|viaton
+🥰	hymy ja kolme sydäntä	hymy ja kolme sydäntä|ihailla|ihastunut|rakastunut
+😍	hymy ja sydänsilmät	hymy ja sydänsilmät|hymy|naama|rakkaus|silmä|sydän
+🤩	tähtisilmä	tähtisilmä|kasvot|naama|silmät|tähdet|virnistys
+😘	lentosuukko	lentosuukko|naama|pusu|sydän
+😗	pusunaama	pusunaama|naama|pusu|suudelma|suukko
+😚	pusunaama ja suljetut silmät	pusunaama ja suljetut silmät|naama|pusu|silmä|suljettu
+😙	pusunaama ja hymyilevät silmät	pusunaama ja hymyilevät silmät|hymy|naama|pusu|silmä
+😋	herkullista ruokaa nauttinut	herkullista ruokaa nauttinut|herkullinen|hymy|naama|nam|nami|nautiskeleva
+😛	kieli ulkona	kieli ulkona|kieli|naama
+😜	kieli ulkona ja silmänisku	kieli ulkona ja silmänisku|kieli|naama|silmä|silmänisku|vitsi
+🤪	mielipuoli	mielipuoli|eripari|silmät|virne
+😝	kieli ulkona ja silmät tiukasti kiinni	kieli ulkona ja silmät tiukasti kiinni|kamala|kieli|maku|naama|silmä
+🤑	dollarisilmät ja rahasuu	dollarisilmät ja rahasuu|naama|raha|suu
+🤗	halaava naama	halaava naama|halaus|hali|naama
+🤭	käsi suun edessä	käsi suun edessä|lipsahdus
+🤫	hyssyttelevä	hyssyttelevä|hiljentää|hyssyttää
+🤔	mietteliäs	mietteliäs|naama
+🤐	vetoketjusuu	vetoketjusuu|naama|suu|vetoketju
+🤨	kohotetut kulmakarvat	kohotetut kulmakarvat|epäilevä|kasvot|naama|skeptinen
+😐	naama peruslukemilla	naama peruslukemilla|naama|neutraali|tunteeton
+😑	ilmeetön	ilmeetön|kasvot|naama|tunteeton|tyhjä
+😶	naama ilman suuta	naama ilman suuta|hiljaa|hiljainen|naama|suu
+😏	virnistys	virnistys|huvittunut|hymy|naama|virne
+😒	ei naurata	ei naurata|naama|onneton
+🙄	silmien pyöritys	silmien pyöritys|naama|pyörivä|silmät
+😬	irvistävä	irvistävä|irvistys|naama
+🤥	valehteleva	valehteleva|kasvot|valehdella|valehtelija
+😌	helpottunut	helpottunut|helpotus|naama
+😔	pohdiskeleva	pohdiskeleva|ajatteleva|lannistunut|mietteliäs|naama
+😪	unelias	unelias|naama|uni
+🤤	kuolaava	kuolaava|kasvot|kuola|kuolata|naama
+😴	nukkuva	nukkuva|naama|uni|zzz
+😷	naama ja hengityssuoja	naama ja hengityssuoja|flunssa|lääkäri|lääke|naama|sairas|suoja
+🤒	naama ja kuumemittari	naama ja kuumemittari|kasvot|kipeä|kuume|lämpö|lämpömittari|naama|sairas
+🤕	naama ja pääside	naama ja pääside|kipeä|naama|side|vamma
+🤢	pahoinvoiva	pahoinvoiva|kasvot|oksentaa|pahoinvoida
+🤮	oksentava	oksentava|naama|oksentaa|pahoinvointi|yrjötä
+🤧	aivastava	aivastava|aivastaa|aivastus|kasvot|naama|terveydeksi
+🥵	kuumottava	kuumottava|hikoilee|kuumeinen|kuumissaan|lämpöhalvaus|punanaama
+🥶	paleleva	paleleva|jääpuikot|jäätynyt|kylmä|kylmettynyt|sininen naama
+🥴	tokkurainen naama	tokkurainen naama|aaltoileva suu|heikotus|huppelissa|päissään|silmät sikkaralla
+😵	tajuton	tajuton|huimaus|kuollut|naama|pyörtyvä|tuupertuva
+🤯	räjähdys päässä	räjähdys päässä|järkytys|naama|paukku|raju|sokki
+🤠	cowboy-hattu	cowboy-hattu|cowboy|hattu|kasvot
+🥳	juhliva	juhliva|hattu|juhla|juhlia|pilli
+😎	aurinkolasihymy	aurinkolasihymy|aurinko|aurinkolasit|cool|hymy
+🤓	nörtti	nörtti|jänöhammas|naama|silmälasit
+🧐	monokkeli silmässä	monokkeli silmässä|kalkkis|vanhanaikainen
+😕	hämmentynyt	hämmentynyt|häkeltynyt|hämmennys|naama
+😟	huolestunut	huolestunut|huoli|naama
+🙁	hieman surullinen	hieman surullinen|naama|surullinen
+☹️	surullinen	surullinen|naama|suru|tuomitseva
+😮	yllättynyt	yllättynyt|auki|empatia|naama|suu
+😯	järkyttynyt	järkyttynyt|naama|sanaton|yllättynyt
+😲	ällistynyt	ällistynyt|ihmetys|järkyttynyt|naama|tosi
+😳	punastunut naama	punastunut naama|naama|punastunut|tyrmistynyt
+🥺	anova	anova|koiranpentuilme|sääli
+😦	surullinen ja suu auki	surullinen ja suu auki|auki|naama|surullinen|suu
+😧	ahdistunut	ahdistunut|ahdistus|hätä|naama
+😨	pelokas	pelokas|naama|pelästynyt|pelko
+😰	avoin suu ja kylmänhiki	avoin suu ja kylmänhiki|auki|hiki|kylmä|naama|sininen|suu
+😥	pettynyt mutta helpottunut	pettynyt mutta helpottunut|helpottunut|huh|naama|pettynyt
+😢	itkevä	itkevä|itku|kyynel|naama|surullinen
+😭	ääneen itkevä	ääneen itkevä|itku|kyynel|naama|nyyhky|surullinen
+😱	pelokas huuto	pelokas huuto|huuto|Munch|naama|pelko|pelokas
+😖	tyrmistynyt	tyrmistynyt|hämmentynyt|naama|pöyristynyt
+😣	kärsivä	kärsivä|hellittämätön|naama|peräänantamaton|sisukas
+😞	pettynyt	pettynyt|naama|pettymys
+😓	kylmänhiki	kylmänhiki|hiki|kylmä|naama
+😩	uupunut	uupunut|naama|poikki|uupumus|väsynyt
+😫	väsynyt	väsynyt|naama|uupumus|väsymys
+🥱	haukotteleva naama	haukotteleva naama|haukotus|kyllästynyt|väsynyt
+😤	höyryä nenästä	höyryä nenästä|naama|voittaja|voitto
+😡	mököttävä	mököttävä|naama|punainen|raivo|suuttunut|vihainen
+😠	vihainen	vihainen|kiukku|naama|raivo|viha
+🤬	sensuroitu suu	sensuroitu suu|kiroilu
+😈	pirullinen hymy ja sarvet	pirullinen hymy ja sarvet|fantasia|hymy|naama|sarvet|satu
+👿	pikkupaholainen	pikkupaholainen|demoni|fantasia|naama|piru|satu
+💀	pääkallo	pääkallo|hirviö|kuolema|naama|ruumis|satu
+☠️	pääkallo ja reisiluut	pääkallo ja reisiluut|hirviö|kuolema|naama|pääkallo|reisiluut|ruumis
+💩	kakkakasa	kakkakasa|hirviö|kakka|lanta|naama|sarjakuva|sonta
+🤡	pelle	pelle|kasvot|klovni
+👹	peikko	peikko|fantasia|hirviö|japanilainen|naama|olio|satu
+👺	hiisi	hiisi|fantasia|hirviö|japanilainen|menninkäinen|naama|olio|satu
+👻	kummitus	kummitus|fantasia|hirviö|naama|olio|satu
+👽	avaruusolio	avaruusolio|alien|olio
+👾	avaruushirviö	avaruushirviö|avaruusmonsteri|avaruusolio|naama|olio
+🤖	robotti	robotti|hirviö|naama|robottinaama
+😺	leveästi hymyilevä kissa	leveästi hymyilevä kissa|auki|hymy|kissa|naama|suu
+😸	virnistävä kissa ja hymyilevät silmät	virnistävä kissa ja hymyilevät silmät|hymy|kissa|naama|silmä|virnistys
+😹	kissa ja naurunkyyneleet	kissa ja naurunkyyneleet|ilo|kissa|kissanaama ja naurunkyyneleet|naama|nauru
+😻	kissa ja sydänsilmät	kissa ja sydänsilmät|hymy|kissa|kissanaama ja sydänsilmät|naama|rakkaus|silmä|sydän
+😼	vinosti hymyilevä kissa	vinosti hymyilevä kissa|hymy|ironinen|kissa|naama|vino
+😽	kissan pusunaama ja suljetut silmät	kissan pusunaama ja suljetut silmät|kissa|naama|pusu|silmä
+🙀	yllättynyt kissa	yllättynyt kissa|kissa|naama|oho|yllättynyt
+😿	itkevä kissa	itkevä kissa|itku|kissa|kyynel|naama|surullinen
+😾	mököttävä kissa	mököttävä kissa|kissa|mököttävä|naama
+❤️	punainen sydän	punainen sydän|sydän
+🧡	oranssi sydän	oranssi sydän|oranssi|sydän
+💛	keltainen sydän	keltainen sydän|keltainen|sydän
+💚	vihreä sydän	vihreä sydän|sydän|vihreä
+💙	sininen sydän	sininen sydän|sininen|sydän
+💜	violetti sydän	violetti sydän|sydän|violetti
+🖤	musta sydän	musta sydän|musta|sydän
+🤍	valkoinen sydän	valkoinen sydän|sydän|valkoinen
+🤎	ruskea sydän	ruskea sydän|ruskea|sydän
+💔	särkynyt sydän	särkynyt sydän|särkyä|särkynyt|sydän
+❣️	sydänhuutomerkki	sydänhuutomerkki|huutomerkki|sydän|välimerkit
+💕	kaksi sydäntä	kaksi sydäntä|rakkaus|sydän
+💞	toisiaan kiertävät sydämet	toisiaan kiertävät sydämet|pyörivä|sydän
+💓	sykkivä sydän	sykkivä sydän|sydän|syke|sykkiä|sykkivä
+💗	kasvava sydän	kasvava sydän|hermostunut|innostunut|kasvava|sydämen syke|sydän
+💖	kimaltava sydän	kimaltava sydän|innostunut|kimalle|sydän
+💘	sydän ja nuoli	sydän ja nuoli|amor|nuoli|romantiikka|sydän
+💝	sydän ja lahjanauha	sydän ja lahjanauha|nauha|sydän|ystävänpäivä
+💯	sata pistettä	sata pistettä|100|pisteet|täydet
+💢	viha	viha|sarjakuva|vihainen
+💥	törmäys	törmäys|pum|sarjakuva
+💫	pyörryttävä	pyörryttävä|sarjakuva|tähti
+💦	hikipisarat	hikipisarat|hiki|sarjakuva|vesi
+💨	pikalähtö	pikalähtö|juoksu|sarjakuva
+💬	puhekupla	puhekupla|ilmapallo|keskustelu|kupla|puhe|sarjakuva
+💭	ajatuskupla	ajatuskupla|ajatus|ilmapallo|kupla|sarjakuva
+💤	zzz	zzz|sarjakuva|uni
+👋	käden heilautus	käden heilautus|heilautus|käsi|vartalo|vilkuttaa|vilkutus
+🤚	kämmenselkä koholla	kämmenselkä koholla|kädenselkä|kädenselkä koholla|kohotettu
+🖐️	nostettu käsi ja sormet erillään	nostettu käsi ja sormet erillään|käsi|levitetty|sormi|vartalo
+✋	nostettu käsi	nostettu käsi|käsi|vartalo
+🖖	vulkanilaisten tervehdys	vulkanilaisten tervehdys|käsi|sormi|spock|vartalo|vulkanilainen
+👌	ok-sormiele	ok-sormiele|käsi|ok|vartalo
+🤌	sormet supussa	sormet supussa|käsi supussa|käsiele|kuulustelu|mitä|sarkastinen|sormet|supussa
+🤏	nipistävä käsi	nipistävä käsi|hippunen|nipistysote|pieni määrä|vähäinen määrä
+✌️	voitonmerkki	voitonmerkki|käsi|v|vartalo|voitto
+🤞	sormet ristissä	sormet ristissä|käsi|narrata|onni|risti|sormi
+🤟	rakastan sinua -ele	rakastan sinua -ele|fanitus|käsi|rakkaus
+🤘	sarviele	sarviele|käsi|rock|sarvet|sormi|vartalo
+🤙	soita minulle	soita minulle|käsi|soita
+👈	vasemmalle osoittava etusormi kämmenselkä katsojaan päin	vasemmalle osoittava etusormi kämmenselkä katsojaan päin|etusormi|kämmenselkä|käsi|osoittaa|sormi|vartalo
+👉	oikealle osoittava etusormi kämmenselkä katsojaan päin	oikealle osoittava etusormi kämmenselkä katsojaan päin|etusormi|kämmenselkä|käsi|osoittaa|sormi|vartalo
+👆	ylös osoittava etusormi kämmenselkä katsojaan päin	ylös osoittava etusormi kämmenselkä katsojaan päin|etusormi|kämmenselkä|käsi|osoittaa|sormi|vartalo|ylös
+🖕	keskisormi	keskisormi|käsi|sormi|vartalo
+👇	alas osoittava etusormi kämmenselkä katsojaan päin	alas osoittava etusormi kämmenselkä katsojaan päin|alas|etusormi|kämmenselkä|käsi|osoittaa|sormi|vartalo
+☝️	ylös osoittava etusormi	ylös osoittava etusormi|etusormi|käsi|osoittaa|sormi|vartalo|ylös
+👍	peukalo ylös	peukalo ylös|+1|käsi|peukalo|vartalo|ylös
+👎	peukalo alas	peukalo alas|-1|alas|käsi|peukalo|vartalo
+✊	nostettu nyrkki	nostettu nyrkki|isku|käsi|nyrkki|puristettu|vartalo
+👊	kohti tuleva nyrkki	kohti tuleva nyrkki|isku|käsi|nyrkki|puristettu|vartalo
+🤛	nyrkki vasemmalle	nyrkki vasemmalle|nyrkki|vasen
+🤜	nyrkki oikealle	nyrkki oikealle|nyrkki|oikea
+👏	käsien taputus	käsien taputus|käsi|taputtaa|vartalo
+🙌	nousevat kädet	nousevat kädet|ele|hurraa|juhla|käsi|nostettu|vartalo
+👐	avoimet kädet	avoimet kädet|avoin|käsi|vartalo
+🤲	kämmenet vierekkäin	kämmenet vierekkäin|anelu
+🤝	kädenpuristus	kädenpuristus|käsi|kätellä|sopimus|tapaaminen
+🙏	kämmenet yhdessä	kämmenet yhdessä|kiitos|kumarrus|pliis|pyyntö|rukous|yläfemma
+✍️	kirjoittava käsi	kirjoittava käsi|käsi|kirjoittaa|vartalo
+💅	kynsilakka	kynsilakka|kosmetiikka|kynsi|kynsihuolto|manikyyri|vartalo
+🤳	selfie	selfie|kamera|omakuva|puhelin
+💪	pullistettu hauis	pullistettu hauis|hauis|lihas|pullistaa|sarjakuva|vartalo
+🧠	aivot	aivot|äly|pää|vartalo|viisas
+👀	silmät	silmät|naama|silmä|vartalo
+👁️	silmä	silmä|pää|vartalo
+👅	kieli	kieli|pää|suu|uhma|vartalo
+👄	suu	suu|huulet|pää|vartalo
+👶	vauva	vauva|lapsi|nuori
+🧒	lapsi	lapsi|lapsuus|nuori|sukupuolineutraali
+👦	poika	poika|miespuolinen|nuori
+👧	tyttö	tyttö|horoskooppi|horoskooppimerkki|neiti|neito|neitsyt|nuori
+🧑	aikuinen	aikuinen|aikaihminen|aikuisuus|keski-ikäinen|sukupuolineutraali|täysikasvuinen
+👨	mies	mies|miespuolinen
+👩	nainen	nainen|naispuolinen
+🧓	vanhus	vanhus|ikäihminen|seniori|sukupuolineutraali|vanha
+👴	vanha mies	vanha mies|mies|vanha
+👵	vanha nainen	vanha nainen|nainen|vanha
+🙍	surullinen henkilö	surullinen henkilö|ele|surullinen
+🙎	mököttävä henkilö	mököttävä henkilö|ele|mököttävä
+🙅	ei-ele	ei-ele|ei|ele|käsi|kielletty
+🙆	ok-ele	ok-ele|ele|käsi|ok
+💁	kämmentä ylöspäin näyttävä henkilö	kämmentä ylöspäin näyttävä henkilö|apu|info|käsi|nenäkäs
+🙋	iloinen henkilö viittaa	iloinen henkilö viittaa|ele|iloinen|käsi|nostettu
+🙇	kumartava henkilö	kumartava henkilö|anteeksi|anteeksipyyntö|ele|kumarrus
+🤦	peittää kasvot kädellä	peittää kasvot kädellä|epätoivo|käsi|kasvot|pettymys
+🤷	olkapäitään kohauttava henkilö	olkapäitään kohauttava henkilö|ei välitä|epäilys|kohauttaa|kohauttaa olkapäitään
+👮	poliisi	poliisi|kyttä
+🕵️	etsivä	etsivä|salapoliisi
+💂	vartija	vartija
+👷	rakennustyöläinen	rakennustyöläinen|hattu|rakennus|työmies
+🤴	prinssi	prinssi|kuninkaallinen
+👸	prinsessa	prinsessa|fantasia|satu
+🧙	velho	velho|maagi|noita|sauva|taikasauva|taikavoima|taikuri|tietäjä
+🧚	keiju	keiju|hyönteismäinen|ilmatar|keijukainen|luonnotar|Oberon|Puck|Titania
+🧛	vampyyri	vampyyri|Dracula|elävä kuollut|hampaat|torahammas|verenhimo|verenimijä
+🧜	merenväki	merenväki|kalanpyrstö|merenhaltija|vedenhaltija|vetehinen
+🧝	haltia	haltia|alf|keiju|keijukainen|Legolas|suippokorva
+🧞	henki	henki|genius|jinni|juno|lamppu
+🧟	zombi	zombi|elävä kuollut|tahdoton|voodoo|zombie
+🏃	juoksija	juoksija|juokseminen|maratoni
+💃	tanssiva nainen	tanssiva nainen|juhlat|nainen|tanssi|tanssija
+🕺	tanssiva mies	tanssiva mies|mies|mies tanssii|tanssi
+👯	puputytöt	puputytöt|korva|nainen|pupu|tanssija|tyttö
+🧘	henkilö lootusasennossa	henkilö lootusasennossa|jooga|mietiskely
+🛌	nukkuja	nukkuja|hotelli|nukkua|uni
+👪	perhe	perhe|äiti|isä|lapsi
+👫	mies ja nainen käsi kädessä	mies ja nainen käsi kädessä|kädestä pitäminen|käsi|mies|nainen|pariskunta
+🐶	koiran naama	koiran naama|koira|lemmikki|naama
+🐱	kissan naama	kissan naama|kissa|lemmikki|naama
+🐭	hiiren naama	hiiren naama|hiiri|naama
+🐹	hamsteri	hamsteri|hamsterin naama|lemmikki|naama
+🐰	jäniksen naama	jäniksen naama|jänis|kani|lemmikki|naama|pupu
+🦊	kettu	kettu|eläin|ketun naama
+🐻	karhu	karhu|karhun naama|naama
+🐼	panda	panda|naama|pandan naama
+🐨	koala	koala|karhu
+🐯	tiikerin naama	tiikerin naama|naama|tiikeri
+🦁	leijona	leijona|horoskooppi|horoskooppimerkki|leijonan naama|naama
+🐮	lehmän naama	lehmän naama|lehmä|naama
+🐷	sian naama	sian naama|naama|sika
+🐸	sammakko	sammakko|naama|sammakon naama
+🐵	apinan naama	apinan naama|apina|naama
+🙈	en näe pahaa	en näe pahaa|apina|ei|ele|kielletty
+🙉	en kuule pahaa	en kuule pahaa|apina|ei|ele|kielletty
+🙊	en puhu pahaa	en puhu pahaa|apina|kielletty
+🐔	kana	kana|lintu
+🐧	pingviini	pingviini|lintu
+🐦	lintu	lintu|pikkulintu|turkoosi
+🐤	tipu	tipu|kananpoika|lintu
+🦆	sorsa	sorsa|lintu
+🦅	kotka	kotka|lintu
+🦉	pöllö	pöllö|lintu|viisas
+🦇	lepakko	lepakko|eläin|vampyyri
+🐺	susi	susi|naama|suden naama
+🐗	villisika	villisika|sika
+🐴	hevosen naama	hevosen naama|hevonen|naama
+🦄	yksisarvinen	yksisarvinen|naama|yksisarvisen naama
+🐝	mehiläinen	mehiläinen|hyönteinen
+🐛	ötökkä	ötökkä|hyönteinen
+🦋	perhonen	perhonen|hyönteinen|sievä
+🐌	etana	etana
+🐞	leppäkerttu	leppäkerttu|hyönteinen
+🐜	muurahainen	muurahainen|hyönteinen
+🕷️	hämähäkki	hämähäkki|hyönteinen
+🐢	kilpikonna	kilpikonna
+🐍	käärme	käärme|horoskooppi|horoskooppimerkki|käärmeenkantaja|viestintuoja
+🦎	lisko	lisko|matelija
+🦖	tyrannosaurus rex	tyrannosaurus rex|dinosaurus|hirmulisko
+🐙	mustekala	mustekala
+🦑	kalmari	kalmari|mustekala|ruoka
+🦀	rapu	rapu|horoskooppi|horoskooppimerkki
+🐠	trooppinen kala	trooppinen kala|kala|trooppinen
+🐬	delfiini	delfiini|flipper
+🐳	suihkuttava valas	suihkuttava valas|naama|suihkuttaa|valas
+🦈	hai	hai|kala
+🐊	krokotiili	krokotiili
+🐘	elefantti	elefantti|norsu
+🦒	kirahvi	kirahvi|läikät
+🐪	kameli	kameli|dromedaari|kyttyrä|yksikyttyräinen
+🐿️	maaorava	maaorava|orava
+🦔	siili	siili|piikikäs
+🌵	kaktus	kaktus|kasvi
+🎄	joulukuusi	joulukuusi|joulu|joulupuu|juhla|kuusi
+🌲	ikivihreä	ikivihreä|kasvi|puu
+🌳	lehtipuu	lehtipuu|kasvi|palmu|puu
+🌴	palmu	palmu|kasvi|puu
+🌱	taimi	taimi|kasvi|verso
+🌿	yrtti	yrtti|kasvi|lehti
+☘️	kolmiapila	kolmiapila|kasvi
+🍀	neliapila	neliapila|kasvi|lehti|nelilehtinen|neljä
+🍁	vaahteranlehti	vaahteranlehti|kasvi|lehti|putoava|vaahtera
+🍂	pudonnut lehti	pudonnut lehti|kasvi|lehti|putoava
+🍄	sieni	sieni|rihmasto
+🌷	tulppaani	tulppaani|kasvi|kukka
+🌹	ruusu	ruusu|kasvi|kukka
+🥀	nuutunut kukka	nuutunut kukka|kukka|nuutunut
+🌺	kiinanruusu	kiinanruusu|kasvi|kukka
+🌸	kirsikankukka	kirsikankukka|kasvi|kirsikka|kukka
+🌼	kukinta	kukinta|kasvi|kukka
+🌻	auringonkukka	auringonkukka|aurinko|kasvi|kukka
+🌞	aurinko kasvoilla	aurinko kasvoilla|kasvot|kuu|paiste|sää|valo
+🌝	täysikuu kasvoilla	täysikuu kasvoilla|kasvot|kuu|sää|valo
+🌙	kuunsirppi	kuunsirppi|kuu|sää|sirppi|taivaankappale
+⭐	valkoinen tähti	valkoinen tähti|tähti
+🌟	loistava tähti	loistava tähti|loiste|säihke|tähti|valo
+✨	säihke	säihke|loiste|tähti
+⚡	korkeajännite	korkeajännite|sähkö|sähköisku|vaara|virta
+🔥	tuli	tuli|liekki|lieska|nuotio
+🌈	sateenkaari	sateenkaari|aurinko|sää|sade
+☀️	aurinko	aurinko|helle|paiste|sää|säteet
+⛅	aurinko pilvessä	aurinko pilvessä|aurinko|pilvi|sää
+☁️	pilvi	pilvi|sää
+🌧️	sadepilvi	sadepilvi|pilvi|sää|sade
+⛈️	ukkospilvi ja sade	ukkospilvi ja sade|pilvi|sää|sade|salama|ukkonen
+❄️	lumihiutale	lumihiutale|hiutale|kylmä|lumi|sää
+☃️	lumiukko	lumiukko|kylmä|lumi|sää
+🌊	aalto	aalto|meri|tyrsky|valtameri|vesi
+💧	pisara	pisara|hiki|sää|tippa|vesi
+🌍	maapallo jossa näkyy Eurooppa ja Afrikka	maapallo jossa näkyy Eurooppa ja Afrikka|Afrikka|Eurooppa|maailma|maapallo
+🍏	vihreä omena	vihreä omena|hedelmä|kasvi|omena|vihreä
+🍎	punainen omena	punainen omena|hedelmä|kasvi|omena|punainen
+🍐	päärynä	päärynä|hedelmä|kasvi
+🍊	mandariini	mandariini|appelsiini|hedelmä|kasvi
+🍋	sitruuna	sitruuna|hedelmä|kasvi|sitrus
+🍌	banaani	banaani|hedelmä|kasvi
+🍉	vesimeloni	vesimeloni|hedelmä|kasvi
+🍇	viinirypäleet	viinirypäleet|hedelmä|kasvi|rypäle|viinirypäle
+🍓	mansikka	mansikka|hedelmä|kasvi|marja
+🫐	mustikat	mustikat|marja|mustikka|sininen
+🍒	kirsikat	kirsikat|hedelmä|kasvi|kirsikka
+🍑	persikka	persikka|hedelmä|kasvi
+🥭	mango	mango|hedelmä|trooppinen
+🍍	ananas	ananas|hedelmä|kasvi
+🥥	kookospähkinä	kookospähkinä|palmu
+🥝	kiivi	kiivi|hedelmä|ruoka
+🍅	tomaatti	tomaatti|kasvi|kasvis|vihannes
+🥑	avokado	avokado|hedelmä|ruoka
+🍆	munakoiso	munakoiso|kasvi|kasvis|vihannes
+🥔	peruna	peruna|ruoka|vihannes
+🥕	porkkana	porkkana|ruoka|vihannes
+🌽	maissintähkä	maissintähkä|kasvi|maissi|tähkä
+🌶️	jalapeno	jalapeno|kasvi|kuuma|paprika|tulinen
+🥒	kurkku	kurkku|ruoka|vihannes
+🥦	parsakaali	parsakaali|broccoli
+🧄	valkosipuli	valkosipuli|mauste
+🧅	sipuli	sipuli|mauste
+🥜	maapähkinä	maapähkinä|pähkinä|ruoka
+🍞	leipä	leipä|pala
+🥐	voisarvi	voisarvi|croissant|leipä|ranskalainen|ruoka
+🥖	patonki	patonki|leipä|ranskalainen|ruoka
+🥨	rinkilä	rinkilä|kierretty|pretzel
+🧀	juustopala	juustopala|juusto
+🥚	kananmuna	kananmuna|ruoka
+🍳	kokkaus	kokkaus|paistinpannu|ruoka
+🥓	pekoni	pekoni|liha|ruoka
+🥩	lihanpala	lihanpala|kyljys|lampaankyljys|pihvi|porsaankyljys
+🍗	kanankoipi	kanankoipi|kana|koipi|luu|siipikarja
+🍖	lihaa luineen	lihaa luineen|liha|luu
+🌭	hodari	hodari|hot dog|makkara|nakki|sämpylä
+🍔	hampurilainen	hampurilainen|jauhelihapihvi
+🍟	ranskalaiset	ranskalaiset|tikkuperunat
+🍕	pizza	pizza|juusto|siivu
+🥪	voileipä	voileipä|kerrosleipä|leipä|täyte
+🌮	taco	taco|meksikolainen
+🌯	burrito	burrito|meksikolainen
+🥗	vihreä salaatti	vihreä salaatti|ruoka|salaatti|vihreä
+🍝	spagetti	spagetti|pasta
+🍜	höyryävä kulho	höyryävä kulho|höyryävä|kulho|kuuma|nuudeli|ramen
+🍲	ruokakulho	ruokakulho|pata
+🍛	curry-riisi	curry-riisi|curry|riisi
+🍣	sushi	sushi|raaka kala|riisi
+🍱	bento-rasia	bento-rasia|bento|rasia
+🥟	taikinanyytti	taikinanyytti|myky|pelmeni
+🍤	paistettu katkarapu	paistettu katkarapu|katkarapu|paistettu|tempura
+🍙	riisipallo	riisipallo|japanilainen|pallo|riisi
+🍚	keitetty riisi	keitetty riisi|keitetty|riisi
+🍦	pehmis	pehmis|jää|jäätelö|jälkiruoka|kerma|makea|pehmeä
+🍩	donitsi	donitsi|jälkiruoka|makea|munkkirinkeli
+🍪	keksi	keksi|jälkiruoka|makea
+🎂	syntymäpäiväkakku	syntymäpäiväkakku|jälkiruoka|juhla|kakku|leivonnainen|makea|syntymäpäivä
+🍰	kakkupala	kakkupala|jälkiruoka|kakku|leivonnainen|makea|pala
+🧁	vuokaleivos	vuokaleivos|kuppikakku|leivonnainen|leivos|makea
+🍫	suklaapatukka	suklaapatukka|jälkiruoka|makea|patukka|suklaa
+🍬	karkki	karkki|jälkiruoka|makea
+🍭	tikkari	tikkari|jälkiruoka|karkki|makea
+🍯	hunaja	hunaja|makea
+🍼	tuttipullo	tuttipullo|juoda|maito|pullo|vauva
+🥛	maitolasi	maitolasi|juoma|lasi|maito
+☕	kuuma juoma	kuuma juoma|höyryävä|juoda|juoma|kahvi|kuuma|tee
+🍵	korvaton teekuppi	korvaton teekuppi|juoda|juoma|kuppi|tee|teekuppi
+🍶	sake	sake|baari|juoma|kuppi|pullo|riisiviini
+🍾	pullo ja korkin poksautus	pullo ja korkin poksautus|baari|juoda|korkki|poksauttaa|pullo
+🍷	viinilasi	viinilasi|baari|juoda|juoma|lasi|viini
+🍸	cocktaillasi	cocktaillasi|baari|cocktail|juoda|lasi
+🍹	trooppinen drinkki	trooppinen drinkki|baari|juoda|lasi
+🍺	oluttuoppi	oluttuoppi|baari|juoda|olut|tuoppi
+🍻	kilisevät oluttuopit	kilisevät oluttuopit|baari|juoda|kippis|olut|tuoppi
+🥂	kilisevät lasit	kilisevät lasit|juhlia|juoda|kilistää|lasi
+🥃	juomalasi	juomalasi|paukku|viina|viski
+🧃	juomatetra	juomatetra|pillijuoma
+🧉	mate	mate|juoma
+🧊	jääkuutio	jääkuutio|kylmä
+⚽	jalkapallo	jalkapallo|pallo|urheilu
+🏀	koripallo	koripallo|pallo|urheilu
+🏈	amerikkalainen jalkapallo	amerikkalainen jalkapallo|jalkapallo|pallo|urheilu
+⚾	pesäpallo	pesäpallo|baseball|pallo|urheilu
+🎾	tennis	tennis|pallo|tennispallo|urheilu
+🏐	lentopallo	lentopallo|ottelu
+🏉	rugby-pallo	rugby-pallo|jalkapallo|pallo|rugby|urheilu
+🎱	biljardi	biljardi|biljardipallo|kasipallo|pallo|peli
+🏓	pingis	pingis|maila|ottelu|pallo|pingispallo|pöytätennis
+🏸	sulkapallo	sulkapallo|maila|ottelu|sulka|sulkapallomaila
+🏒	jääkiekko ja maila	jääkiekko ja maila|jää|kiekko|maila|ottelu
+🥅	maaliverkko	maaliverkko|liikunta|maali|urheilu
+⛳	lippu reiän päällä	lippu reiän päällä|golf|lippu|reikä
+🏹	jousi ja nuoli	jousi ja nuoli|ase|horoskooppi|horoskooppimerkki|jousiammunta|jousimies|jousipyssy|työkalu
+🎣	onkivapa	onkivapa|kalastus|onki|virveli
+🥊	nyrkkeilyhanska	nyrkkeilyhanska|hanska|liikunta|nyrkkeily|urheilu
+🥋	kamppailulajiasu	kamppailulajiasu|asu|judo|kamppailulajit|karate|taekwondo|urheilu
+⛸️	luistin	luistin|jää|luistelu
+🎿	sukset	sukset|hiihto|lumi|sauvat
+🛷	kelkka	kelkka|kouru|lasku
+🏂	lumilautailija	lumilautailija|laskettelu|lumi|lumilauta
+🏋️	painonnostaja	painonnostaja|kehonrakennus|painot|treeni
+🤸	kärrynpyörä	kärrynpyörä|liikunta|urheilu|voimistelu
+⛹️	pallottelija	pallottelija|pallo
+🤺	miekkailija	miekkailija|liikunta|miekka|miekkailu|urheilu
+🏇	ratsastus	ratsastus|hevonen|jockey|kilparatsastus|ravit
+🏊	uimari	uimari|uinti
+🏄	surffaaja	surffaaja|lauta|surffaus
+🚴	pyöräilijä	pyöräilijä|polkupyörä|pyörä
+🏆	pokaali	pokaali|palkinto
+🥇	kultamitali	kultamitali|ensimmäinen|kulta|mitali|voittaja
+🥈	hopeamitali	hopeamitali|hopea|mitali|toinen
+🥉	pronssimitali	pronssimitali|kolmas|mitali|pronssi
+🏅	urheilumitali	urheilumitali|mitali
+🎖️	kunniamerkki	kunniamerkki|armeija|juhla|mitali
+🎗️	tietoisuusnauha	tietoisuusnauha|merkkipäivä|muistutus|nauha|tietoisuus
+🎫	lippu	lippu|sisäänpääsylippu
+🎟️	pääsylippu	pääsylippu|lippu|sisäänpääsylippu
+🎪	sirkusteltta	sirkusteltta|sirkus|teltta
+🎭	näyttämötaiteet	näyttämötaiteet|naamio|näytelmä|näyttämö|taide|teatteri
+🎨	taiteilijan paletti	taiteilijan paletti|maalari|maali|taide
+🎬	klaffitaulu	klaffitaulu|elokuva|klaffi|kuvaukset
+🎤	mikrofoni	mikrofoni|karaoke|mikki
+🎧	kuuloke	kuuloke|korvanappi|nappi|nappikuuloke
+🎼	nuottiviivasto	nuottiviivasto|musiikki|nuotti|nuottiavain
+🎹	koskettimet	koskettimet|instrumentti|musiikki|piano|syntikka
+🥁	rumpu	rumpu|musiikki|rumpukapula
+🎷	saksofoni	saksofoni|instrumentti|musiikki
+🎺	trumpetti	trumpetti|instrumentti|musiikki|torvi
+🎸	kitara	kitara|instrumentti|musiikki
+🎻	viulu	viulu|instrumentti|jousi|musiikki
+🎲	noppa	noppa|noppakuutio|peli
+♟️	šakkipelin sotilas	šakkipelin sotilas|nappula|pelinappula|punapaita|šakki|sotilas|uhrattavissa
+🎯	napakymppi	napakymppi|darts|häränsilmä|kymmenen|tikka|tikkataulu
+🎳	keilailu	keilailu|keila|keilapallo|pallo|peli
+🎮	videopeli	videopeli|ohjain|peli
+🕹️	joystick	joystick|ohjain|sauvaohjain|videopeli
+🧩	palapeli	palapeli|arvoitus|pala|vihje|yhteenliittynyt|yhteensopiva
+🎉	paukkuserpentiini	paukkuserpentiini|juhla|yllätys
+🎊	konfettipallo	konfettipallo|juhla|konfetti|koristepaperi
+🎈	ilmapallo	ilmapallo|juhla
+🎁	lahjapaketti	lahjapaketti|juhla|käärepaperi|lahja|paketti
+🎀	rusetti	rusetti|juhla|lahjanaru|ruusuke
+🎃	kurpitsalyhty	kurpitsalyhty|halloween|juhla|kaivertaa|kurpitsa
+🎆	ilotulitus	ilotulitus|juhla
+🎇	tähtisadetikku	tähtisadetikku|ilotulite|juhla|tähtisade
+🧨	sähikäinen	sähikäinen|dynamiitti|ilotulitus|räjähde|raketti|tykinlaukaus
+🚗	auto	auto|ajoneuvo
+🚕	taksi	taksi|ajoneuvo|auto
+🚙	katumaasturi	katumaasturi|ajoneuvo|auto
+🚌	bussi	bussi|ajoneuvo|auto|linja-auto
+🚎	johdinbussi	johdinbussi|ajoneuvo|auto|johdinauto
+🏎️	kilpa-auto	kilpa-auto|auto|kilpa-ajot
+🚓	poliisiauto	poliisiauto|ajoneuvo|auto|poliisi
+🚑	ambulanssi	ambulanssi|ajoneuvo|auto
+🚒	paloauto	paloauto|ajoneuvo|auto|tulipalo
+🚐	minibussi	minibussi|ajoneuvo|auto|bussi|linja-auto|pikkubussi
+🚚	kuljetusauto	kuljetusauto|ajoneuvo|auto|rekka
+🚜	traktori	traktori|ajoneuvo|auto
+🛴	potkulauta	potkulauta|lauta|potku
+🚲	polkupyörä	polkupyörä|ajoneuvo|pyörä
+🛵	skootteri	skootteri|ajoneuvo
+🏍️	moottoripyörä	moottoripyörä|kilpa-ajot
+🚨	poliisiauton valo	poliisiauton valo|hälytys|poliisi|valo
+🚔	saapuva poliisiauto	saapuva poliisiauto|ajoneuvo|auto|poliisi|vastaantuleva
+🚍	saapuva bussi	saapuva bussi|ajoneuvo|auto|bussi|linja-auto
+🚘	saapuva auto	saapuva auto|ajoneuvo|auto
+🚖	saapuva taksi	saapuva taksi|ajoneuvo|auto|taksi
+🚡	köysirata	köysirata|ajoneuvo|gondoli|kaapeli|rata
+🚠	gondolihissi	gondolihissi|ajoneuvo|gondoli|hissi|kaapeli|kabiini|vuori
+🚟	riippurata	riippurata|ajoneuvo|juna|kisko|rata|rautatie
+🚃	junavaunu	junavaunu|ajoneuvo|juna|raitiovaunu|rautatie
+🚋	raitiovaunu	raitiovaunu|ajoneuvo|raiteet|ratikka
+🚞	rinnerata	rinnerata|ajoneuvo|funikulaari|juna|rautatie
+🚝	monorail	monorail|ajoneuvo|raide|yksiraidejuna
+🚄	pikajuna	pikajuna|ajoneuvo|juna|luotijuna|rautatie|shinkansen
+🚅	luotipikajuna	luotipikajuna|ajoneuvo|juna|luotijuna|rautatie|shinkansen
+🚈	kevytraidejuna	kevytraidejuna|ajoneuvo|juna|rautatie
+🚂	veturi	veturi|ajoneuvo|juna|rautatie
+🚆	juna	juna|ajoneuvo|rautatie
+🚇	metro	metro|ajoneuvo|maanalainen
+🚊	raitioliikenne	raitioliikenne|ajoneuvo|raiteet
+🚉	asema	asema|ajoneuvo|juna|rautatie
+✈️	lentokone	lentokone|ajoneuvo
+🛫	lähtevä lentokone	lähtevä lentokone|ajoneuvo|lähtevä|lähtö|lentokone
+🛬	saapuva lentokone	saapuva lentokone|ajoneuvo|laskeutuminen|lentokone|saapuva
+🛩️	pienkone	pienkone|ajoneuvo|lentokone
+💺	istuin	istuin|tuoli
+🛰️	satelliitti	satelliitti|avaruus|tekokuu
+🚀	raketti	raketti|ajoneuvo|avaruus
+🛸	lentävä lautanen	lentävä lautanen|UFO
+🚁	helikopteri	helikopteri|ajoneuvo
+🛶	kanootti	kanootti|vene
+⛵	purjevene	purjevene|ajoneuvo|alus|jahti|meri|vene
+🚤	pikavene	pikavene|ajoneuvo|meri|moottorivene|vene
+🛳️	matkustajalaiva	matkustajalaiva|ajoneuvo|alus|laiva|meri|vene
+⛴️	lautta	lautta|ajoneuvo|alus|laiva|meri
+🚢	laiva	laiva|ajoneuvo|alus|meri
+⚓	ankkuri	ankkuri|alus|laiva|merenkulku|meri
+⛽	bensapumppu	bensapumppu|asema|bensiini|polttoaine
+🚧	rakennustyömaan merkki	rakennustyömaan merkki|este
+🚦	pystysuuntaiset liikennevalot	pystysuuntaiset liikennevalot|liikenne|liikennevalo|valo
+🗺️	maailmankartta	maailmankartta|kartta|maailma
+🗿	moai	moai|kasvot|kivipatsas|moait|Pääsiäissaari|patsas
+🗽	Vapaudenpatsas	Vapaudenpatsas|New York|patsas|USA|vapaus
+🗼	Tokyo Tower	Tokyo Tower|Japani|rakennus|Tokio|torni
+🏰	linna	linna|länsimainen|rakennus
+🏯	japanilainen linna	japanilainen linna|Japani|linna|rakennus
+🏟️	stadion	stadion|urheilukatsomo
+🎡	maailmanpyörä	maailmanpyörä|huvipuisto
+🎢	vuoristorata	vuoristorata|huvipuisto
+🎠	karusellihevonen	karusellihevonen|hevonen|karuselli
+⛲	suihkulähde	suihkulähde|suihku|vesi
+⛱️	aurinkovarjo	aurinkovarjo|aurinko|sää|varjo
+🏖️	ranta ja aurinkovarjo	ranta ja aurinkovarjo|aurinkovarjo|ranta
+🏝️	autiosaari	autiosaari|autio|saari
+🏜️	autiomaa	autiomaa|aavikko|kaktus
+🌋	tulivuori	tulivuori|sää|tulivuorenpurkaus|vuori
+⛰️	vuori	vuori|vuoristo
+🏔️	lumihuippuinen vuori	lumihuippuinen vuori|kylmä|lumi|vuori
+🗻	Fuji-vuori	Fuji-vuori|Fuji|vuori
+🏕️	telttailu	telttailu|leiri|leirintäalue|teltta
+⛺	teltta	teltta|leirintä|telttailu
+🏠	talo	talo|rakennus
+🏡	talo ja puutarha	talo ja puutarha|puutarha|rakennus|talo
+🏢	toimistorakennus	toimistorakennus|rakennus|toimisto
+🏥	sairaala	sairaala|ensiapu|hoito|lääkäri|rakennus
+🏦	pankki	pankki|rakennus
+🏨	hotelli	hotelli|majoitus|rakennus
+🏪	lähikauppa	lähikauppa|kauppa|rakennus
+🏫	koulu	koulu|oppi|rakennus
+⛪	kirkko	kirkko|kristinusko|rakennus|uskonto
+🕌	moskeija	moskeija|islam|muslimi|rakennus|uskonto
+🌃	tähtitaivas	tähtitaivas|sää|tähti|yö
+🌆	kaupunkimaisema illanhämärässä	kaupunkimaisema illanhämärässä|aurinko|ilta|kaupunki|sää
+🌅	auringonnousu	auringonnousu|aamu|aurinko|sää
+🌄	auringonnousu vuorten takaa	auringonnousu vuorten takaa|aamu|aurinko|sää
+🌉	silta yöllä	silta yöllä|sää|silta|yö
+⌚	kello	kello|rannekello
+📱	kännykkä	kännykkä|matkapuhelin|mobiili|mobiililaite|puhelin
+💻	kannettava tietokone	kannettava tietokone|kannetava|läppäri|tietokone
+⌨️	näppäimistö	näppäimistö|näppäimet|näppis|tietokone
+🖥️	pöytäkone	pöytäkone|tietokone
+🖨️	tulostin	tulostin|printteri|tietokone
+🖱️	tietokoneen hiiri	tietokoneen hiiri|hiiri|tietokone
+💽	minidisk	minidisk|levy|minidisc|tietokone
+💾	disketti	disketti|korppu|levyke|tietokone
+💿	CD	CD|blu-ray|dvd|levy|tietokone
+📀	DVD	DVD|blu-ray|cd|levy|tietokone
+📷	kamera	kamera|video
+📸	kamera ja salama	kamera ja salama|kamera|salama|video
+📹	videokamera	videokamera|kamera|video
+🎥	elokuvakamera	elokuvakamera|elokuva|kamera|kuvaukset
+📞	luuri	luuri|kuuloke|puhelin
+☎️	puhelin	puhelin|lankapuhelin
+📺	televisio	televisio|telkkari|tv|video
+📻	radio	radio|vastaanotin
+🎙️	studiomikrofoni	studiomikrofoni|äänitys|levytys|mikrofoni|musiikki
+⏰	herätyskello	herätyskello|herätys|kello
+⏳	valuva tiimalasi	valuva tiimalasi|ajanotto|hiekka|tiimalasi
+📡	lautasantenni	lautasantenni|antenni|lautanen|satelliittiantenni
+🔋	akku	akku|akkuvirta|paristo
+🔌	pistoke	pistoke|sähkö|sähköpistoke|sähkötöpseli|töpseli
+💡	hehkulamppu	hehkulamppu|ajatus|lamppu|sähkö|valo
+🔦	taskulamppu	taskulamppu|lamppu|sähkö|valo
+🕯️	kynttilä	kynttilä|valo
+💸	rahalla on siivet	rahalla on siivet|pankki|raha|seteli|siivet|valuutta
+💵	dollariseteli	dollariseteli|dollari|pankki|raha|seteli|valuutta
+💶	euroseteli	euroseteli|euro|pankki|raha|seteli|valuutta
+💰	rahasäkki	rahasäkki|raha|rahapussi|säkki
+💳	luottokortti	luottokortti|kortti|luotto|pankki|raha
+💎	jalokivi	jalokivi|romantiikka|timantti
+⚖️	vaaka	vaaka|horoskooppi|horoskooppimerkki|oikeus|punnus|työkalu
+🔧	jakoavain	jakoavain|työkalu
+🔨	vasara	vasara|työkalu
+⚒️	hakku ja vasara	hakku ja vasara|hakku|työkalu|vasara
+🛠️	jakoavain ja vasara	jakoavain ja vasara|jakoavain|työkalu|vasara
+⛏️	hakku	hakku|kaivaa|kaivos|työkalu
+🔩	ruuvi ja mutteri	ruuvi ja mutteri|mutteri|ruuvi|työkalu
+⚙️	hammasratas	hammasratas|työkalu
+🧲	magneetti	magneetti|hevosenkenkä|magneettinen|puoleensavetävä
+🔫	vesipyssy	vesipyssy|pistooli|pyssy|revolveri
+💣	pommi	pommi|sarjakuva
+🔪	keittiöveitsi	keittiöveitsi|leikkuuveitsi|ruoanlaitto|teräase|työkalu|veitsi
+🗡️	tikari	tikari|ase|teräase|veitsi
+⚔️	miekat ristissä	miekat ristissä|ase|miekka
+🛡️	kilpi	kilpi|ase
+🔮	kristallipallo	kristallipallo|ennustaja|ennustus|kristalli|povaus|taika|tulevaisuus
+🧿	nazar-amuletti	nazar-amuletti|amuletti|helmi|paha silmä|taikakalu|talismaani
+💈	punasiniraitainen pylväs	punasiniraitainen pylväs|kampaaja|parturi|raidat
+⚗️	tislauskolvi	tislauskolvi|kemia|työkalu
+🔭	kaukoputki	kaukoputki|teleskooppi|työkalu
+🔬	mikroskooppi	mikroskooppi|työkalu
+💊	pilleri	pilleri|lääkäri|lääke|lääketiede|tauti
+💉	ruisku	ruisku|lääkäri|lääke|piikki|rokote|tauti|työkalu
+🧬	dna	dna|biologi|evoluutio|geeni|genetiikka|perimä
+🦠	mikrobi	mikrobi|ameba|bakteeri|virus
+🧪	koeputki	koeputki|kemia|kemisti|koe|laboratorio|tiede
+🌡️	lämpömittari	lämpömittari|lämpötila|sää
+🧹	luuta	luuta|harja|lakaisu|noita|siivous
+🧺	kori	kori|maatalous|piknik|pyykki|pyykkikori
+🧻	paperirulla	paperirulla|paperipyyhkeet|talouspaperi|vessapaperi|wc-paperi
+🚽	vessanpönttö	vessanpönttö|vessa
+🛁	kylpyamme	kylpyamme|kylpy
+🔑	avain	avain|lukittu|salasana
+🗝️	vanha avain	vanha avain|avain|lukko|vanha|vihje
+🚪	ovi	ovi
+🛋️	sohva ja lamppu	sohva ja lamppu|hotelli|lamppu|sohva
+🛏️	sänky	sänky|hotelli|nukkua|uni
+🧸	nalle	nalle|lelu|pehmolelu|täytetty|teddykarhu
+🖼️	kuva kehyksissä	kuva kehyksissä|kehys|maalaus|museo|taide
+🛍️	ostoskassit	ostoskassit|kauppakassi|laukku|shoppailu
+🛒	ostoskärryt	ostoskärryt|kärryt|ostaminen|ostokset
+✉️	kirjekuori	kirjekuori|e-mail|kirje|sähköposti|viesti
+📧	sähköposti	sähköposti|e-mail|sähköpostiviesti|viesti
+📦	paketti	paketti|laatikko|lähetys|pakkaus
+📫	suljettu postilaatikko, lippu ylhäällä	suljettu postilaatikko, lippu ylhäällä|lähtevä|lippu ylhäällä|postilaatikko|suljettu
+📝	muistio	muistio|lyijykynä
+📄	sivu	sivu|asiakirja|dokumentti
+📅	kalenteri	kalenteri|päivämäärä
+📆	päiväkalenteri	päiväkalenteri|kalenteri
+📈	nouseva käyrä	nouseva käyrä|kaavio|kasvu|käyrä|nousu|suuntaus
+📉	laskeva käyrä	laskeva käyrä|kaavio|käyrä|lasku|suuntaus
+📊	pylväskaavio	pylväskaavio|kaavio|pylväs|tilasto
+📋	leikepöytä	leikepöytä|levy|paperinpidike
+📌	nuppineula	nuppineula
+📍	pyöreä nasta	pyöreä nasta|karttanaula|nasta
+📎	paperiliitin	paperiliitin|klemmari|liitin
+✂️	sakset	sakset|työkalu
+🗑️	roskakori	roskakori|roskis
+🔒	lukko	lukko|kiinni
+🔓	lukko auki	lukko auki|auki|avata|lukko
+🔐	avain ja lukko kiinni	avain ja lukko kiinni|avain|kiinni|lukko|turva
+📚	kirjoja	kirjoja|kirja|kirjapino|kirjat
+📖	avoin kirja	avoin kirja|avoin|kirja
+🔗	lenkki	lenkki|ketju
+✏️	lyijykynä	lyijykynä|kynä
+🖊️	kuulakärkikynä	kuulakärkikynä|kynä
+🔍	suurennuslasi vasemmalle	suurennuslasi vasemmalle|etsi|haku|lasi|suurennuslasi|työkalu
+🔎	suurennuslasi oikealle	suurennuslasi oikealle|etsi|haku|lasi|suurennuslasi|työkalu
+✅	valkoinen valintamerkki	valkoinen valintamerkki|merkki|rasti|tarkistusmerkki|V
+☑️	punainen valintamerkki	punainen valintamerkki|merkki|rasti|tarkistusmerkki|V
+✔️	paksu valintamerkki	paksu valintamerkki|merkki|tarkistusmerkki|V|valintamerkki
+❌	punainen rastimerkki	punainen rastimerkki|kertolasku|merkki|peruuta|X
+❎	rastimerkki	rastimerkki|kertolasku|laatikko|merkki|peruuta|X
+➕	plusmerkki	plusmerkki|+|matematiikka|plus
+➖	miinusmerkki	miinusmerkki|-|matematiikka|miinus|vähennys
+➗	jakomerkki	jakomerkki|/|jako|jakoviiva|matematiikka
+✖️	kertomerkki	kertomerkki|×|kertolasku|merkki|peruuta|x
+♾️	äärettömyys	äärettömyys|ääretön|aina|ikuinen|rajaton|universaali
+❓	kysymysmerkki	kysymysmerkki|merkki|välimerkki
+❔	valkoinen kysymysmerkki	valkoinen kysymysmerkki|kysymysmerkki|merkki|välimerkki
+❗	huutomerkki	huutomerkki|merkki|välimerkki
+❕	valkoinen huutomerkki	valkoinen huutomerkki|huutomerkki|merkki|välimerkki
+‼️	kaksoishuutomerkki	kaksoishuutomerkki|2|huutomerkki|merkki|välimerkki
+⁉️	huuto-kysymysmerkki	huuto-kysymysmerkki|2|huutomerkki|kysymysmerkki|merkki|välimerkki
+⚠️	varoitus	varoitus|muu vaara|vaara
+🚫	pääsy kielletty	pääsy kielletty|ei|kielletty|liikenne|pääsy
+⛔	kielletty ajosuunta	kielletty ajosuunta|ajosuunta|ei|kielletty|liikenne|sallittu
+📛	nimikyltti	nimikyltti|kyltti|lappu|nimi
+🔞	kielletty alaikäisiltä	kielletty alaikäisiltä|18|ikäraja|ikärajoitus|kielletty|täysi-ikäinen
+📵	ei matkapuhelimia	ei matkapuhelimia|kielletty|matkapuhelin|puhelin
+🚭	tupakointi kielletty	tupakointi kielletty|kielletty|tupakka|tupakointi
+♻️	kierrätyssymboli	kierrätyssymboli|kierrättää|kierrätys
+🔰	japanilainen symboli aloittelijalle	japanilainen symboli aloittelijalle|ajokortti|aloittelija|auto|Japani|shoshinsha
+💠	vinoneliö/kukka	vinoneliö/kukka|kukka|muoto|vinoneliö
+🌀	pyörremyrsky	pyörremyrsky|hirmumyrsky|pyörre|sää|sykloni
+🔴	punainen ympyrä	punainen ympyrä|muoto|punainen|ympyrä
+🟠	oranssi ympyrä	oranssi ympyrä|oranssi|ympyrä
+🟡	keltainen ympyrä	keltainen ympyrä|keltainen|ympyrä
+🟢	vihreä ympyrä	vihreä ympyrä|vihreä|ympyrä
+🔵	sininen ympyrä	sininen ympyrä|muoto|sininen|ympyrä
+🟣	violetti ympyrä	violetti ympyrä|violetti|ympyrä
+⚫	musta ympyrä	musta ympyrä|muoto|ympyrä
+⚪	valkoinen ympyrä	valkoinen ympyrä|muoto|ympyrä
+🟥	punainen neliö	punainen neliö|neliö|punainen
+🟩	vihreä neliö	vihreä neliö|neliö|vihreä
+🟦	sininen neliö	sininen neliö|neliö|sininen
+⬛	iso musta neliö	iso musta neliö|muoto|neliö
+⬜	iso valkoinen neliö	iso valkoinen neliö|muoto|neliö
+🔶	iso oranssi vinoneliö	iso oranssi vinoneliö|muoto|oranssi|vinoneliö
+🔷	iso sininen vinoneliö	iso sininen vinoneliö|muoto|sininen|vinoneliö
+🔺	punainen kolmio kärki ylös	punainen kolmio kärki ylös|kolmio|muoto|punainen
+🔻	punainen kolmio kärki alas	punainen kolmio kärki alas|kolmio|muoto|punainen
+➡️	nuoli oikealle	nuoli oikealle|ilmansuunta|itä|nuoli|pääilmansuunta
+⬅️	nuoli vasemmalle	nuoli vasemmalle|ilmansuunta|länsi|nuoli|pääilmansuunta
+⬆️	nuoli ylös	nuoli ylös|ilmansuunta|nuoli|pääilmansuunta|pohjoinen
+⬇️	nuoli alas	nuoli alas|etelä|ilmansuunta|nuoli|pääilmansuunta
+↗️	nuoli yläoikealle	nuoli yläoikealle|ilmansuunta|koillinen|nuoli|väli-ilmansuunta
+↘️	nuoli alaoikealle	nuoli alaoikealle|ilmansuunta|kaakko|nuoli|väli-ilmansuunta
+↙️	nuoli alavasemmalle	nuoli alavasemmalle|ilmansuunta|lounas|nuoli|väli-ilmansuunta
+↖️	nuoli ylävasemmalle	nuoli ylävasemmalle|ilmansuunta|luode|nuoli|väli-ilmansuunta
+↕️	nuoli ylös ja alas	nuoli ylös ja alas|nuoli|suunta
+↔️	nuoli oikealle ja vasemmalle	nuoli oikealle ja vasemmalle|nuoli|suunta
+🔄	nuolet vastapäivään	nuolet vastapäivään|nuoli|vastapäivään
+🔃	pystynuolet myötäpäivään	pystynuolet myötäpäivään|myötäpäivään|nuoli|päivitä
+🔙	BACK-nuoli	BACK-nuoli|nuoli|takaisin
+🔚	END-nuoli	END-nuoli|lopeta|nuoli
+🔛	ON!-nuoli	ON!-nuoli|nuoli|päällä
+🔜	SOON-nuoli	SOON-nuoli|nuoli|tulossa
+🔝	TOP-nuoli	TOP-nuoli|alkuun|nuoli
+🆗	OK	OK|laatikko|okay|okei|selvä
+🆒	COOL	COOL|laatikko|siistiä|teksti
+🆕	NEW	NEW|laatikko|teksti|uusi|uutta
+🆓	FREE	FREE|ilmainen|laatikko|teksti
+🆙	UP!	UP!|huutomerkki|merkki|päivitys|up|uutta
+🆘	SOS	SOS|apua|hätämerkki|merkki
+🔢	syötä numeroja	syötä numeroja|1234|numerot|syötä
+🔤	syötä kirjaimia	syötä kirjaimia|aakkoset|kirjaimet|latinalaiset|syötä
+#️⃣	näppäin: #	näppäin: #|näppäin
+*️⃣	näppäin: *	näppäin: *|näppäin
+0️⃣	näppäin: 0	näppäin: 0|näppäin
+1️⃣	näppäin: 1	näppäin: 1|näppäin
+2️⃣	näppäin: 2	näppäin: 2|näppäin
+3️⃣	näppäin: 3	näppäin: 3|näppäin
+4️⃣	näppäin: 4	näppäin: 4|näppäin
+5️⃣	näppäin: 5	näppäin: 5|näppäin
+6️⃣	näppäin: 6	näppäin: 6|näppäin
+7️⃣	näppäin: 7	näppäin: 7|näppäin
+8️⃣	näppäin: 8	näppäin: 8|näppäin
+9️⃣	näppäin: 9	näppäin: 9|näppäin
+🔟	näppäin: 10	näppäin: 10|näppäin
+©️	tekijänoikeusmerkki	tekijänoikeusmerkki|C|tekijänoikeus
+®️	rekisteröity-merkki	rekisteröity-merkki|R|rekisteröity
+™️	tavaramerkki	tavaramerkki|merkki|TM
+ℹ️	info	info|i|info-piste|tietoja
+🔔	kirkonkello	kirkonkello|ääni|kello|sointi
+🔕	mykistetty kello	mykistetty kello|äänetön|hiljaisuus|kello|kielto|mykistys
+📢	kovaääninen	kovaääninen|ääni|huomio|keskusradio|kova
+📣	megafoni	megafoni|ääni|huomio|kovaääninen|suosionosoitus
+🎵	nuotti	nuotti|musiikki
+🎶	nuotteja	nuotteja|musiikki|nuotti
+💲	paksu dollarimerkki	paksu dollarimerkki|dollari|raha|valuutta
+✳️	kahdeksanpiikkinen tähtimerkki	kahdeksanpiikkinen tähtimerkki|8|asteriski|tähti|tähtimerkki
+❇️	kipinä	kipinä|säihke|tähti
+〰️	aaltoviiva	aaltoviiva|aaltoileva|välimerkki|viiva
+➰	silmukka	silmukka|kaareva silmukka
+🏁	ruutulippu	ruutulippu|kilpa-ajot|ruutukuvio
+🚩	kolmiolippu	kolmiolippu|lippu
+🏳️	valkoinen lippu	valkoinen lippu|liehuva|lippu|valkoinen
+🏴	musta lippu	musta lippu|liehuva|lippu|musta
+🏳️‍🌈	sateenkaarilippu	sateenkaarilippu|liehuva|lippu|sateenkaari
+🏴‍☠️	merirosvolippu	merirosvolippu|aarre|lippu|pääkallolippu|rosvous|ryöstö

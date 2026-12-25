@@ -190,519 +190,569 @@
         <translation>tavallinen jäsen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="107"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="108"/>
         <source> (%1)</source>
         <comment>reason</comment>
         <translation> (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="124"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
         <source>Room created. It lives on the computers of its members and keeps working while you are offline.</source>
         <translation>Huone luotu. Se elää jäsentensä tietokoneilla ja toimii, vaikka olisit poissa verkosta.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
         <source>None of your online friends is in this room: your messages are delivered when one connects.</source>
         <translation>Yksikään verkossa oleva ystäväsi ei ole tässä huoneessa: viestisi toimitetaan, kun joku yhdistää.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
         <source>Waiting for a friend who is in this room to come online...</source>
         <translation>Odotetaan, että tässä huoneessa oleva ystävä tulee verkkoon...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
         <source>Asking the members for the room key...</source>
         <translation>Pyydetään huoneen avainta jäseniltä...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
         <source>Waiting for the owner&apos;s identity key to check the room...</source>
         <translation>Odotetaan omistajan identiteettiavainta huoneen tarkistamiseksi...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
         <source>Loading the room...</source>
         <translation>Ladataan huonetta...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
         <source>Connecting...</source>
         <translation>Yhdistetään...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
         <source>Identity service not available</source>
         <translation>Identiteettipalvelu ei ole käytettävissä</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
         <source>Could not serialise the signature</source>
         <translation>Allekirjoitusta ei voitu sarjallistaa</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
         <source>You do not have the room key yet.</source>
         <translation>Sinulla ei ole vielä huoneen avainta.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
         <source>Encryption failed.</source>
         <translation>Salaus epäonnistui.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
         <source>The room state is not loaded yet.</source>
         <translation>Huoneen tilaa ei ole vielä ladattu.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
         <source>Permission denied.</source>
         <translation>Pääsy evätty.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
         <source>Please give the room a name.</source>
         <translation>Anna huoneelle nimi.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
         <source>Please choose one of your identities as owner.</source>
         <translation>Valitse yksi identiteeteistäsi omistajaksi.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
         <source>Invalid room link.</source>
         <translation>Virheellinen huoneen linkki.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
         <source>Please choose one of your identities.</source>
         <translation>Valitse yksi identiteeteistäsi.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
         <source>Unknown room.</source>
         <translation>Tuntematon huone.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
         <source>Not connected to the room yet.</source>
         <translation>Ei vielä yhteyttä huoneeseen.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
         <source>You are muted in this room.</source>
         <translation>Sinut on vaiennettu tässä huoneessa.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
         <source>The room is moderated (+m): only voiced members can talk.</source>
         <translation>Huone on moderoitu (+m): vain äänioikeutetut jäsenet voivat kirjoittaa.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
         <source>You may not talk in this room.</source>
         <translation>Et saa kirjoittaa tässä huoneessa.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
         <source>Colors are disabled in this room (+c).</source>
         <translation>Värit ovat pois käytöstä tässä huoneessa (+c).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
         <source>Only moderators can send notices.</source>
         <translation>Vain moderaattorit voivat lähettää ilmoituksia.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
         <source>Picture too big.</source>
         <translation>Kuva on liian suuri.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
         <source>This invitation expired.</source>
         <translation>Tämä kutsu on vanhentunut.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
         <source>Slow mode disabled</source>
         <translation>Hidas tila pois käytöstä</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
         <source>Invitation removed</source>
         <translation>Kutsu poistettu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
         <source>Welcome message removed</source>
         <translation>Tervetuloviesti poistettu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
         <source>Welcome message updated</source>
         <translation>Tervetuloviesti päivitetty</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
         <source>The room key was renewed</source>
         <translation>Huoneen avain uusittiin</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="156"/>
         <source>A message was deleted</source>
         <translation>Viesti poistettiin</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="197"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="157"/>
+        <source>The room is closed.</source>
+        <translation>Huone on suljettu.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="158"/>
+        <source>Malformed command.</source>
+        <translation>Virheellisesti muotoiltu komento.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="159"/>
+        <source>Banned identities cannot moderate.</source>
+        <translation>Estetyt identiteetit eivät voi moderoida.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="160"/>
+        <source>Unknown identity.</source>
+        <translation>Tuntematon identiteetti.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="161"/>
+        <source>The owner cannot be targeted.</source>
+        <translation>Toimintoa ei voi kohdistaa omistajaan.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="162"/>
+        <source>The room name cannot be empty.</source>
+        <translation>Huoneen nimi ei voi olla tyhjä.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="163"/>
+        <source>This identity is not banned.</source>
+        <translation>Tätä identiteettiä ei ole estetty.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="164"/>
+        <source>This identity is not muted.</source>
+        <translation>Tätä identiteettiä ei ole vaiennettu.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="165"/>
+        <source>Bad key id.</source>
+        <translation>Virheellinen avaimen tunnus.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
         <source>%1 joined the room</source>
         <translation>%1 liittyi huoneeseen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="198"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
         <source>%1 left the room</source>
         <translation>%1 poistui huoneesta</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="199"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
         <source>%1 was kicked by %2</source>
         <translation>%2 potkaisi käyttäjän %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="200"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
         <source>%1 was banned permanently by %2</source>
         <translation>%2 esti käyttäjän %1 pysyvästi</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="201"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
         <source>%1 was banned for %2 by %3</source>
         <translation>%3 esti käyttäjän %1 ajaksi %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="202"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
         <source>%1 was unbanned by %2</source>
         <translation>%2 poisti käyttäjän %1 eston</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="203"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
         <source>%1 cleared the topic</source>
         <translation>%1 tyhjensi aiheen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="204"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
         <source>%1 changed the topic to: %2</source>
         <translation>%1 vaihtoi aiheeksi: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="205"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
         <source>%1 renamed the room to %2</source>
         <translation>%1 nimesi huoneen uudelleen: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="206"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
         <source>%1 sets mode %2</source>
         <translation>%1 asettaa tilan %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="207"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
         <source>%1 changed the chat features: %2</source>
         <translation>%1 muutti keskustelun ominaisuuksia: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
         <source>%1 was muted for %2 by %3</source>
         <translation>%3 vaiensi käyttäjän %1 ajaksi %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
         <source>%1 was muted by %2</source>
         <translation>%2 vaiensi käyttäjän %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
         <source>%1 was unmuted by %2</source>
         <translation>%2 poisti käyttäjän %1 vaiennuksen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
         <source>%1 made %2 a regular member</source>
         <translation>%1 teki käyttäjästä %2 tavallisen jäsenen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="223"/>
         <source>%1 made %2 %3</source>
         <translation>%1 antoi käyttäjälle %2 roolin %3</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="224"/>
         <source>The room was closed by %1</source>
         <translation>%1 sulki huoneen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="225"/>
         <source>You were banned by %1</source>
         <translation>%1 esti sinut</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="226"/>
         <source>You were banned by %1: %2</source>
         <translation>%1 esti sinut: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="227"/>
         <source>You were kicked by %1</source>
         <translation>%1 potkaisi sinut</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="228"/>
         <source>You were kicked by %1: %2</source>
         <translation>%1 potkaisi sinut: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="229"/>
         <source>Slow mode set to %1</source>
         <translation>Hidas tila asetettu: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="230"/>
         <source>Not allowed in this room: %1.</source>
         <translation>Ei sallittu tässä huoneessa: %1.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="231"/>
         <source>Message too long (max %1 bytes).</source>
         <translation>Viesti on liian pitkä (enintään %1 tavua).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="232"/>
         <source>Could not sign with your identity (error %1)</source>
         <translation>Identiteetilläsi ei voitu allekirjoittaa (virhe %1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="233"/>
         <source>%1 invited %2</source>
         <translation>%1 kutsui käyttäjän %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="234"/>
+        <source>Permission denied for the role %1.</source>
+        <translation>Pääsy evätty roolilta %1.</translation>
     </message>
 </context>
 <context>
     <name>BlueChatMainPage</name>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="568"/>
         <source>MY ROOMS</source>
         <translation>OMAT HUONEET</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="568"/>
         <source>ROOMS</source>
         <translation>HUONEET</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="565"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="579"/>
         <source>You own this room</source>
         <translation>Omistat tämän huoneen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="591"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="605"/>
         <source>INVITATIONS</source>
         <translation>KUTSUT</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="599"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="613"/>
         <source>Invited by %1</source>
         <translation>Kutsuja: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="615"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="629"/>
         <source>DISCOVER (FROM FRIENDS)</source>
         <translation>LÖYDÄ (YSTÄVILTÄ)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="626"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="640"/>
         <source>%1 members, modes %2</source>
         <translation>%1 jäsentä, tilat %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="661"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="675"/>
         <source>Create room...</source>
         <translation>Luo huone...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="662"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="676"/>
         <source>Join with a link...</source>
         <translation>Liity linkillä...</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="472"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="670"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="684"/>
         <source>Copy room link</source>
         <translation>Kopioi huoneen linkki</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="586"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="214"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="225"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Reconnect</source>
         <translation>Yhdistä uudelleen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="243"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
         <source>Close room for everybody</source>
         <translation>Sulje huone kaikilta</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="243"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="709"/>
         <source>Leave room</source>
         <translation>Poistu huoneesta</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="701"/>
         <source>Close room</source>
         <translation>Sulje huone</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="702"/>
         <source>Close &quot;%1&quot; for everybody? Members will be disconnected and the room will be deleted.</source>
         <translation>Suljetaanko &quot;%1&quot; kaikilta? Jäsenten yhteys katkaistaan ja huone poistetaan.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="709"/>
         <source>Leave &quot;%1&quot;?</source>
         <translation>Poistutaanko huoneesta &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="719"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="733"/>
         <source>Invitation from %1</source>
         <translation>Kutsu käyttäjältä %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="722"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="736"/>
         <source>%1 members · modes %2 · host %3</source>
         <translation>%1 jäsentä · tilat %2 · isäntä %3</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="737"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="751"/>
         <source>Public room announced by a friend</source>
         <translation>Ystävän ilmoittama julkinen huone</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="738"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="752"/>
         <source>Public room announced by a friend of a friend</source>
         <translation>Ystävän ystävän ilmoittama julkinen huone</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="741"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="755"/>
         <source>%1 members · modes %2 · features: %3 · host %4</source>
         <translation>%1 jäsentä · tilat %2 · ominaisuudet: %3 · isäntä %4</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="13"/>
         <location filename="../gui/BlueChatMainPage.ui" line="95"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="130"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="780"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="141"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="772"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="794"/>
         <source>BlueChat</source>
         <translation>BlueChat</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="772"/>
         <source>Please choose one of your identities.</source>
         <translation>Valitse yksi identiteeteistäsi.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="841"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="855"/>
         <source>No topic</source>
         <translation>Ei aihetta</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="845"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
         <source>Set by %1 on %2</source>
         <translation>Asettanut %1, %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Try again</source>
         <translation>Yritä uudelleen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="870"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
         <source>Not connected to the room</source>
         <translation>Ei yhteyttä huoneeseen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="871"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="885"/>
         <source>You are muted in this room</source>
         <translation>Sinut on vaiennettu tässä huoneessa</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="872"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
         <source>The room is moderated (+m): only voiced members can talk</source>
         <translation>Huone on moderoitu (+m): vain äänioikeutetut jäsenet voivat kirjoittaa</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
         <source>Message #%1   (Enter sends, Shift+Enter new line, Tab completes nicknames, %2)</source>
         <translation>Viesti kanavalle #%1   (Enter lähettää, Shift+Enter uusi rivi, Tab täydentää nimimerkin, %2)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="257"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="271"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
         <source>Send a picture...</source>
         <translation>Lähetä kuva...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
         <source>Send a picture (disabled in this room)</source>
         <translation>Lähetä kuva (pois käytöstä tässä huoneessa)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="258"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="272"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="900"/>
         <source>Share a file...</source>
         <translation>Jaa tiedosto...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="900"/>
         <source>Share a file (disabled in this room)</source>
         <translation>Jaa tiedosto (pois käytöstä tässä huoneessa)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="901"/>
         <source>Send a picture or share a file. You can also paste a picture with Ctrl+V.</source>
         <translation>Lähetä kuva tai jaa tiedosto. Voit myös liittää kuvan Ctrl+V:llä.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>OWNER</source>
         <translation>OMISTAJA</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>ADMINS</source>
         <translation>YLLÄPITÄJÄT</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>MODERATORS</source>
         <translation>MODERAATTORIT</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>VOICE</source>
         <translation>ÄÄNI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>MEMBERS</source>
         <translation>JÄSENET</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="923"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="937"/>
         <source>%1
 %2
 Role: %3%4</source>
@@ -711,130 +761,130 @@ Role: %3%4</source>
 Rooli: %3%4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="924"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="938"/>
         <source>
 Muted</source>
         <translation>
 Vaiennettu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1075"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1089"/>
         <source>message deleted</source>
         <translation>viesti poistettu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1077"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1091"/>
         <source>Invalid signature: this message was not written by this identity and is hidden.</source>
         <translation>Virheellinen allekirjoitus: tätä viestiä ei kirjoittanut tämä identiteetti, ja se on piilotettu.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1087"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1127"/>
         <source>[picture]</source>
         <translation>[kuva]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1098"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1138"/>
         <source>[picture not available]</source>
         <translation>[kuva ei saatavilla]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1152"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1192"/>
         <source>Signature verified</source>
         <translation>Allekirjoitus vahvistettu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1367"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1407"/>
         <source>%1 is typing...</source>
         <translation>%1 kirjoittaa...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1368"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1408"/>
         <source>%1 are typing...</source>
         <translation>%1 kirjoittavat...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1369"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1409"/>
         <source>Several people are typing...</source>
         <translation>Useampi henkilö kirjoittaa...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1495"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1535"/>
         <source>Usage: /%1 &lt;nick&gt;</source>
         <translation>Käyttö: /%1 &lt;nimimerkki&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1497"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1537"/>
         <source>Unknown or ambiguous nick: %1</source>
         <translation>Tuntematon tai moniselitteinen nimimerkki: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1522"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
         <source>Topic: %1</source>
         <translation>Aihe: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1602"/>
         <source>Usage: %1</source>
         <translation>Käyttö: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1556"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1604"/>
         <source>Invitation sent.</source>
         <translation>Kutsu lähetetty.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1561"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1609"/>
         <source>Modes: %1</source>
         <translation>Tilat: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1618"/>
         <source>Unknown mode. Modes: m (moderated) t (topic lock) i (invite only) p (PGP signed ids) r (no bad reputation) L (listed) I (members invite) c (no colors) k &lt;password&gt; l &lt;limit&gt;</source>
         <translation>Tuntematon tila. Tilat: m (moderoitu) t (lukittu aihe) i (vain kutsutut) p (PGP-allekirjoitetut tunnukset) r (ei huonoa mainetta) L (listattu) I (jäsenet kutsuvat) c (ei värejä) k &lt;salasana&gt; l &lt;raja&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1589"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
         <source>Nicknames come from your identity. Create another identity in People to use another nickname.</source>
         <translation>Nimimerkit tulevat identiteetistäsi. Luo toinen identiteetti kohdassa Ihmiset käyttääksesi toista nimimerkkiä.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1595"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1643"/>
         <source>Commands: %1</source>
         <translation>Komennot: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1601"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
         <source>Unknown command %1, try %2</source>
         <translation>Tuntematon komento %1, kokeile %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1673"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1685"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
         <source>Reply</source>
         <translation>Vastaa</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1638"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
         <source>Copy text</source>
         <translation>Kopioi teksti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1697"/>
         <source>Delete message</source>
         <translation>Poista viesti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1651"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1699"/>
         <source>Who is %1?</source>
         <translation>Kuka on %1?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1708"/>
         <source>Open link</source>
         <translation>Avaa linkki</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1708"/>
         <source>Open this link in your browser?
 
 %1</source>
@@ -843,118 +893,128 @@ Vaiennettu</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="222"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1676"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="233"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1724"/>
         <source>Clear my history</source>
         <translation>Tyhjennä historiani</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="215"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="226"/>
         <source>Join automatically</source>
         <translation>Liity automaattisesti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="220"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="231"/>
         <source>Copy room ID</source>
         <translation>Kopioi huoneen tunnus</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="234"/>
         <source>Clear history</source>
         <translation>Tyhjennä historia</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="234"/>
         <source>Remove the messages of this room from this computer?</source>
         <translation>Poistetaanko tämän huoneen viestit tältä tietokoneelta?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1114"/>
+        <source>Dice result</source>
+        <translation>Nopanheiton tulos</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1115"/>
+        <source>Total</source>
+        <translation>Yhteensä</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
         <source>Replying to &lt;b&gt;%1&lt;/b&gt;: %2</source>
         <translation>Vastaus käyttäjälle &lt;b&gt;%1&lt;/b&gt;: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1718"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1766"/>
         <source>Mention</source>
         <translation>Mainitse</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1720"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
         <source>Private chat (distant)</source>
         <translation>Yksityinen keskustelu (etä)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1769"/>
         <source>Who is this?</source>
         <translation>Kuka tämä on?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1722"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1770"/>
         <source>Copy identity ID</source>
         <translation>Kopioi identiteetin tunnus</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1727"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1775"/>
         <source>Role</source>
         <translation>Rooli</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
         <source>Member</source>
         <translation>Jäsen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1735"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
         <source>Voice (+v)</source>
         <translation>Ääni (+v)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1736"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1784"/>
         <source>Moderator (@)</source>
         <translation>Moderaattori (@)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1737"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1785"/>
         <source>Admin (&amp;)</source>
         <translation>Ylläpitäjä (&amp;)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1740"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
         <source>Unmute</source>
         <translation>Poista vaiennus</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1742"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1790"/>
         <source>Mute...</source>
         <translation>Vaienna...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1743"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1791"/>
         <source>Kick...</source>
         <translation>Potkaise...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1744"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1792"/>
         <source>Ban...</source>
         <translation>Estä...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1816"/>
         <source>Private chat</source>
         <translation>Yksityinen keskustelu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1816"/>
         <source>Could not start a distant chat (error %1).</source>
         <translation>Etäkeskustelua ei voitu aloittaa (virhe %1).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1777"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1825"/>
         <source>Identity %1</source>
         <translation>Identiteetti %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1780"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1828"/>
         <source>%1 — %2
 %3
 Created: %4</source>
@@ -963,89 +1023,89 @@ Created: %4</source>
 Luotu: %4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1830"/>
         <source>Signed by a PGP key (%1)</source>
         <translation>Allekirjoitettu PGP-avaimella (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1831"/>
         <source>Anonymous identity</source>
         <translation>Anonyymi identiteetti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1836"/>
         <source>
 Role: %1, in the room since %2</source>
         <translation>
 Rooli: %1, huoneessa alkaen %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1838"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1886"/>
         <source>Room link copied to the clipboard. Anyone with it can ask to join%1.</source>
         <translation>Huoneen linkki kopioitu leikepöydälle. Kuka tahansa, jolla se on, voi pyytää liittymistä%1.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1839"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1887"/>
         <source> (invited identities only: +i)</source>
         <translation> (vain kutsutut identiteetit: +i)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1938"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1986"/>
         <source>The picture is too big.</source>
         <translation>Kuva on liian suuri.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1944"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1992"/>
         <source>Send a picture</source>
         <translation>Lähetä kuva</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1945"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1993"/>
         <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
         <translation>Kuvat (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1957"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2005"/>
         <source>Cannot read this picture.</source>
         <translation>Tätä kuvaa ei voi lukea.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2011"/>
         <source>Pictures are disabled in this room.</source>
         <translation>Kuvat ovat pois käytöstä tässä huoneessa.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Send picture</source>
         <translation>Lähetä kuva</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Send the pasted picture to the room?</source>
         <translation>Lähetetäänkö liitetty kuva huoneeseen?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1988"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2036"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1996"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2044"/>
         <source>Share a file with the room</source>
         <translation>Jaa tiedosto huoneen kanssa</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2002"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2050"/>
         <source>Could not share this file.</source>
         <translation>Tätä tiedostoa ei voitu jakaa.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2060"/>
         <source>Preparing %1 (hashing)... the link is sent when it is ready.</source>
         <translation>Valmistellaan %1 (lasketaan tiivistettä)... linkki lähetetään, kun se on valmis.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2033"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2081"/>
         <source>Hashing %1 takes too long, giving up.</source>
         <translation>Tiivisteen laskeminen tiedostolle %1 kestää liian kauan, luovutetaan.</translation>
     </message>
@@ -1614,78 +1674,78 @@ Rooli: %1, huoneessa alkaen %2</translation>
 <context>
     <name>EmojiStickerPicker</name>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="953"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="991"/>
         <source>Recently used (nothing yet)</source>
         <translation>Viimeksi käytetyt (ei vielä mitään)</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="818"/>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="953"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="854"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="991"/>
         <source>Recently used</source>
         <translation>Viimeksi käytetyt</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="819"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="855"/>
         <source>Smileys &amp; Emotion</source>
         <translation>Hymiöt ja tunteet</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="820"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="856"/>
         <source>People &amp; Body</source>
         <translation>Ihmiset ja keho</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="821"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="857"/>
         <source>Animals &amp; Nature</source>
         <translation>Eläimet ja luonto</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="822"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="858"/>
         <source>Food &amp; Drink</source>
         <translation>Ruoka ja juoma</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="823"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="859"/>
         <source>Activities</source>
         <translation>Aktiviteetit</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="824"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="860"/>
         <source>Travel &amp; Places</source>
         <translation>Matkat ja paikat</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="825"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="861"/>
         <source>Objects</source>
         <translation>Esineet</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="826"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="862"/>
         <source>Symbols</source>
         <translation>Symbolit</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="827"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="863"/>
         <source>Stickers</source>
         <translation>Tarrat</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="865"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="901"/>
         <source>BlueChat</source>
         <translation>BlueChat</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="868"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="904"/>
         <source>My stickers</source>
         <translation>Omat tarrat</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="1015"/>
         <source>No emoji found</source>
         <translation>Emojeja ei löytynyt</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="1015"/>
         <source>Search results</source>
         <translation>Hakutulokset</translation>
     </message>
@@ -1990,19 +2050,44 @@ Isäntänä identiteetti %2</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="149"/>
+        <location filename="../BlueChatPlugin.cpp" line="150"/>
         <source>About BlueChat</source>
         <translation>Tietoja BlueChatista</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="150"/>
+        <location filename="../BlueChatPlugin.cpp" line="151"/>
         <source>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;Secure group chat rooms between distant identities.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;No central server: rooms live on the computers of their members, like chat lobbies, and keep working while the owner is offline&lt;/li&gt;&lt;li&gt;Everything said in a room is encrypted with a room key; friends that only relay cannot read it&lt;/li&gt;&lt;li&gt;Every message is signed by its author&lt;/li&gt;&lt;li&gt;Owner, admins, moderators and voice, IRC like modes and commands&lt;/li&gt;&lt;li&gt;Editable name and topic, chat features chosen by the admins&lt;/li&gt;&lt;li&gt;Colors without HTML, markup, emoji, stickers and pictures&lt;/li&gt;&lt;/ul&gt;</source>
         <translation>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;Turvallisia ryhmäkeskusteluhuoneita etäidentiteettien välillä.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ei keskuspalvelinta: huoneet elävät jäsentensä tietokoneilla, kuten keskusteluaulat, ja toimivat, vaikka omistaja olisi poissa verkosta&lt;/li&gt;&lt;li&gt;Kaikki huoneessa sanottu salataan huoneen avaimella; pelkästään välittävät ystävät eivät voi lukea sitä&lt;/li&gt;&lt;li&gt;Jokainen viesti on kirjoittajansa allekirjoittama&lt;/li&gt;&lt;li&gt;Omistaja, ylläpitäjät, moderaattorit ja ääni, IRC:n kaltaiset tilat ja komennot&lt;/li&gt;&lt;li&gt;Muokattava nimi ja aihe, ylläpitäjien valitsemat keskustelun ominaisuudet&lt;/li&gt;&lt;li&gt;Värit ilman HTML:ää, muotoilu, emojit, tarrat ja kuvat&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="160"/>
+        <location filename="../BlueChatPlugin.cpp" line="161"/>
         <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
         <translation>&lt;p&gt;Versio %1.%2.%3 (commit %4)&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <location filename="../BlueChatPlugin.cpp" line="195"/>
+        <source>BlueChat: secure, encrypted group chat rooms between distant identities, with moderation.</source>
+        <translation>BlueChat: turvallisia, salattuja ryhmäkeskusteluhuoneita etäidentiteettien välillä, moderoinnilla.</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="28"/>
+        <source>Usage: /roll [count]d[sides] [+ ...]</source>
+        <translation>Käyttö: /roll [määrä]d[sivut] [+ ...]</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="29"/>
+        <source>Invalid dice expression.</source>
+        <translation>Virheellinen noppalauseke.</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="31"/>
+        <source>Invalid dice: %1</source>
+        <translation>Virheellinen noppa: %1</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="31"/>
+        <source>Dice limits: 1-100 dice, 2-1000 sides.</source>
+        <translation>Noppien rajat: 1-100 noppaa, 2-1000 sivua.</translation>
     </message>
 </context>
 <context>

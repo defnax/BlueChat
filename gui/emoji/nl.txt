@@ -1,0 +1,755 @@
+😀	grijnzend gezicht	grijnzend gezicht|gezicht|grijns
+😃	grijnzend gezicht met grote ogen	grijnzend gezicht met grote ogen|gezicht|lach|mond|open
+😄	grijnzend gezicht met lachende ogen	grijnzend gezicht met lachende ogen|gezicht|lach|mond|oog|open
+😁	stralend gezicht met lachende ogen	stralend gezicht met lachende ogen|gezicht|grijns|lach|oog
+😆	grijnzend gezicht met stijf dichtgeknepen ogen	grijnzend gezicht met stijf dichtgeknepen ogen|gezicht|glimlach|lach|mond|open|tevreden
+😅	grijnzend gezicht met zweetdruppels	grijnzend gezicht met zweetdruppels|gezicht|koud|lach|open|zweet
+🤣	gezicht dat op de grond rolt van het lachen	gezicht dat op de grond rolt van het lachen|gezicht|grond|lachen|rollen
+😂	gezicht met tranen van vreugde	gezicht met tranen van vreugde|gezicht|lach|traan|vreugde
+🙂	enigszins lachend gezicht	enigszins lachend gezicht|gezicht|glimlach
+🙃	omgekeerd gezicht	omgekeerd gezicht|gezicht|ondersteboven|op de kop
+😉	knipogend gezicht	knipogend gezicht|gezicht|knipoog
+😊	lachend gezicht met lachende ogen	lachend gezicht met lachende ogen|blozen|gezicht|glimlach|oog
+😇	lachend gezicht met halo	lachend gezicht met halo|engel|fantasie|gezicht|halo|onschuldig
+🥰	lachend gezicht met hartjes	lachend gezicht met hartjes|dol|hartjes|smoor|verliefd
+😍	lachend gezicht met hartvormige ogen	lachend gezicht met hartvormige ogen|gezicht|glimlach|liefde|oog
+🤩	sterren in de ogen	sterren in de ogen|gezicht|grijnzend|ogen|ster
+😘	gezicht dat kus toeblaast	gezicht dat kus toeblaast|gezicht|kus
+😗	kussend gezicht	kussend gezicht|gezicht|kus
+😚	kussend gezicht met gesloten ogen	kussend gezicht met gesloten ogen|gesloten|gezicht|kus|oog
+😙	kussend gezicht met lachende ogen	kussend gezicht met lachende ogen|gezicht|glimlach|kus|oog
+😋	lachend gezicht dat lippen likt	lachend gezicht dat lippen likt|genieten|gezicht|glimlach|jammie|lekker|mmm
+😛	gezicht met uitgestoken tong	gezicht met uitgestoken tong|gezicht|tong
+😜	knipoog met uitgestoken tong	knipoog met uitgestoken tong|gezicht|grap|knipoog|oog|tong
+🤪	gek gezicht	gek gezicht|groot|klein|oog
+😝	gezicht met uitgestoken tong en dichtgeknepen ogen	gezicht met uitgestoken tong en dichtgeknepen ogen|gezicht|oog|smaak|tong|vreselijk
+🤑	gezicht met geld in de mond	gezicht met geld in de mond|geld|geldmond|gezicht|mond
+🤗	blij gezicht met uitgestoken handen	blij gezicht met uitgestoken handen|blij gezicht|blij gezicht met open handen|gezicht|knuffel|knuffelen|uitgestoken handen
+🤭	gezicht met hand over de mond	gezicht met hand over de mond|oeps
+🤫	gezicht dat tot stilte maant	gezicht dat tot stilte maant|sst|stil
+🤔	nadenkend gezicht	nadenkend gezicht|denken|gezicht
+🤐	gezicht met een rits als mond	gezicht met een rits als mond|gezicht|mond|rits
+🤨	gezicht met opgeheven wenkbrauw	gezicht met opgeheven wenkbrauw|sceptisch|wantrouwen
+😐	neutraal gezicht	neutraal gezicht|gezicht|neutraal|uitgestreken
+😑	uitdrukkingsloos gezicht	uitdrukkingsloos gezicht|geen commentaar|geen uitdrukking|gezicht|uitdrukkingsloos
+😶	gezicht zonder mond	gezicht zonder mond|gezicht|mond|rustig|stil
+😏	gniffelend gezicht	gniffelend gezicht|gezicht|gniffelen
+😒	chagrijnig gezicht	chagrijnig gezicht|gezicht|niet blij|niet leuk|ongelukkig
+🙄	gezicht met rollende ogen	gezicht met rollende ogen|gezicht|ogen|rollen
+😬	gezicht met grimas	gezicht met grimas|gezicht|grimas
+🤥	liegend gezicht	liegend gezicht|gezicht|liegen|pinokkio
+😌	opgelucht gezicht	opgelucht gezicht|gezicht|opgelucht
+😔	peinzend gezicht	peinzend gezicht|gezicht|moedeloos|peinzend
+😪	slaperig gezicht	slaperig gezicht|gezicht|slaap
+🤤	kwijlend gezicht	kwijlend gezicht|gezicht|kwijlen
+😴	slapend gezicht	slapend gezicht|gezicht|slaap|zzz
+😷	gezicht met doktersmasker	gezicht met doktersmasker|dokter|gezicht|koud|masker|medicijn|ziek
+🤒	gezicht met thermometer	gezicht met thermometer|gezicht|niet lekker|thermometer|ziek
+🤕	gezicht met een verband om het hoofd	gezicht met een verband om het hoofd|gewond|gezicht|pijn|verband|verwonding|wond
+🤢	misselijk gezicht	misselijk gezicht|gezicht|misselijk|overgeven
+🤮	brakend gezicht	brakend gezicht|braaksel|ziek
+🤧	niezend gezicht	niezend gezicht|gezicht|gezondheid|niezen
+🥵	heet gezicht	heet gezicht|heet|koortsig|rood gezicht|zonnesteek|zweten
+🥶	koud gezicht	koud gezicht|bevriezing|blauw gezicht|ijspegels|koud|vriezen
+🥴	wazig gezicht	wazig gezicht|aangeschoten|dronken|duizelig|golvende mond|oneven ogen
+😵	duizelig gezicht	duizelig gezicht|duizelig|gezicht
+🤯	ontploffend hoofd	ontploffend hoofd|geschokt
+🤠	gezicht met cowboyhoed	gezicht met cowboyhoed|cowboy|cowgirl|gezicht|hoed
+🥳	feestend gezicht	feestend gezicht|feest|hoedje|roltong|viering
+😎	lachend gezicht met zonnebril	lachend gezicht met zonnebril|cool|gezicht|zon|zonnebril|zonnig
+🤓	nerdgezicht	nerdgezicht|geek|gezicht|nerd|nerderig
+🧐	gezicht met monocle	gezicht met monocle|saai
+😕	verward gezicht	verward gezicht|gezicht|verward
+😟	bezorgd gezicht	bezorgd gezicht|bezorgd|gezicht
+🙁	licht fronsend gezicht	licht fronsend gezicht|frons|fronsend|gezicht
+☹️	fronsend gezicht	fronsend gezicht|frons|fronsend|gezicht
+😮	gezicht met open mond	gezicht met open mond|gezicht|mond|open|sympathie
+😯	verstomd gezicht	verstomd gezicht|gezicht|verbaasd|verrast|verstomd
+😲	verbaasd gezicht	verbaasd gezicht|gechoqueerd|geschokt|gezicht|totaal gechoqueerd
+😳	blozend gezicht	blozend gezicht|blozend|gezicht|verbijsterd
+🥺	smekend gezicht	smekend gezicht|genade|smeken|zielig gezicht
+😦	fronsend gezicht met open mond	fronsend gezicht met open mond|frons|gezicht|mond|open
+😧	gekweld gezicht	gekweld gezicht|gezicht|lijdend
+😨	bang gezicht	bang gezicht|angst|angstig|bang|gezicht
+😰	angstig gezicht met zweetdruppel	angstig gezicht met zweetdruppel|blauw|gehaast|gezicht|koud|zweet
+😥	teleurgesteld maar opgelucht gezicht	teleurgesteld maar opgelucht gezicht|gezicht|oef|opgelucht|teleurgesteld
+😢	huilend gezicht	huilend gezicht|bedroefd|gezicht|huilen|traan
+😭	hard huilend gezicht	hard huilend gezicht|bedroefd|gezicht|huilen|snikken|traan
+😱	angstig schreeuwend gezicht	angstig schreeuwend gezicht|angst|angstig|bang|gezicht|munch|schreeuw
+😖	onthutst gezicht	onthutst gezicht|gezicht|onthutst
+😣	volhardend gezicht	volhardend gezicht|gezicht|volhardend
+😞	teleurgesteld gezicht	teleurgesteld gezicht|gezicht|teleurstelling
+😓	neerslachtig gezicht met zweetdruppel	neerslachtig gezicht met zweetdruppel|gezicht|koud|zweet
+😩	moe gezicht	moe gezicht|gezicht|moe|vermoeid
+😫	vermoeid gezicht	vermoeid gezicht|gezicht|moe|vermoeid
+🥱	gapend gezicht	gapend gezicht|gaap|vermoeid|verveeld
+😤	gezicht blazend van woede	gezicht blazend van woede|gewonnen|gezicht|triomf
+😡	pruilend gezicht	pruilend gezicht|boos|gezicht|kwaad|pruilend|rood|woede
+😠	boos gezicht	boos gezicht|boos|gezicht|kwaad
+🤬	gezicht met symbolen op mond	gezicht met symbolen op mond|vloeken
+😈	lachend gezicht met hoorns	lachend gezicht met hoorns|fantasie|gezicht|glimlach|hoorns|lach|sprookje
+👿	boos gezicht met hoorns	boos gezicht met hoorns|demon|duivel|fantasie|gezicht|kleine duivel|sprookje
+💀	schedel	schedel|dood|gezicht|monster|sprookje
+☠️	doodshoofd met gekruiste beenderen	doodshoofd met gekruiste beenderen|dood|doodshoofd|gekruiste beenderen|gezicht|monster
+💩	drol	drol|grappig|monster
+🤡	clownsgezicht	clownsgezicht|clown|gezicht
+👹	boeman	boeman|fantasie|gezicht|monster|sprookje|wezen
+👺	kobold	kobold|fantasie|gezicht|monster|sprookje|wezen
+👻	spook	spook|fantasie|gezicht|monster|sprookje|wezen
+👽	buitenaards wezen	buitenaards wezen|buitenaards|fantasie|gezicht|monster|sprookje|ufo|wezen
+👾	buitenaards monster	buitenaards monster|alien|buitenaards|gezicht|monster|ufo|wezen
+🤖	robot	robot|gezicht|monster
+😺	grijnzende kat	grijnzende kat|gezicht|grijnzen|kat|lach|mond|open
+😸	grijnzende kat met lachende ogen	grijnzende kat met lachende ogen|gezicht|grijns|kat|lach|oog
+😹	kat met tranen van vreugde	kat met tranen van vreugde|gezicht|kat|traan|vreugde
+😻	lachende kat met hartvormige ogen	lachende kat met hartvormige ogen|gezicht|hart|kat|lach|liefde|oog
+😼	gniffelende kat	gniffelende kat|gezicht|ironisch|kat|lach|spottend
+😽	kussende kat	kussende kat|gezicht|kat|kus|oog
+🙀	vermoeide kat	vermoeide kat|gezicht|kat|oh nee|vermoeid|verrast
+😿	huilende kat	huilende kat|gezicht|huilen|kat|traan|verdrietig
+😾	pruilende kat	pruilende kat|gezicht|kat|pruilen
+❤️	rood hart	rood hart|hart
+🧡	oranje hart	oranje hart|oranje
+💛	geel hart	geel hart|geel
+💚	groen hart	groen hart|groen
+💙	blauw hart	blauw hart|blauw
+💜	paars hart	paars hart|paars
+🖤	zwart hart	zwart hart|slecht|verdorven|zwart
+🤍	wit hart	wit hart|hart|wit
+🤎	bruin hart	bruin hart|bruin|hart
+💔	gebroken hart	gebroken hart|breken|gebroken
+❣️	hart als uitroepteken	hart als uitroepteken|interpunctie|teken|uitroep
+💕	twee harten	twee harten|liefde
+💞	ronddraaiende harten	ronddraaiende harten|draaien|hart
+💓	kloppend hart	kloppend hart|hartslag|kloppen|slaan
+💗	groeiend hart	groeiend hart|groeiend|hartslag|nerveus|spannend
+💖	fonkelend hart	fonkelend hart|fonkelend|spannend
+💘	hart met pijl	hart met pijl|cupido|pijl
+💝	hart met strik	hart met strik|strik|valentijn
+💯	maximumscore	maximumscore|100|100 punten|score
+💢	woedesymbool	woedesymbool|boos|kwaad|strip
+💥	botsing	botsing|boem|strip
+💫	duizelig	duizelig|ster|strip
+💦	zweetdruppels	zweetdruppels|druppels|strip|zweet
+💨	wegrennen	wegrennen|rennen|strip
+💬	spraakballon	spraakballon|ballon|dialoog|spraak|strip|tekstballon
+💭	gedachteballon	gedachteballon|ballon|denkwolkje|gedachten|strip
+💤	slaapsymbool	slaapsymbool|slapen|strip
+👋	zwaaiende hand	zwaaiende hand|hand|zwaai|zwaaien
+🤚	achterkant van opgeheven hand	achterkant van opgeheven hand|hand|handrug|opgestoken
+🖐️	opgeheven hand met uitgestoken vingers	opgeheven hand met uitgestoken vingers|gespreid|hand|vinger
+✋	opgeheven hand	opgeheven hand|hand
+🖖	Vulcaanse groet	Vulcaanse groet|hand|spock|vinger|vulcan
+👌	OK-handgebaar	OK-handgebaar|hand|OK
+🤌	samengeknepen vingers	samengeknepen vingers|handgebaar|ondervraging|samengeknepen|sarcastisch|vingers
+🤏	hand met samengeknepen vingers	hand met samengeknepen vingers|gebaar voor kleine hoeveelheid
+✌️	winnende hand	winnende hand|hand|v|vredesteken
+🤞	gekruiste vingers	gekruiste vingers|gekruist|geluk|hand|vinger
+🤟	ik-hou-van-je-gebaar	ik-hou-van-je-gebaar|hand|ILY
+🤘	duivelshorens	duivelshorens|hand|hoorns|rock on|vinger
+🤙	bel me-gebaar	bel me-gebaar|bellen|hand
+👈	achterkant van hand met naar links wijzende wijsvinger	achterkant van hand met naar links wijzende wijsvinger|achterkant van de hand|achterkant van de hand met naar links wijzende wijsvinger|hand|vinger|wijsvinger|wijzen
+👉	achterkant van hand met naar rechts wijzende wijsvinger	achterkant van hand met naar rechts wijzende wijsvinger|achterkant van de hand|achterkant van de hand met naar rechts wijzende wijsvinger|hand|vinger|wijsvinger|wijzen
+👆	achterkant van hand met omhoog wijzende wijsvinger	achterkant van hand met omhoog wijzende wijsvinger|hand|hand met rug naar voren|omhoog|vinger|wijsvinger|wijzen
+🖕	middelvinger	middelvinger|hand|vinger
+👇	achterkant van hand met omlaag wijzende wijsvinger	achterkant van hand met omlaag wijzende wijsvinger|hand|hand met rug naar voren|omlaag|vinger|wijsvinger|wijzen
+☝️	omhoog wijzende wijsvinger	omhoog wijzende wijsvinger|hand|omhoog|vinger|wijsvinger|wijzen
+👍	duim omhoog	duim omhoog|+1|duim|hand|omhoog
+👎	duim omlaag	duim omlaag|-1|duim|hand|lichaam|omlaag
+✊	opgeheven vuist	opgeheven vuist|gebald|hand|stoot|vuist
+👊	stotende vuist	stotende vuist|gebald|hand|stoot|vuist
+🤛	naar links gerichte vuist	naar links gerichte vuist|linksom|vuist
+🤜	naar rechts gerichte vuist	naar rechts gerichte vuist|rechtsom|vuist
+👏	klappende handen	klappende handen|hand|klappen
+🙌	juichend omhooggestoken handen	juichend omhooggestoken handen|gebaar|hand|hoera|omhoog|viering
+👐	open handen	open handen|hand|open
+🤲	beide handpalmen omhoog	beide handpalmen omhoog|gebed
+🤝	handdruk	handdruk|deal|hand|ontmoeting|overeenkomst
+🙏	gevouwen handen	gevouwen handen|alsjeblieft|bedankt|bidden|hand|vragen
+✍️	schrijvende hand	schrijvende hand|hand|schrijven
+💅	nagellak	nagellak|cosmetica|lak|manicure|nagel|verzorging
+🤳	selfie	selfie|camera|telefoon
+💪	spierballen	spierballen|biceps|spannen|spier|strip
+🧠	brein	brein|intelligent
+👀	ogen	ogen|gezicht|oog
+👁️	oog	oog|lichaam
+👅	tong	tong|lichaam
+👄	mond	mond|lippen
+👶	baby	baby|jong
+🧒	kind	kind|genderneutraal|jong
+👦	jongen	jongen|jong
+👧	meisje	meisje|jong|maagd|sterrenbeeld
+🧑	volwassene	volwassene|genderneutraal
+👨	man	man
+👩	vrouw	vrouw
+🧓	oudere persoon	oudere persoon|genderneutraal|niet nader omschreven geslacht|oud|ouder persoon|volwassene
+👴	oude man	oude man|man|oud|ouder
+👵	oude vrouw	oude vrouw|oud|ouder|vrouw
+🙍	fronsend persoon	fronsend persoon|frons|uitdrukking
+🙎	pruilend persoon	pruilend persoon|pruilen|uitdrukking
+🙅	persoon die nee-gebaar maakt	persoon die nee-gebaar maakt|gebaar|hand|illegaal|verboden
+🙆	persoon die OK-gebaar maakt	persoon die OK-gebaar maakt|gebaar|hand|OK
+💁	persoon achter informatiebalie	persoon achter informatiebalie|brutaal|hand|hulp|informatie|knikken
+🙋	persoon met opgeheven hand	persoon met opgeheven hand|blij|gebaar|hand|omhoog
+🙇	buigende persoon	buigende persoon|buiging|excuses|gebaar|sorry
+🤦	persoon die het gezicht met de hand bedekt	persoon die het gezicht met de hand bedekt|ergernis|gezicht|ongeloof|palm
+🤷	persoon die schouders ophaalt	persoon die schouders ophaalt|onverschilligheid|onwetendheid|schouderophalen|twijfel
+👮	politieagent	politieagent|agent|politie
+🕵️	detective	detective|speurder|spion
+💂	wachter	wachter
+👷	bouwvakker	bouwvakker|bouw|helm|klusser
+🤴	prins	prins
+👸	prinses	prinses|fantasie|sprookje
+🧙	magiër	magiër|heks|tovenaar|tovenares
+🧚	elfje	elfje|Oberon|Puck|Titania
+🧛	vampier	vampier|Dracula|ondode
+🧜	zeemeermin	zeemeermin|meerman|meermin|sirene
+🧝	elf	elf|magisch
+🧞	geest in de fles	geest in de fles|djinn
+🧟	zombie	zombie|lopende dode|ondode
+🏃	hardloper	hardloper|hardlopen|marathon
+💃	dansende vrouw	dansende vrouw|dansen|vrouw
+🕺	dansende man	dansende man|dansen|man
+👯	mensen met konijnenoren	mensen met konijnenoren|danser|feesten|konijnenoor
+🧘	persoon in lotushouding	persoon in lotushouding|meditatie|yoga
+🛌	persoon in bed	persoon in bed|hotel|slapen
+👪	gezin	gezin|kind|mensen|moeder|vader
+👫	man en vrouw hand in hand	man en vrouw hand in hand|hand|hand in hand|man|stel|vasthouden|vrouw
+🐶	hondengezicht	hondengezicht|gezicht|hond|huisdier
+🐱	kattengezicht	kattengezicht|gezicht|huisdier|kat
+🐭	muizengezicht	muizengezicht|gezicht|muis
+🐹	hamster	hamster|gezicht|huisdier
+🐰	konijnengezicht	konijnengezicht|gezicht|huisdier|konijn|konijntje
+🦊	vos	vos|gezicht
+🐻	beer	beer|gezicht
+🐼	panda	panda|gezicht
+🐨	koala	koala|beer
+🐯	tijgergezicht	tijgergezicht|gezicht|tijger
+🦁	leeuw	leeuw|gezicht|Leo|sterrenbeeld
+🐮	koeiengezicht	koeiengezicht|gezicht|koe
+🐷	varkensgezicht	varkensgezicht|gezicht|varken
+🐸	kikker	kikker|gezicht
+🐵	apengezicht	apengezicht|aap|gezicht
+🙈	geen kwaad zien	geen kwaad zien|aap|gezicht|kwaad|verboden|zie
+🙉	geen kwaad horen	geen kwaad horen|aap|gezicht|horen|kwaad|verboden
+🙊	geen kwaad spreken	geen kwaad spreken|aap|gezicht|kwaad|spreken|verboden
+🐔	kip	kip|gevogelte
+🐧	pinguïn	pinguïn|vogel
+🐦	vogel	vogel
+🐤	kuikentje	kuikentje|baby|gevogelte|kuiken
+🦆	eend	eend|vogel
+🦅	adelaar	adelaar|arend|vogel
+🦉	uil	uil|vogel|wijs|wijsheid
+🦇	vleermuis	vleermuis|vampier
+🐺	wolf	wolf|gezicht
+🐗	zwijn	zwijn|varken
+🐴	paardengezicht	paardengezicht|gezicht|paard
+🦄	eenhoorn	eenhoorn|gezicht
+🐝	honingbij	honingbij|bij|insect
+🐛	insect	insect|beestje
+🦋	vlinder	vlinder|insect|mooi
+🐌	slak	slak
+🐞	lieveheersbeestje	lieveheersbeestje|insect|kever|lieveheersbeest
+🐜	mier	mier|insect
+🕷️	spin	spin|insect
+🐢	schildpad	schildpad|waterschildpad
+🐍	slang	slang|ophiuchus|serpent|slangendrager|sterrenbeeld
+🦎	hagedis	hagedis|gekko|reptiel
+🦖	T-Rex	T-Rex|Tyrannosaurus Rex
+🐙	octopus	octopus
+🦑	inktvis	inktvis|calamaris|voedsel|weekdier
+🦀	krab	krab|kreeft|sterrenbeeld
+🐠	tropische vis	tropische vis|tropisch|vis
+🐬	dolfijn	dolfijn|flipper
+🐳	spuitende walvis	spuitende walvis|gezicht|spuitend|walvis
+🦈	haai	haai|vis
+🐊	krokodil	krokodil
+🐘	olifant	olifant
+🦒	giraffe	giraffe|vlekken
+🐪	dromedaris	dromedaris|bult|kameel met één bult
+🐿️	eekhoorn	eekhoorn
+🦔	egel	egel|stekelig
+🌵	cactus	cactus|plant
+🎄	kerstboom	kerstboom|boom|Kerstmis|viering
+🌲	naaldboom	naaldboom|boom
+🌳	loofboom	loofboom|bladeren verliezen|boom|loof verliezen
+🌴	palmboom	palmboom|boom|palm
+🌱	zaailing	zaailing|jong
+🌿	kruid	kruid|blad
+☘️	klavertjedrie	klavertjedrie|plant
+🍀	klavertjevier	klavertjevier|4|blad|klaver|vier
+🍁	esdoornblad	esdoornblad|blad|esdoorn|vallend
+🍂	vallende bladeren	vallende bladeren|blad|vallend
+🍄	paddenstoel	paddenstoel|zwam
+🌷	tulp	tulp|bloem
+🌹	roos	roos|bloem
+🥀	verwelkte bloem	verwelkte bloem|bloem|verwelkt
+🌺	hibiscus	hibiscus|bloem
+🌸	kersenbloesem	kersenbloesem|bloem|bloesem|kers
+🌼	bloesem	bloesem|bloem
+🌻	zonnebloem	zonnebloem|bloem|zon
+🌞	zon met gezicht	zon met gezicht|gezicht|helder|zon
+🌝	volle maan met gezicht	volle maan met gezicht|gezicht|helder|maan|vol
+🌙	maansikkel	maansikkel|maan|sikkel
+⭐	witte middelgrote ster	witte middelgrote ster|ster
+🌟	stralende ster	stralende ster|fonkelend|schitterend|schittering|ster|stralen
+✨	sterretjes	sterretjes|*|glinsteren|ster
+⚡	hoog voltage	hoog voltage|bliksem|elektrisch|gevaar|schok|voltage
+🔥	vuur	vuur|hulpmiddel|vlam
+🌈	regenboog	regenboog|regen
+☀️	zon	zon|helder|stralen|zonnig
+⛅	zon achter wolk	zon achter wolk|wolk|zon
+☁️	wolk	wolk|weer
+🌧️	wolk met regen	wolk met regen|regen|wolk
+⛈️	wolk met bliksem en regen	wolk met bliksem en regen|onweer|regen|wolk
+❄️	sneeuwvlok	sneeuwvlok|koud|sneeuw
+☃️	sneeuwpop	sneeuwpop|koud|sneeuw
+🌊	golf	golf|oceaan|water
+💧	druppel	druppel|koud|strip|zweet
+🌍	wereldbol met Europa-Afrika	wereldbol met Europa-Afrika|aarde|Afrika|Europa|wereld|wereldbol
+🍏	groene appel	groene appel|appel|fruit|groen
+🍎	rode appel	rode appel|appel|fruit|rood
+🍐	peer	peer|fruit
+🍊	mandarijn	mandarijn|fruit|sinaasappel
+🍋	citroen	citroen|citrus|fruit
+🍌	banaan	banaan|fruit
+🍉	watermeloen	watermeloen|fruit
+🍇	druiven	druiven|druif|fruit
+🍓	aardbei	aardbei|bes|fruit
+🫐	bosbessen	bosbessen|bes|blauw|blauwbes|bosbes
+🍒	kersen	kersen|bessen|fruit|kers|rood
+🍑	perzik	perzik|fruit
+🥭	mango	mango|fruit|tropisch
+🍍	ananas	ananas|fruit
+🥥	kokosnoot	kokosnoot|palm|pina colada
+🥝	kiwi	kiwi|fruit|voedsel
+🍅	tomaat	tomaat|fruit|groente
+🥑	avocado	avocado|fruit|voedsel
+🍆	aubergine	aubergine|groente
+🥔	aardappel	aardappel|groente|voedsel
+🥕	wortel	wortel|groente|voedsel
+🌽	maïskolf	maïskolf|kolf|plant
+🌶️	hete peper	hete peper|heet|peper
+🥒	komkommer	komkommer|augurk|groente|voedsel
+🥦	broccoli	broccoli|wilde kool
+🧄	knoflook	knoflook|smaakmaker
+🧅	ui	ui|smaakmaker
+🥜	pinda’s	pinda’s|groente|noot|pinda|voedsel
+🍞	brood	brood
+🥐	croissant	croissant|brood|frans|voedsel
+🥖	stokbrood	stokbrood|brood|frans|voedsel
+🥨	pretzel	pretzel|gedraaid
+🧀	stuk kaas	stuk kaas|kaas
+🥚	ei	ei|voedsel
+🍳	koken	koken|bakken|ei|koekenpan|ontbijt
+🥓	bacon	bacon|vlees|voedsel
+🥩	vlees	vlees|biefstuk|kotelet|lamskotelet|varkenslap
+🍗	kippenpoot	kippenpoot|bot|gevogelte|kip|poot
+🍖	vlees met bot	vlees met bot|bot|vlees
+🌭	hotdog	hotdog|frankfurter|worst
+🍔	hamburger	hamburger|burger
+🍟	patat	patat|frietjes
+🍕	pizzapunt	pizzapunt|kaas|punt
+🥪	boterham	boterham|brood
+🌮	taco	taco|mexicaans
+🌯	burrito	burrito|mexicaans|wrap
+🥗	groene salade	groene salade|groen|salade|voedsel
+🍝	spaghetti	spaghetti|pasta
+🍜	dampende kom	dampende kom|dampend|kom|noedels|ramen
+🍲	stoofschotel	stoofschotel|eenpansgerecht
+🍛	curry en rijst	curry en rijst|curry|rijst
+🍣	sushi	sushi
+🍱	bentobox	bentobox|bento|box
+🥟	knoedel	knoedel|empanada|gyoza|jiaozi|pirog
+🍤	gefrituurde garnaal	gefrituurde garnaal|garnaal|gefrituurd|tempura
+🍙	rijstballetje	rijstballetje|balletje|japans|rijst
+🍚	gekookte rijst	gekookte rijst|gekookt|rijst
+🍦	softijs	softijs|dessert|ijs|roomijs|zacht|zoet
+🍩	donut	donut|dessert|zoet
+🍪	koekje	koekje|dessert|zoet
+🎂	verjaardagstaart	verjaardagstaart|dessert|feest|gebak|taart|verjaardag|zoet
+🍰	cake	cake|dessert|gebak|plak|taart|zoet
+🧁	cupcake	cupcake|bakkerij|zoet
+🍫	chocoladereep	chocoladereep|chocolade|dessert|reep|zoet
+🍬	snoep	snoep|dessert|zoet
+🍭	lolly	lolly|dessert|snoep|zoet
+🍯	honingpot	honingpot|honing|pot|zoet
+🍼	babyflesje	babyflesje|baby|drinken|flesje|melk
+🥛	glas melk	glas melk|drank|glas|melk
+☕	warme drank	warme drank|drankje|drinken|koffie|stomend|thee|warm
+🍵	theekopje zonder oor	theekopje zonder oor|drankje|drinken|kop|thee|theekopje
+🍶	sake	sake|bar|drankje|drinken|fles|kopje
+🍾	fles met knallende kurk	fles met knallende kurk|bar|drinken|fles|knallend|kurk
+🍷	wijnglas	wijnglas|bar|drankje|drinken|glas|wijn
+🍸	cocktailglas	cocktailglas|bar|cocktail|drinken|glas
+🍹	tropisch drankje	tropisch drankje|bar|drinken|tropisch
+🍺	bierglas	bierglas|bar|bier|drinken|glas
+🍻	klinkende bierglazen	klinkende bierglazen|bar|bier|drinken|glas|proosten
+🥂	klinkende glazen	klinkende glazen|drinken|glas|klinken|vieren
+🥃	tumblerglas	tumblerglas|borrel|drank|glas|tumbler|whiskey|whisky
+🧃	pakje drinken	pakje drinken|drankje|pakje|rietje|sap|zoet
+🧉	maté	maté|drank
+🧊	ijsklontje	ijsklontje|ijs|ijsberg|koud
+⚽	voetbal	voetbal|bal
+🏀	basketbal	basketbal|bal|basket
+🏈	american football	american football|amerikaans|bal|football
+⚾	honkbal	honkbal|bal
+🎾	tennis	tennis|bal|tennisracket
+🏐	volleybal	volleybal|bal|wedstrijd
+🏉	rugby	rugby|bal|voetbal
+🎱	biljart	biljart|8|8 ball|acht|bal|spel
+🏓	pingpong	pingpong|bal|bat|batje|tafeltennis|wedstrijd
+🏸	badminton	badminton|pluimbal|racket|shuttle|wedstrijd
+🏒	ijshockeystick en puck	ijshockeystick en puck|ijs|ijshockey|puck|stick|wedstrijd
+🥅	doelnet	doelnet|doel|net
+⛳	vlag in hole	vlag in hole|golf|hole
+🏹	pijl en boog	pijl en boog|boog|boogschutter|pijl|wapen
+🎣	vishengel	vishengel|hengel|vis
+🥊	bokshandschoen	bokshandschoen|boksen|handschoen
+🥋	pak voor vechtsporten	pak voor vechtsporten|judo|karate|taekwondo|uniform|vechtsport
+⛸️	schaats	schaats|ijs
+🎿	ski’s	ski’s|ski|sneeuw
+🛷	slee	slee|slede|sleetje
+🏂	snowboarder	snowboarder|ski|sneeuw|snowboard
+🏋️	gewichtheffer	gewichtheffer|gewicht|heffer
+🤸	persoon die een radslag doet	persoon die een radslag doet|gymnastiek|radslag
+⛹️	basketbalspeler	basketbalspeler|bal
+🤺	schermer	schermer|degen|schermen|schermende persoon
+🏇	jockey op renpaard	jockey op renpaard|jockey|paard|racen|renpaard
+🏊	zwemmende persoon	zwemmende persoon|zwemmen
+🏄	surfer	surfer|surfen
+🚴	fietsende persoon	fietsende persoon|fiets|fietsen|wielrennen|wielrenner
+🏆	trofee	trofee|prijs
+🥇	medaille 1e plaats	medaille 1e plaats|eerste|goud|gouden|medaille
+🥈	medaille 2e plaats	medaille 2e plaats|medaille|tweede|zilver
+🥉	medaille 3e plaats	medaille 3e plaats|brons|bronzen|derde|medaille
+🏅	sportmedaille	sportmedaille|medaille
+🎖️	militaire medaille	militaire medaille|medaille|militair|viering
+🎗️	bewustzijnslintje	bewustzijnslintje|herinnering|lintje|viering
+🎫	ticket	ticket|entree
+🎟️	entreekaartjes	entreekaartjes|entree|kaartje
+🎪	circustent	circustent|circus|tent
+🎭	toneelkunsten	toneelkunsten|kunst|masker|optreden|theater|toneel
+🎨	schilderspalet	schilderspalet|kunst|museum|palet|schilderij
+🎬	klapbord	klapbord|film|klapper
+🎤	microfoon	microfoon|karaoke
+🎧	hoofdtelefoon	hoofdtelefoon|oordopje
+🎼	notenschift	notenschift|muziek|partituur
+🎹	piano	piano|instrument|keyboard|muziek|muziekinstrument
+🥁	trommel	trommel|drummen|muziek|trommelstokken
+🎷	saxofoon	saxofoon|instrument|muziek|sax
+🎺	trompet	trompet|instrument|muziek
+🎸	gitaar	gitaar|instrument|muziek
+🎻	viool	viool|instrument|muziek
+🎲	dobbelsteen	dobbelsteen|dobbelstenen|spel
+♟️	pion	pion|schaken|slachtoffer|waardeloos
+🎯	directe treffer	directe treffer|bull’s eye|darts|doelwit|spel|treffer
+🎳	bowlen	bowlen|bal|spel
+🎮	videogame	videogame|controller|game
+🕹️	joystick	joystick|game|videogame
+🧩	puzzelstukje	puzzelstukje|aanwijzing|gekoppeld|legpuzzel|puzzel
+🎉	feestknaller	feestknaller|feest|hoera|knaller|viering
+🎊	confettibal	confettibal|bal|confetti|viering
+🎈	ballon	ballon|feest
+🎁	ingepakt cadeau	ingepakt cadeau|cadeau|cadeautje|feest|ingepakt|verpakking
+🎀	strik	strik|feest
+🎃	halloweenlantaarn	halloweenlantaarn|feest|halloween|lantaarn|pompoen
+🎆	vuurwerk	vuurwerk|feest
+🎇	sterretje	sterretje|feest|vuurwerk|vuurwerksterretje
+🧨	rotje	rotje|dynamiet|explosief|vuurwerk
+🚗	auto	auto|automobiel
+🚕	taxi	taxi|voertuig
+🚙	SUV	SUV|auto|kampeerauto|voertuig
+🚌	bus	bus|voertuig
+🚎	trolleybus	trolleybus|bus|tram|trolley
+🏎️	raceauto	raceauto|auto|racen
+🚓	politieauto	politieauto|auto|politie|politiewagen
+🚑	ambulance	ambulance|voertuig
+🚒	brandweerauto	brandweerauto|auto|brand|voertuig
+🚐	minibus	minibus|bus
+🚚	bestelbus	bestelbus|bezorging|bus
+🚜	tractor	tractor|voertuig
+🛴	step	step|autoped|steppen
+🚲	fiets	fiets|rijwiel
+🛵	scooter	scooter|brommer|motor
+🏍️	motor	motor|racen
+🚨	zwaailicht van politieauto	zwaailicht van politieauto|auto|draaiend|licht|politie|sein
+🚔	naderende politieauto	naderende politieauto|auto|naderend|politie
+🚍	naderende bus	naderende bus|bus|naderend
+🚘	naderende auto	naderende auto|auto|automobiel|naderend
+🚖	naderende taxi	naderende taxi|naderend|taxi
+🚡	kabelbaan	kabelbaan|baan|gondel|kabel|transportbaan
+🚠	bergkabelbaan	bergkabelbaan|berg|gondel|kabel
+🚟	zweeftrein	zweeftrein|spoor|zwevend
+🚃	treinwagon	treinwagon|elektrisch|spoor|tram|trein|trolleybus|wagon
+🚋	tramwagon	tramwagon|tram|trolleybus|wagon
+🚞	bergspoor	bergspoor|berg|spoor|wagon
+🚝	monorail	monorail|voertuig
+🚄	hogesnelheidstrein	hogesnelheidstrein|shinkansen|snelheid|spoor|trein
+🚅	hogesnelheidstrein met kogelneus	hogesnelheidstrein met kogelneus|kogeltrein|Shinkansen|snelheid|spoorweg|trein
+🚈	lightrail	lightrail|spoor
+🚂	locomotief	locomotief|spoor|stoom|trein|voertuig
+🚆	trein	trein|spoor
+🚇	metro	metro|ondergrondse
+🚊	tram	tram|trolleybus
+🚉	treinstation	treinstation|spoor|trein
+✈️	vliegtuig	vliegtuig|vliegmachine
+🛫	vertrek van vliegtuig	vertrek van vliegtuig|inchecken|vertrek|vertrekken|vliegmachine|vliegtuig
+🛬	aankomst van vliegtuig	aankomst van vliegtuig|aankomen|aankomst|landen|vliegmachine|vliegtuig
+🛩️	vliegtuigje	vliegtuigje|vliegmachine|vliegtuig
+💺	stoel	stoel
+🛰️	satelliet	satelliet|ruimte
+🚀	raket	raket|ruimte
+🛸	vliegende schotel	vliegende schotel|ufo
+🚁	helikopter	helikopter|voertuig
+🛶	kano	kano|boot
+⛵	zeilboot	zeilboot|boot|jacht|jachthaven|zee
+🚤	speedboot	speedboot|boot
+🛳️	passagiersschip	passagiersschip|passagier|schip
+⛴️	veerboot	veerboot|boot|passagier
+🚢	schip	schip|boot|passagier
+⚓	anker	anker|hulpmiddel|schip
+⛽	benzinestation	benzinestation|benzine|benzinepomp|brandstof|pomp|station
+🚧	bouwwerkzaamheden	bouwwerkzaamheden|barricade
+🚦	verticaal verkeerslicht	verticaal verkeerslicht|licht|verkeer|verkeerslichten
+🗺️	wereldkaart	wereldkaart|kaart|wereld
+🗿	moai-beeld	moai-beeld|gezicht|moai|standbeeld
+🗽	vrijheidsbeeld	vrijheidsbeeld|beeld|vrijheid
+🗼	Tokio-toren	Tokio-toren|Tokio|toren
+🏰	kasteel	kasteel|europees
+🏯	Japans kasteel	Japans kasteel|Japans|kasteel
+🏟️	stadion	stadion
+🎡	reuzenrad	reuzenrad|pretpark|rad
+🎢	achtbaan	achtbaan|baan|pretpark
+🎠	draaimolenpaard	draaimolenpaard|draaimolen|paard
+⛲	fontein	fontein
+⛱️	strandparasol	strandparasol|parasol|regen|zon
+🏖️	strand met parasol	strand met parasol|parasol|strand
+🏝️	onbewoond eiland	onbewoond eiland|eiland|onbewoond
+🏜️	woestijn	woestijn
+🌋	vulkaan	vulkaan|berg|vulkaanuitbarsting
+⛰️	berg	berg
+🏔️	berg met besneeuwde toppen	berg met besneeuwde toppen|berg|koud|sneeuw
+🗻	berg Fuji	berg Fuji|berg|Fuji
+🏕️	kamperen	kamperen
+⛺	tent	tent|kamperen
+🏠	huis	huis|thuis
+🏡	huis met tuin	huis met tuin|huis|thuis|tuin
+🏢	kantoorgebouw	kantoorgebouw|gebouw
+🏥	ziekenhuis	ziekenhuis|dokter|medicijnen
+🏦	bank	bank|gebouw
+🏨	hotel	hotel|gebouw
+🏪	supermarkt	supermarkt|boodschappen|winkel
+🏫	school	school|gebouw
+⛪	kerk	kerk|christelijk|geloof|kruis
+🕌	moskee	moskee|geloof|islam|moslim
+🌃	sterrenhemel	sterrenhemel|nacht|sterren
+🌆	stad bij schemering	stad bij schemering|avond|landschap|schemer|stad|zonsondergang
+🌅	zonsopgang	zonsopgang|ochtend|zon
+🌄	zonsopgang in de bergen	zonsopgang in de bergen|berg|ochtend|zon|zonsopgang
+🌉	brug bij nacht	brug bij nacht|brug|nacht
+⌚	horloge	horloge|klok
+📱	mobiele telefoon	mobiele telefoon|mobiel|telefoon
+💻	laptop	laptop|computer|pc|personal computer
+⌨️	toetsenbord	toetsenbord|computer
+🖥️	desktop	desktop|computer
+🖨️	printer	printer|computer
+🖱️	computermuis	computermuis|computer
+💽	harddisk	harddisk|computer|disk|optisch
+💾	floppydisk	floppydisk|disk|diskette|floppy
+💿	optische schijf	optische schijf|cd|computer|optisch|schijf
+📀	dvd	dvd|blu-ray|computer|optisch|schijf
+📷	camera	camera|video
+📸	camera met flitser	camera met flitser|camera|flitser|video
+📹	videocamera	videocamera|camera|video
+🎥	filmcamera	filmcamera|bioscoop|camera|film
+📞	telefoonhoorn	telefoonhoorn|hoorn|telefoon
+☎️	telefoon	telefoon
+📺	tv	tv|beeld|televisie
+📻	radio	radio|muziek
+🎙️	studiomicrofoon	studiomicrofoon|microfoon|muziek|studio
+⏰	wekker	wekker|alarm|klok
+⏳	zandloper met stromend zand	zandloper met stromend zand|timer|zand|zandloper
+📡	satellietschotel	satellietschotel|antenne|satelliet|schotel
+🔋	batterij	batterij
+🔌	stekker	stekker|elektriciteit|elektrisch
+💡	gloeilamp	gloeilamp|elektrisch|idee|licht|strip
+🔦	zaklamp	zaklamp|elektrisch|lamp|licht|zaklantaarn
+🕯️	kaars	kaars|licht
+💸	vliegend geld	vliegend geld|bankbiljet|biljet|geld|geld met vleugels|vleugels|vliegen
+💵	dollarbiljet	dollarbiljet|bankbiljet|biljet|briefje|dollar|geld|valuta
+💶	eurobiljet	eurobiljet|bankbiljet|biljet|briefje|euro|geld|valuta
+💰	zak met geld	zak met geld|dollar|geld|geldzak|zak
+💳	creditcard	creditcard|geld|kaart|krediet
+💎	edelsteen	edelsteen|diamant|juweel|romantiek
+⚖️	weegschaal	weegschaal|balans|dierenriem|gerechtigheid|Libra
+🔧	moersleutel	moersleutel|gereedschap|schroefsleutel
+🔨	hamer	hamer|gereedschap
+⚒️	twee hamers	twee hamers|gereedschap|hamer|hamers
+🛠️	hamer en moersleutel	hamer en moersleutel|gereedschap|hamer|moersleutel
+⛏️	pikhouweel	pikhouweel|gereedschap|mijnbouw
+🔩	bout en moer	bout en moer|bout|gereedschap|moer
+⚙️	tandwiel	tandwiel|gereedschap|radertje|tandrad
+🧲	magneet	magneet|aantrekkingskracht|hoefijzer|magnetisch
+🔫	waterpistool	waterpistool|gereedschap|pistool|revolver|vuurwapen|wapen|water
+💣	bom	bom|strip
+🔪	keukenmes	keukenmes|koken|mes|wapen
+🗡️	dolk	dolk|mes|wapen
+⚔️	gekruiste zwaarden	gekruiste zwaarden|gekruist|wapen|zwaarden
+🛡️	schild	schild|wapen
+🔮	kristallen bol	kristallen bol|bol|kristal|waarzeggen|waarzeggerij
+🧿	Nazar-amulet	Nazar-amulet|amulet|boze oog|kraal|Nazar|talisman
+💈	kapperspaal	kapperspaal|kapper|kapsel|paal
+⚗️	distilleerkolf	distilleerkolf|gereedschap|scheikunde
+🔭	telescoop	telescoop|gereedschap|wetenschap
+🔬	microscoop	microscoop|gereedschap|wetenschap
+💊	pil	pil|dokter|geneeskunde|ziek
+💉	injectiespuit	injectiespuit|geneeskunde|injectie|naald|ziek
+🧬	DNA	DNA|bioloog|evolutie|gen|genetica|leven
+🦠	microbe	microbe|amoeba|bacterie|virus
+🧪	reageerbuis	reageerbuis|experiment|laboratorium|scheikunde|scheikundige|wetenschap
+🌡️	thermometer	thermometer|weer
+🧹	bezem	bezem|heks|schoonmaken|vegen
+🧺	mand	mand|oogsten|picknick|wasgoed
+🧻	rol papier	rol papier|keukenrol|wc-rol
+🚽	toilet	toilet|wc
+🛁	badkuip	badkuip|bad
+🔑	sleutel	sleutel|beveiligd|wachtwoord
+🗝️	oude sleutel	oude sleutel|aanwijzing|oud|sleutel|slot
+🚪	deur	deur
+🛋️	bank en lamp	bank en lamp|bank|hotel|lamp
+🛏️	bed	bed|hotel|slapen
+🧸	teddybeer	teddybeer|knuffel|pluche|speelgoed|speeltje
+🖼️	lijst met afbeelding	lijst met afbeelding|afbeelding|kunst|lijst|museum|schilderij
+🛍️	boodschappentassen	boodschappentassen|hotel|tas|winkelen
+🛒	winkelwagen	winkelwagen|shoppen|wagen|wagentje|winkelen
+✉️	envelop	envelop|brief|e-mail
+📧	e-mail	e-mail|brief|mail|post
+📦	pakket	pakket|doos|pakketje
+📫	gesloten brievenbus met vlaggetje omhoog	gesloten brievenbus met vlaggetje omhoog|brievenbus|gesloten|post|postbus
+📝	memo	memo|potlood
+📄	pagina met bovenzijde omhoog	pagina met bovenzijde omhoog|document|pagina
+📅	kalender	kalender|datum
+📆	scheurkalender	scheurkalender|kalender
+📈	stijgende trend	stijgende trend|diagram|grafiek|grafiek met stijgende trend|stijgend
+📉	dalende trend	dalende trend|dalend|diagram|grafiek|grafiek met dalende trend
+📊	staafdiagram	staafdiagram|diagram|grafiek|staaf
+📋	klembord	klembord
+📌	punaise	punaise|speld
+📍	ronde speld	ronde speld|kopspeld|speld
+📎	paperclip	paperclip|clip
+✂️	schaar	schaar|gereedschap|knippen
+🗑️	prullenmand	prullenmand
+🔒	slot	slot|gesloten slot
+🔓	geopend hangslot	geopend hangslot|geopend|open|openen
+🔐	gesloten slot met sleutel	gesloten slot met sleutel|beveiligd|gesloten|sleutel|slok
+📚	boeken	boeken|boek
+📖	geopend boek	geopend boek|boek|geopend|open
+🔗	schakels	schakels|twee ringen
+✏️	potlood	potlood
+🖊️	pen	pen|ballpoint|balpen
+🔍	vergrootglas naar links gericht	vergrootglas naar links gericht|gereedschap|glas|vergroten|zoeken
+🔎	vergrootglas naar rechts gericht	vergrootglas naar rechts gericht|gereedschap|glas|vergroten|zoeken
+✅	knop voor vinkje	knop voor vinkje|✓|knop|teken|vinkje
+☑️	vinkje in vak	vinkje in vak|✓|vak|vinkje
+✔️	vinkje	vinkje|✓|teken
+❌	kruisteken	kruisteken|×|annuleren|kruis|teken|vermenigvuldigen|vermenigvuldiging|x
+❎	knop voor kruis	knop voor kruis|×|teken|vierkant|x
+➕	plus	plus|+|teken|wiskunde
+➖	min	min|-|−|teken|wiskunde
+➗	delen	delen|÷|teken|wiskunde
+✖️	vermenigvuldigen	vermenigvuldigen|×|annuleren|teken|vermenigvuldiging|x
+♾️	oneindig	oneindig|eeuwig|grenzeloos|universeel
+❓	rood vraagteken	rood vraagteken|?|interpunctie|teken|vraag
+❔	wit vraagteken	wit vraagteken|?|contour|interpunctie|teken|vraag
+❗	rood uitroepteken	rood uitroepteken|!|interpunctie|teken|uitroep
+❕	wit uitroepteken	wit uitroepteken|!|contour|interpunctie|teken|uitroep
+‼️	dubbel uitroepteken	dubbel uitroepteken|!|!!|interpunctie|teken|uitroep
+⁉️	uitroepteken en vraagteken	uitroepteken en vraagteken|!|!?|?|interpunctie|uitroep|vraag|vraagteken-uitroepteken
+⚠️	waarschuwing	waarschuwing
+🚫	verboden	verboden|nee|niet|niet toegestaan|toegang
+⛔	geen toegang	geen toegang|nee|symbool|verboden|Verboden toegang
+📛	naamkaartje	naamkaartje|kaartje|naam
+🔞	niemand onder de 18	niemand onder de 18|18|achttien|leeftijdsbeperking|minderjarig|niemand onder de achttien|verboden
+📵	geen mobiele telefoon	geen mobiele telefoon|mobiel|mobiele telefoon|nee|telefoon|verboden
+🚭	niet roken	niet roken|nee|niet|niet toegestaan|roken|verboden
+♻️	recycling-symbool	recycling-symbool|recycling
+🔰	Japans symbool voor beginner	Japans symbool voor beginner|beginner|blad|chevron|Japans
+💠	ruitvorm met stip erin	ruitvorm met stip erin|binnen|geometrisch|ruit|strip
+🌀	cycloon	cycloon|duizelig|twister|tyfoon
+🔴	rode cirkel	rode cirkel|cirkel|geometrisch|rood
+🟠	oranje cirkel	oranje cirkel|cirkel|oranje
+🟡	gele cirkel	gele cirkel|cirkel|geel
+🟢	groene cirkel	groene cirkel|cirkel|groen
+🔵	blauwe cirkel	blauwe cirkel|blauw|cirkel|geometrisch
+🟣	paarse cirkel	paarse cirkel|cirkel|paars
+⚫	zwarte cirkel	zwarte cirkel|cirkel|geometrisch
+⚪	witte cirkel	witte cirkel|cirkel|geometrisch
+🟥	rood vierkant	rood vierkant|rood|vierkant
+🟩	groen vierkant	groen vierkant|groen|vierkant
+🟦	blauw vierkant	blauw vierkant|blauw|vierkant
+⬛	groot zwart vierkant	groot zwart vierkant|geometrisch|vierkant
+⬜	groot wit vierkant	groot wit vierkant|geometrisch|vierkant
+🔶	grote oranje ruit	grote oranje ruit|geometrisch|oranje|ruit
+🔷	grote blauwe ruit	grote blauwe ruit|blauw|geometrisch|ruit
+🔺	rode omhoogwijzende driehoek	rode omhoogwijzende driehoek|geometrisch|rood
+🔻	rode omlaagwijzende driehoek	rode omlaagwijzende driehoek|geometrisch|omlaag|rood
+➡️	pijl naar rechts	pijl naar rechts|oost|pijl|richting|windrichting
+⬅️	pijl naar links	pijl naar links|pijl|richting|west|windrichting
+⬆️	pijl omhoog	pijl omhoog|noord|pijl|richting|windrichting
+⬇️	pijl omlaag	pijl omlaag|omlaag|pijl|richting|windrichting|zuid
+↗️	pijl rechtsomhoog	pijl rechtsomhoog|noordoost|pijl|richting|windrichting
+↘️	pijl rechtsomlaag	pijl rechtsomlaag|pijl|richting|windrichting|zuidoost
+↙️	pijl linksomlaag	pijl linksomlaag|linksbeneden|linksomlaag|pijl|zuidwest
+↖️	pijl linksomhoog	pijl linksomhoog|noordwest|pijl|richting|windrichting
+↕️	pijl omhoog en omlaag	pijl omhoog en omlaag|pijl
+↔️	pijl naar links en rechts	pijl naar links en rechts|pijl
+🔄	pijlen tegen de klok in	pijlen tegen de klok in|achteruit|in tegengestelde richting|pijl|tegen de klok in
+🔃	verticale pijlen met de klok mee	verticale pijlen met de klok mee|met de klok mee|opnieuw laden|pijl
+🔙	BACK-pijl	BACK-pijl|pijl|terug
+🔚	END-pijl	END-pijl|einde|pijl
+🔛	ON!-pijl	ON!-pijl|aan|pijl|teken
+🔜	SOON-pijl	SOON-pijl|binnenkort|pijl
+🔝	TOP-pijl	TOP-pijl|bovenkant|omhoog|pijl
+🆗	OK-knop	OK-knop|OK
+🆒	COOL-knop	COOL-knop|cool
+🆕	NEW-knop	NEW-knop|nieuw
+🆓	FREE-knop	FREE-knop|gratis
+🆙	UP!-knop	UP!-knop|omhoog|teken
+🆘	SOS-knop	SOS-knop|help|sos
+🔢	cijfers	cijfers|1234|invoeren
+🔤	Latijns alfabet	Latijns alfabet|abc|alfabet|invoeren|Latijns|letters
+#️⃣	toets: #	toets: #|toets
+*️⃣	toets: *	toets: *|toets
+0️⃣	toets: 0	toets: 0|toets
+1️⃣	toets: 1	toets: 1|toets
+2️⃣	toets: 2	toets: 2|toets
+3️⃣	toets: 3	toets: 3|toets
+4️⃣	toets: 4	toets: 4|toets
+5️⃣	toets: 5	toets: 5|toets
+6️⃣	toets: 6	toets: 6|toets
+7️⃣	toets: 7	toets: 7|toets
+8️⃣	toets: 8	toets: 8|toets
+9️⃣	toets: 9	toets: 9|toets
+🔟	toets: 10	toets: 10|toets
+©️	copyright	copyright|c
+®️	gedeponeerd	gedeponeerd|r
+™️	handelsmerksymbool	handelsmerksymbool|handelsmerk|symbool|tm
+ℹ️	informatie	informatie|i
+🔔	bel	bel|klok
+🔕	doorgestreepte bel	doorgestreepte bel|bel|geen|geluid uit|niet toegestaan|stil
+📢	luidspreker	luidspreker|luid|toespraak
+📣	megafoon	megafoon|juichen
+🎵	muzieknoot	muzieknoot|muziek|noot
+🎶	muzieknoten	muzieknoten|muziek|noot|noten
+💲	vetgedrukt dollarteken	vetgedrukt dollarteken|dollar|dollarteken|geld
+✳️	achtpuntige asterisk	achtpuntige asterisk|*|asterisk
+❇️	sprankeling	sprankeling|*|sprankelen
+〰️	golvend streepje	golvend streepje|golvend|lang geluid|streepje
+➰	gekrulde lus	gekrulde lus|gedraaid|lus
+🏁	geblokte vlag	geblokte vlag|geblokt|racen
+🚩	driehoekige vlag	driehoekige vlag|locatie
+🏳️	witte vlag	witte vlag|vlag|wit
+🏴	zwarte vlag	zwarte vlag|vlag|zwart
+🏳️‍🌈	regenboogvlag	regenboogvlag|regenboog|vlag
+🏴‍☠️	piratenvlag	piratenvlag|Jolly Roger|piraat|plunderen|schat

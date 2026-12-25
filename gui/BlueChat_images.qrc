@@ -23,6 +23,25 @@
   <file>images/picture.svg</file>
   <file>images/send.svg</file>
   <file>images/settings.svg</file>
+  <file>emoji/ca_ES.txt</file>
+  <file>emoji/cs.txt</file>
+  <file>emoji/da.txt</file>
+  <file>emoji/de.txt</file>
+  <file>emoji/el.txt</file>
+  <file>emoji/es.txt</file>
+  <file>emoji/fi.txt</file>
+  <file>emoji/fr.txt</file>
+  <file>emoji/hu.txt</file>
+  <file>emoji/it.txt</file>
+  <file>emoji/ja_JP.txt</file>
+  <file>emoji/ko.txt</file>
+  <file>emoji/nl.txt</file>
+  <file>emoji/pl.txt</file>
+  <file>emoji/pt_BR.txt</file>
+  <file>emoji/ru.txt</file>
+  <file>emoji/sv.txt</file>
+  <file>emoji/tr.txt</file>
+  <file>emoji/zh_CN.txt</file>
   <file>stickers/01-hello.svg</file>
   <file>stickers/02-lol.svg</file>
   <file>stickers/03-sad.svg</file>

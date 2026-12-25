@@ -34,6 +34,7 @@
 
 #include "gui/BlueChatMainPage.h"
 #include "gui/BlueChatNotify.h"
+#include "gui/EmojiStickerPicker.h"
 #include "services/p3BlueChat.h"
 #include "services/rsBlueChatItems.h"
 
@@ -168,6 +169,7 @@ QDialog *BlueChatPlugin::qt_about_page() const
 
 QTranslator *BlueChatPlugin::qt_translator(QApplication *, const QString &languageCode, const QString &externalDir) const
 {
+	EmojiStickerPicker::setLanguage(languageCode);
 	if (languageCode.isEmpty() || languageCode == "en") return nullptr;
 
 	// "de_DE" falls back to "de". A file in RetroShare's translation folder
@@ -190,7 +192,7 @@ QTranslator *BlueChatPlugin::qt_translator(QApplication *, const QString &langua
 
 std::string BlueChatPlugin::getShortPluginDescription() const
 {
-	return "BlueChat: secure, encrypted group chat rooms between distant identities, with moderation.";
+	return QObject::tr("BlueChat: secure, encrypted group chat rooms between distant identities, with moderation.").toStdString();
 }
 
 std::string BlueChatPlugin::getPluginName() const

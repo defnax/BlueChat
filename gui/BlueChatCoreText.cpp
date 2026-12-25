@@ -98,6 +98,7 @@ static QString roleText(const QString &english)
 	if (english == "Admin")     return BlueChatCore::role(Role::Admin);
 	if (english == "Moderator") return BlueChatCore::role(Role::Moderator);
 	if (english == "Voice")     return BlueChatCore::role(Role::Voice);
+	if (english == "Member")    return BlueChatCore::role(Role::Member);
 	return english;
 }
 
@@ -153,6 +154,15 @@ QString BlueChatCore::text(const QString &e)
 		    QT_TR_NOOP("Welcome message updated"),
 		    QT_TR_NOOP("The room key was renewed"),
 		    QT_TR_NOOP("A message was deleted"),
+		    QT_TR_NOOP("The room is closed."),
+		    QT_TR_NOOP("Malformed command."),
+		    QT_TR_NOOP("Banned identities cannot moderate."),
+		    QT_TR_NOOP("Unknown identity."),
+		    QT_TR_NOOP("The owner cannot be targeted."),
+		    QT_TR_NOOP("The room name cannot be empty."),
+		    QT_TR_NOOP("This identity is not banned."),
+		    QT_TR_NOOP("This identity is not muted."),
+		    QT_TR_NOOP("Bad key id."),
 		};
 		for (const char *s : list) fixed.insert(QString::fromUtf8(s), tr(s));
 	}
@@ -185,6 +195,7 @@ QString BlueChatCore::text(const QString &e)
 		{ QRegularExpression("^Not allowed in this room: (.*)\\.$"), 19 },
 		{ QRegularExpression("^Message too long \\(max (\\d+) bytes\\)\\.$"), 20 },
 		{ QRegularExpression("^Could not sign with your identity \\(error (-?\\d+)\\)$"), 21 },
+		{ QRegularExpression("^Permission denied for the role (Owner|Admin|Moderator|Voice|Member)\\.$"), 23 },
 		{ QRegularExpression("^(.+?) invited (.+)$"), 22 },
 	};
 	for (const Rule &r : rules)
@@ -220,6 +231,7 @@ QString BlueChatCore::text(const QString &e)
 		case 20: return tr("Message too long (max %1 bytes).").arg(c(1));
 		case 21: return tr("Could not sign with your identity (error %1)").arg(c(1));
 		case 22: return tr("%1 invited %2").arg(c(1), c(2));
+		case 23: return tr("Permission denied for the role %1.").arg(roleText(c(1)));
 		}
 	}
 	return e;

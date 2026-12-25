@@ -25,7 +25,9 @@
 #include <QDesktopServices>
 #include <QDir>
 #include <QDirIterator>
+#include <QFile>
 #include <QFontMetricsF>
+#include <QHash>
 #include <QPainter>
 #include <QFileInfo>
 #include <QGuiApplication>
@@ -804,7 +806,41 @@ const EmojiEntry EMOJI[] = {
 const char *QUICK[] = { "\360\237\221\215", "\360\237\221\216", "\360\237\230\202", "\342\235\244\357\270\217",
                         "\360\237\216\211", "\360\237\230\256", "\360\237\230\242", "\360\237\231\217" };
 
+// Translated name (tooltip) and search keywords of one emoji.
+struct EmojiText { QString name; QString keywords; };
+
+QString emojiLanguage;
+
+// :/bluechat/emoji/<language>.txt, one "emoji<TAB>name<TAB>keywords" per line.
+// Empty for English and languages without a file: EMOJI[] is used then.
+const QHash<QString, EmojiText> &emojiTexts()
+{
+	static QString loaded;
+	static QHash<QString, EmojiText> texts;
+	if (loaded == emojiLanguage) return texts;
+	loaded = emojiLanguage;
+	texts.clear();
+	// "de_DE" falls back to "de", like the translations.
+	for (const QString &code : QStringList{loaded, loaded.section('_', 0, 0)})
+	{
+		QFile f(":/bluechat/emoji/" + code + ".txt");
+		if (code.isEmpty() || !f.open(QIODevice::ReadOnly)) continue;
+		for (const QString &line : QString::fromUtf8(f.readAll()).split('\n'))
+		{
+			const QStringList c = line.split('\t');
+			if (c.size() == 3) texts.insert(c.at(0), EmojiText{c.at(1), c.at(2).toLower()});
+		}
+		break;
+	}
+	return texts;
+}
+
 } // namespace
+
+void EmojiStickerPicker::setLanguage(const QString &languageCode)
+{
+	emojiLanguage = languageCode;
+}
 
 EmojiStickerPicker::EmojiStickerPicker(QWidget *parent, bool emoji, bool stickers)
     : QDialog(parent), ui(new Ui::EmojiStickerPicker)
@@ -928,6 +964,8 @@ void EmojiStickerPicker::fillList(const QStringList &emoji)
 		it->setData(Qt::UserRole, e);
 		for (const EmojiEntry &x : EMOJI)
 			if (e == QString::fromUtf8(x.emoji)) { it->setToolTip(QString::fromLatin1(x.name)); break; }
+		const QString name = emojiTexts().value(e).name;
+		if (!name.isEmpty()) it->setToolTip(name);
 	}
 }
 
@@ -967,8 +1005,13 @@ void EmojiStickerPicker::search(const QString &text)
 	const QString q = text.trimmed().toLower();
 	if (q.isEmpty()) { showCategory(mCategory == "stickers" ? QString("smileys") : mCategory); return; }
 	QStringList list;
+	// The translated keywords, and always the English ones.
+	const QHash<QString, EmojiText> &texts = emojiTexts();
 	for (const EmojiEntry &e : EMOJI)
-		if (QString::fromLatin1(e.name).contains(q)) list << QString::fromUtf8(e.emoji);
+	{
+		const QString emoji = QString::fromUtf8(e.emoji);
+		if (QString::fromLatin1(e.name).contains(q) || texts.value(emoji).keywords.contains(q)) list << emoji;
+	}
 	ui->categoryLabel->setText(list.isEmpty() ? tr("No emoji found") : tr("Search results"));
 	fillList(list);
 }

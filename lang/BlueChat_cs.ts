@@ -190,519 +190,569 @@
         <translation>běžný člen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="107"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="108"/>
         <source> (%1)</source>
         <comment>reason</comment>
         <translation> (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="124"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
         <source>Room created. It lives on the computers of its members and keeps working while you are offline.</source>
         <translation>Místnost vytvořena. Žije na počítačích svých členů a funguje dál, i když jste offline.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="125"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
         <source>None of your online friends is in this room: your messages are delivered when one connects.</source>
         <translation>Nikdo z vašich přátel online není v této místnosti: zprávy budou doručeny, až se někdo připojí.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="126"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
         <source>Waiting for a friend who is in this room to come online...</source>
         <translation>Čeká se, až bude online přítel, který je v této místnosti...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="127"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
         <source>Asking the members for the room key...</source>
         <translation>Žádost o klíč místnosti u členů...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="128"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
         <source>Waiting for the owner&apos;s identity key to check the room...</source>
         <translation>Čeká se na klíč identity vlastníka pro ověření místnosti...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="129"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
         <source>Loading the room...</source>
         <translation>Načítání místnosti...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="130"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
         <source>Connecting...</source>
         <translation>Připojování...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="131"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
         <source>Identity service not available</source>
         <translation>Služba identit není dostupná</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="132"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
         <source>Could not serialise the signature</source>
         <translation>Podpis se nepodařilo serializovat</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="133"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
         <source>You do not have the room key yet.</source>
         <translation>Ještě nemáte klíč místnosti.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="134"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
         <source>Encryption failed.</source>
         <translation>Šifrování selhalo.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="135"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
         <source>The room state is not loaded yet.</source>
         <translation>Stav místnosti ještě není načten.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="136"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
         <source>Permission denied.</source>
         <translation>Přístup odepřen.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="137"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
         <source>Please give the room a name.</source>
         <translation>Pojmenujte místnost.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="138"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
         <source>Please choose one of your identities as owner.</source>
         <translation>Vyberte jednu ze svých identit jako vlastníka.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="139"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
         <source>Invalid room link.</source>
         <translation>Neplatný odkaz na místnost.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="140"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
         <source>Please choose one of your identities.</source>
         <translation>Vyberte jednu ze svých identit.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="141"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
         <source>Unknown room.</source>
         <translation>Neznámá místnost.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="142"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
         <source>Not connected to the room yet.</source>
         <translation>Zatím nepřipojeno k místnosti.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="143"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
         <source>You are muted in this room.</source>
         <translation>V této místnosti jste umlčeni.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="144"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
         <source>The room is moderated (+m): only voiced members can talk.</source>
         <translation>Místnost je moderovaná (+m): psát mohou jen členové s hlasem.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="145"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
         <source>You may not talk in this room.</source>
         <translation>V této místnosti nesmíte psát.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="146"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
         <source>Colors are disabled in this room (+c).</source>
         <translation>Barvy jsou v této místnosti vypnuté (+c).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="147"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
         <source>Only moderators can send notices.</source>
         <translation>Oznámení mohou posílat jen moderátoři.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="148"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
         <source>Picture too big.</source>
         <translation>Obrázek je příliš velký.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="149"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
         <source>This invitation expired.</source>
         <translation>Platnost této pozvánky vypršela.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="150"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
         <source>Slow mode disabled</source>
         <translation>Pomalý režim vypnut</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="151"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
         <source>Invitation removed</source>
         <translation>Pozvánka odebrána</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="152"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
         <source>Welcome message removed</source>
         <translation>Uvítací zpráva odebrána</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="153"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
         <source>Welcome message updated</source>
         <translation>Uvítací zpráva aktualizována</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="154"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
         <source>The room key was renewed</source>
         <translation>Klíč místnosti byl obnoven</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="155"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="156"/>
         <source>A message was deleted</source>
         <translation>Zpráva byla smazána</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="197"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="157"/>
+        <source>The room is closed.</source>
+        <translation>Místnost je zavřená.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="158"/>
+        <source>Malformed command.</source>
+        <translation>Chybně sestavený příkaz.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="159"/>
+        <source>Banned identities cannot moderate.</source>
+        <translation>Zabanované identity nemohou moderovat.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="160"/>
+        <source>Unknown identity.</source>
+        <translation>Neznámá identita.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="161"/>
+        <source>The owner cannot be targeted.</source>
+        <translation>Tuto akci nelze použít na vlastníka.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="162"/>
+        <source>The room name cannot be empty.</source>
+        <translation>Název místnosti nesmí být prázdný.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="163"/>
+        <source>This identity is not banned.</source>
+        <translation>Tato identita není zabanovaná.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="164"/>
+        <source>This identity is not muted.</source>
+        <translation>Tato identita není umlčená.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="165"/>
+        <source>Bad key id.</source>
+        <translation>Neplatné ID klíče.</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
         <source>%1 joined the room</source>
         <translation>%1 vstoupil(a) do místnosti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="198"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
         <source>%1 left the room</source>
         <translation>%1 opustil(a) místnost</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="199"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
         <source>%1 was kicked by %2</source>
         <translation>%2 vyhodil(a) %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="200"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
         <source>%1 was banned permanently by %2</source>
         <translation>%2 natrvalo zabanoval(a) %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="201"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
         <source>%1 was banned for %2 by %3</source>
         <translation>%3 zabanoval(a) %1 na %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="202"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
         <source>%1 was unbanned by %2</source>
         <translation>%2 zrušil(a) ban pro %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="203"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
         <source>%1 cleared the topic</source>
         <translation>%1 vymazal(a) téma</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="204"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
         <source>%1 changed the topic to: %2</source>
         <translation>%1 změnil(a) téma na: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="205"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
         <source>%1 renamed the room to %2</source>
         <translation>%1 přejmenoval(a) místnost na %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="206"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
         <source>%1 sets mode %2</source>
         <translation>%1 nastavuje režim %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="207"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
         <source>%1 changed the chat features: %2</source>
         <translation>%1 změnil(a) funkce chatu: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="208"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
         <source>%1 was muted for %2 by %3</source>
         <translation>%3 umlčel(a) %1 na %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="209"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
         <source>%1 was muted by %2</source>
         <translation>%2 umlčel(a) %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="210"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
         <source>%1 was unmuted by %2</source>
         <translation>%2 zrušil(a) umlčení pro %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="211"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
         <source>%1 made %2 a regular member</source>
         <translation>%1 udělal(a) z %2 běžného člena</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="212"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="223"/>
         <source>%1 made %2 %3</source>
         <translation>%1 přidělil(a) %2 roli %3</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="213"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="224"/>
         <source>The room was closed by %1</source>
         <translation>%1 zavřel(a) místnost</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="214"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="225"/>
         <source>You were banned by %1</source>
         <translation>%1 vás zabanoval(a)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="215"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="226"/>
         <source>You were banned by %1: %2</source>
         <translation>%1 vás zabanoval(a): %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="216"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="227"/>
         <source>You were kicked by %1</source>
         <translation>%1 vás vyhodil(a)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="217"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="228"/>
         <source>You were kicked by %1: %2</source>
         <translation>%1 vás vyhodil(a): %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="218"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="229"/>
         <source>Slow mode set to %1</source>
         <translation>Pomalý režim nastaven na %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="219"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="230"/>
         <source>Not allowed in this room: %1.</source>
         <translation>V této místnosti není povoleno: %1.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="220"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="231"/>
         <source>Message too long (max %1 bytes).</source>
         <translation>Zpráva je příliš dlouhá (max. %1 bajtů).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="221"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="232"/>
         <source>Could not sign with your identity (error %1)</source>
         <translation>Nepodařilo se podepsat vaší identitou (chyba %1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatCoreText.cpp" line="222"/>
+        <location filename="../gui/BlueChatCoreText.cpp" line="233"/>
         <source>%1 invited %2</source>
         <translation>%1 pozval(a) %2</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatCoreText.cpp" line="234"/>
+        <source>Permission denied for the role %1.</source>
+        <translation>Přístup odepřen pro roli %1.</translation>
     </message>
 </context>
 <context>
     <name>BlueChatMainPage</name>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="568"/>
         <source>MY ROOMS</source>
         <translation>MOJE MÍSTNOSTI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="568"/>
         <source>ROOMS</source>
         <translation>MÍSTNOSTI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="565"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="579"/>
         <source>You own this room</source>
         <translation>Tuto místnost vlastníte</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="591"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="605"/>
         <source>INVITATIONS</source>
         <translation>POZVÁNKY</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="599"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="613"/>
         <source>Invited by %1</source>
         <translation>Pozval(a) %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="615"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="629"/>
         <source>DISCOVER (FROM FRIENDS)</source>
         <translation>OBJEVIT (OD PŘÁTEL)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="626"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="640"/>
         <source>%1 members, modes %2</source>
         <translation>Členů: %1, režimy %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="661"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="675"/>
         <source>Create room...</source>
         <translation>Vytvořit místnost...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="662"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="676"/>
         <source>Join with a link...</source>
         <translation>Připojit se odkazem...</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="472"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="670"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="684"/>
         <source>Copy room link</source>
         <translation>Kopírovat odkaz na místnost</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="586"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="214"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="673"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="225"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Reconnect</source>
         <translation>Znovu připojit</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="243"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
         <source>Close room for everybody</source>
         <translation>Zavřít místnost pro všechny</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="229"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="674"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="243"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="709"/>
         <source>Leave room</source>
         <translation>Opustit místnost</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="687"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="701"/>
         <source>Close room</source>
         <translation>Zavřít místnost</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="688"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="702"/>
         <source>Close &quot;%1&quot; for everybody? Members will be disconnected and the room will be deleted.</source>
         <translation>Zavřít „%1“ pro všechny? Členové budou odpojeni a místnost bude smazána.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="695"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="709"/>
         <source>Leave &quot;%1&quot;?</source>
         <translation>Opustit „%1“?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="719"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="733"/>
         <source>Invitation from %1</source>
         <translation>Pozvánka od %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="722"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="736"/>
         <source>%1 members · modes %2 · host %3</source>
         <translation>Členů: %1 · režimy %2 · hostitel %3</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="737"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="751"/>
         <source>Public room announced by a friend</source>
         <translation>Veřejná místnost oznámená přítelem</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="738"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="752"/>
         <source>Public room announced by a friend of a friend</source>
         <translation>Veřejná místnost oznámená přítelem přítele</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="741"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="755"/>
         <source>%1 members · modes %2 · features: %3 · host %4</source>
         <translation>Členů: %1 · režimy %2 · funkce: %3 · hostitel %4</translation>
     </message>
     <message>
         <location filename="../gui/BlueChatMainPage.ui" line="13"/>
         <location filename="../gui/BlueChatMainPage.ui" line="95"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="130"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="780"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="141"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="772"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="794"/>
         <source>BlueChat</source>
         <translation>BlueChat</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="758"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="772"/>
         <source>Please choose one of your identities.</source>
         <translation>Vyberte jednu ze svých identit.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="841"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="855"/>
         <source>No topic</source>
         <translation>Žádné téma</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="845"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
         <source>Set by %1 on %2</source>
         <translation>Nastavil(a) %1, %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="859"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
         <source>Try again</source>
         <translation>Zkusit znovu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="870"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
         <source>Not connected to the room</source>
         <translation>Nepřipojeno k místnosti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="871"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="885"/>
         <source>You are muted in this room</source>
         <translation>V této místnosti jste umlčeni</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="872"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
         <source>The room is moderated (+m): only voiced members can talk</source>
         <translation>Místnost je moderovaná (+m): psát mohou jen členové s hlasem</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="873"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
         <source>Message #%1   (Enter sends, Shift+Enter new line, Tab completes nicknames, %2)</source>
         <translation>Zpráva do #%1   (Enter odešle, Shift+Enter nový řádek, Tab doplní přezdívku, %2)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="257"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="271"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
         <source>Send a picture...</source>
         <translation>Poslat obrázek...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="884"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="898"/>
         <source>Send a picture (disabled in this room)</source>
         <translation>Poslat obrázek (v této místnosti vypnuto)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="258"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="272"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="900"/>
         <source>Share a file...</source>
         <translation>Sdílet soubor...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="886"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="900"/>
         <source>Share a file (disabled in this room)</source>
         <translation>Sdílet soubor (v této místnosti vypnuto)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="887"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="901"/>
         <source>Send a picture or share a file. You can also paste a picture with Ctrl+V.</source>
         <translation>Pošlete obrázek nebo sdílejte soubor. Obrázek můžete vložit i pomocí Ctrl+V.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>OWNER</source>
         <translation>VLASTNÍK</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>ADMINS</source>
         <translation>SPRÁVCI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>MODERATORS</source>
         <translation>MODERÁTOŘI</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>VOICE</source>
         <translation>HLAS</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="899"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="913"/>
         <source>MEMBERS</source>
         <translation>ČLENOVÉ</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="923"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="937"/>
         <source>%1
 %2
 Role: %3%4</source>
@@ -711,130 +761,130 @@ Role: %3%4</source>
 Role: %3%4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="924"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="938"/>
         <source>
 Muted</source>
         <translation>
 Umlčen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1075"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1089"/>
         <source>message deleted</source>
         <translation>zpráva smazána</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1077"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1091"/>
         <source>Invalid signature: this message was not written by this identity and is hidden.</source>
         <translation>Neplatný podpis: tuto zprávu nenapsala tato identita, a proto je skrytá.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1087"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1127"/>
         <source>[picture]</source>
         <translation>[obrázek]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1098"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1138"/>
         <source>[picture not available]</source>
         <translation>[obrázek není k dispozici]</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1152"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1192"/>
         <source>Signature verified</source>
         <translation>Podpis ověřen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1367"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1407"/>
         <source>%1 is typing...</source>
         <translation>%1 píše...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1368"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1408"/>
         <source>%1 are typing...</source>
         <translation>%1 píší...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1369"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1409"/>
         <source>Several people are typing...</source>
         <translation>Několik lidí píše...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1495"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1535"/>
         <source>Usage: /%1 &lt;nick&gt;</source>
         <translation>Použití: /%1 &lt;přezdívka&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1497"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1537"/>
         <source>Unknown or ambiguous nick: %1</source>
         <translation>Neznámá nebo nejednoznačná přezdívka: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1522"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
         <source>Topic: %1</source>
         <translation>Téma: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1554"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1602"/>
         <source>Usage: %1</source>
         <translation>Použití: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1556"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1604"/>
         <source>Invitation sent.</source>
         <translation>Pozvánka odeslána.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1561"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1609"/>
         <source>Modes: %1</source>
         <translation>Režimy: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1570"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1618"/>
         <source>Unknown mode. Modes: m (moderated) t (topic lock) i (invite only) p (PGP signed ids) r (no bad reputation) L (listed) I (members invite) c (no colors) k &lt;password&gt; l &lt;limit&gt;</source>
         <translation>Neznámý režim. Režimy: m (moderovaná) t (zamčené téma) i (jen na pozvání) p (ID podepsaná PGP) r (bez špatné pověsti) L (v seznamu) I (členové zvou) c (bez barev) k &lt;heslo&gt; l &lt;limit&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1589"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
         <source>Nicknames come from your identity. Create another identity in People to use another nickname.</source>
         <translation>Přezdívky pocházejí z vaší identity. Chcete-li jinou přezdívku, vytvořte si v sekci Lidé jinou identitu.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1595"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1643"/>
         <source>Commands: %1</source>
         <translation>Příkazy: %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1601"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
         <source>Unknown command %1, try %2</source>
         <translation>Neznámý příkaz %1, zkuste %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1637"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1673"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1685"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
         <source>Reply</source>
         <translation>Odpovědět</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1638"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
         <source>Copy text</source>
         <translation>Kopírovat text</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1649"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1697"/>
         <source>Delete message</source>
         <translation>Smazat zprávu</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1651"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1699"/>
         <source>Who is %1?</source>
         <translation>Kdo je %1?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1708"/>
         <source>Open link</source>
         <translation>Otevřít odkaz</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1660"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1708"/>
         <source>Open this link in your browser?
 
 %1</source>
@@ -843,118 +893,128 @@ Umlčen</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="222"/>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1676"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="233"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1724"/>
         <source>Clear my history</source>
         <translation>Vymazat mou historii</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="215"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="226"/>
         <source>Join automatically</source>
         <translation>Připojovat se automaticky</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="220"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="231"/>
         <source>Copy room ID</source>
         <translation>Kopírovat ID místnosti</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="234"/>
         <source>Clear history</source>
         <translation>Vymazat historii</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="223"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="234"/>
         <source>Remove the messages of this room from this computer?</source>
         <translation>Odstranit zprávy této místnosti z tohoto počítače?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1686"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1114"/>
+        <source>Dice result</source>
+        <translation>Výsledek hodu</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1115"/>
+        <source>Total</source>
+        <translation>Součet</translation>
+    </message>
+    <message>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
         <source>Replying to &lt;b&gt;%1&lt;/b&gt;: %2</source>
         <translation>Odpověď pro &lt;b&gt;%1&lt;/b&gt;: %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1718"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1766"/>
         <source>Mention</source>
         <translation>Zmínit</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1720"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
         <source>Private chat (distant)</source>
         <translation>Soukromý chat (vzdálený)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1721"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1769"/>
         <source>Who is this?</source>
         <translation>Kdo je to?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1722"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1770"/>
         <source>Copy identity ID</source>
         <translation>Kopírovat ID identity</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1727"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1775"/>
         <source>Role</source>
         <translation>Role</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1734"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
         <source>Member</source>
         <translation>Člen</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1735"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
         <source>Voice (+v)</source>
         <translation>Hlas (+v)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1736"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1784"/>
         <source>Moderator (@)</source>
         <translation>Moderátor (@)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1737"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1785"/>
         <source>Admin (&amp;)</source>
         <translation>Správce (&amp;)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1740"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
         <source>Unmute</source>
         <translation>Zrušit umlčení</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1742"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1790"/>
         <source>Mute...</source>
         <translation>Umlčet...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1743"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1791"/>
         <source>Kick...</source>
         <translation>Vyhodit...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1744"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1792"/>
         <source>Ban...</source>
         <translation>Zabanovat...</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1816"/>
         <source>Private chat</source>
         <translation>Soukromý chat</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1768"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1816"/>
         <source>Could not start a distant chat (error %1).</source>
         <translation>Nepodařilo se zahájit vzdálený chat (chyba %1).</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1777"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1825"/>
         <source>Identity %1</source>
         <translation>Identita %1</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1780"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1828"/>
         <source>%1 — %2
 %3
 Created: %4</source>
@@ -963,89 +1023,89 @@ Created: %4</source>
 Vytvořeno: %4</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1782"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1830"/>
         <source>Signed by a PGP key (%1)</source>
         <translation>Podepsáno klíčem PGP (%1)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1783"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1831"/>
         <source>Anonymous identity</source>
         <translation>Anonymní identita</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1788"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1836"/>
         <source>
 Role: %1, in the room since %2</source>
         <translation>
 Role: %1, v místnosti od %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1838"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1886"/>
         <source>Room link copied to the clipboard. Anyone with it can ask to join%1.</source>
         <translation>Odkaz na místnost zkopírován do schránky. Kdokoli ho má, může požádat o připojení%1.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1839"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1887"/>
         <source> (invited identities only: +i)</source>
         <translation> (jen pozvané identity: +i)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1938"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1986"/>
         <source>The picture is too big.</source>
         <translation>Obrázek je příliš velký.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1944"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1992"/>
         <source>Send a picture</source>
         <translation>Poslat obrázek</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1945"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="1993"/>
         <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
         <translation>Obrázky (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1957"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2005"/>
         <source>Cannot read this picture.</source>
         <translation>Tento obrázek nelze přečíst.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1963"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2011"/>
         <source>Pictures are disabled in this room.</source>
         <translation>Obrázky jsou v této místnosti vypnuté.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Send picture</source>
         <translation>Poslat obrázek</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1964"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
         <source>Send the pasted picture to the room?</source>
         <translation>Poslat vložený obrázek do místnosti?</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1988"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2036"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="1996"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2044"/>
         <source>Share a file with the room</source>
         <translation>Sdílet soubor s místností</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2002"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2050"/>
         <source>Could not share this file.</source>
         <translation>Tento soubor se nepodařilo sdílet.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2012"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2060"/>
         <source>Preparing %1 (hashing)... the link is sent when it is ready.</source>
         <translation>Příprava %1 (výpočet hashe)... odkaz bude odeslán, až bude hotový.</translation>
     </message>
     <message>
-        <location filename="../gui/BlueChatMainPage.cpp" line="2033"/>
+        <location filename="../gui/BlueChatMainPage.cpp" line="2081"/>
         <source>Hashing %1 takes too long, giving up.</source>
         <translation>Výpočet hashe %1 trvá příliš dlouho, vzdávám to.</translation>
     </message>
@@ -1614,78 +1674,78 @@ Role: %1, v místnosti od %2</translation>
 <context>
     <name>EmojiStickerPicker</name>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="953"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="991"/>
         <source>Recently used (nothing yet)</source>
         <translation>Nedávno použité (zatím nic)</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="818"/>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="953"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="854"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="991"/>
         <source>Recently used</source>
         <translation>Nedávno použité</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="819"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="855"/>
         <source>Smileys &amp; Emotion</source>
         <translation>Smajlíci a emoce</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="820"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="856"/>
         <source>People &amp; Body</source>
         <translation>Lidé a tělo</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="821"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="857"/>
         <source>Animals &amp; Nature</source>
         <translation>Zvířata a příroda</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="822"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="858"/>
         <source>Food &amp; Drink</source>
         <translation>Jídlo a pití</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="823"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="859"/>
         <source>Activities</source>
         <translation>Aktivity</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="824"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="860"/>
         <source>Travel &amp; Places</source>
         <translation>Cestování a místa</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="825"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="861"/>
         <source>Objects</source>
         <translation>Předměty</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="826"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="862"/>
         <source>Symbols</source>
         <translation>Symboly</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="827"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="863"/>
         <source>Stickers</source>
         <translation>Nálepky</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="865"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="901"/>
         <source>BlueChat</source>
         <translation>BlueChat</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="868"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="904"/>
         <source>My stickers</source>
         <translation>Moje nálepky</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="1015"/>
         <source>No emoji found</source>
         <translation>Žádné emoji nenalezeno</translation>
     </message>
     <message>
-        <location filename="../gui/EmojiStickerPicker.cpp" line="972"/>
+        <location filename="../gui/EmojiStickerPicker.cpp" line="1015"/>
         <source>Search results</source>
         <translation>Výsledky hledání</translation>
     </message>
@@ -1990,19 +2050,44 @@ Hostuje identita %2</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="149"/>
+        <location filename="../BlueChatPlugin.cpp" line="150"/>
         <source>About BlueChat</source>
         <translation>O BlueChat</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="150"/>
+        <location filename="../BlueChatPlugin.cpp" line="151"/>
         <source>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;Secure group chat rooms between distant identities.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;No central server: rooms live on the computers of their members, like chat lobbies, and keep working while the owner is offline&lt;/li&gt;&lt;li&gt;Everything said in a room is encrypted with a room key; friends that only relay cannot read it&lt;/li&gt;&lt;li&gt;Every message is signed by its author&lt;/li&gt;&lt;li&gt;Owner, admins, moderators and voice, IRC like modes and commands&lt;/li&gt;&lt;li&gt;Editable name and topic, chat features chosen by the admins&lt;/li&gt;&lt;li&gt;Colors without HTML, markup, emoji, stickers and pictures&lt;/li&gt;&lt;/ul&gt;</source>
         <translation>&lt;h3&gt;BlueChat&lt;/h3&gt;&lt;p&gt;Bezpečné skupinové chatovací místnosti mezi vzdálenými identitami.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Žádný centrální server: místnosti žijí na počítačích svých členů, jako chatovací lobby, a fungují dál, i když je vlastník offline&lt;/li&gt;&lt;li&gt;Vše, co se v místnosti řekne, je šifrováno klíčem místnosti; přátelé, kteří jen předávají, to nemohou přečíst&lt;/li&gt;&lt;li&gt;Každá zpráva je podepsána autorem&lt;/li&gt;&lt;li&gt;Vlastník, správci, moderátoři a hlas, režimy a příkazy jako v IRC&lt;/li&gt;&lt;li&gt;Upravitelný název a téma, funkce chatu volené správci&lt;/li&gt;&lt;li&gt;Barvy bez HTML, formátování, emoji, nálepky a obrázky&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
-        <location filename="../BlueChatPlugin.cpp" line="160"/>
+        <location filename="../BlueChatPlugin.cpp" line="161"/>
         <source>&lt;p&gt;Version %1.%2.%3 (commit %4)&lt;/p&gt;</source>
         <translation>&lt;p&gt;Verze %1.%2.%3 (commit %4)&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <location filename="../BlueChatPlugin.cpp" line="195"/>
+        <source>BlueChat: secure, encrypted group chat rooms between distant identities, with moderation.</source>
+        <translation>BlueChat: bezpečné šifrované skupinové chatovací místnosti mezi vzdálenými identitami, s moderováním.</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="28"/>
+        <source>Usage: /roll [count]d[sides] [+ ...]</source>
+        <translation>Použití: /roll [počet]d[stěny] [+ ...]</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="29"/>
+        <source>Invalid dice expression.</source>
+        <translation>Neplatný výraz hodu.</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="31"/>
+        <source>Invalid dice: %1</source>
+        <translation>Neplatná kostka: %1</translation>
+    </message>
+    <message>
+        <location filename="../services/BlueChatDiceRoller.cpp" line="31"/>
+        <source>Dice limits: 1-100 dice, 2-1000 sides.</source>
+        <translation>Limity kostek: 1-100 kostek, 2-1000 stěn.</translation>
     </message>
 </context>
 <context>

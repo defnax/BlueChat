@@ -1,0 +1,755 @@
+😀	szeroko uśmiechnięta twarz	szeroko uśmiechnięta twarz|roześmiana buźka
+😃	uśmiechnięta twarz z otwartymi ustami	uśmiechnięta twarz z otwartymi ustami|uśmiech|wesoły
+😄	uśmiechnięta twarz z otwartymi ustami i roześmianymi oczami	uśmiechnięta twarz z otwartymi ustami i roześmianymi oczami|uśmiech|wesoły
+😁	szeroko uśmiechnięta twarz o roześmianych oczach	szeroko uśmiechnięta twarz o roześmianych oczach|śmiech|uśmiech|wyszczerzone|zęby
+😆	uśmiechnięta twarz z przymrużonymi oczami	uśmiechnięta twarz z przymrużonymi oczami|satysfakcja|uśmiech|wesoły
+😅	uśmiechnięta twarz z otwartymi ustami, oblana zimnym potem	uśmiechnięta twarz z otwartymi ustami, oblana zimnym potem|kropla potu|oblana zimnym potem|uśmiech|uśmiechnięta twarz z otwartymi ustami|wesoły
+🤣	tarza się ze śmiechu	tarza się ze śmiechu|kulać się|śmiech
+😂	twarz ze łzami radości	twarz ze łzami radości|łzy|śmiech
+🙂	lekko uśmiechnięta twarz	lekko uśmiechnięta twarz|buźka
+🙃	odwrócona twarz	odwrócona twarz|do góry nogami
+😉	twarz puszczająca oko	twarz puszczająca oko|puszczać oko
+😊	uśmiechnięta twarz o roześmianych oczach	uśmiechnięta twarz o roześmianych oczach|przyjazny|serdeczny|uśmiech
+😇	uśmiechnięta twarz z aureolą	uśmiechnięta twarz z aureolą|nic nie zrobiłem|świętoszek
+🥰	uśmiechnięta buźka z sercami	uśmiechnięta buźka z sercami|uśmiechnięta twarz z sercami|uwielbienie|zadurzenie|zakochany
+😍	uśmiechnięta twarz z oczami w kształcie serca	uśmiechnięta twarz z oczami w kształcie serca|buźka|kocham|serca|uśmiech|zakochany
+🤩	zafascynowany	zafascynowany|buźka|gwiazdy|zafascynowanie
+😘	twarz przesyłająca całusa	twarz przesyłająca całusa|całus|kocham|ślę całusa
+😗	całująca twarz	całująca twarz|całus|ślę całusa
+😚	całująca twarz z zamkniętymi oczami	całująca twarz z zamkniętymi oczami|całus|ślę całusa
+😙	całująca twarz o roześmianych oczach	całująca twarz o roześmianych oczach|całus|ślę całusa
+😋	twarz delektująca się pysznym jedzeniem	twarz delektująca się pysznym jedzeniem|oblizywać się
+😛	twarz wystawiająca język	twarz wystawiająca język|buźka pokazująca język
+😜	twarz wystawiająca język i puszczająca oko	twarz wystawiająca język i puszczająca oko|język|mrugnięcie|pokazuję język
+🤪	szalona twarz	szalona twarz|duże|małe|oko
+😝	twarz ze zmrużonymi oczami wystawiająca język	twarz ze zmrużonymi oczami wystawiająca język|język|okropne|pokazywać język|smak|zamknięte oczy
+🤑	twarz z pieniędzmi na ustach	twarz z pieniędzmi na ustach|hajs|kasa|pieniądze|twarz
+🤗	twarz z gestem przytulania	twarz z gestem przytulania|ściskam|uśmiech
+🤭	twarz z ręką na ustach	twarz z ręką na ustach|ups
+🤫	uciszająca twarz	uciszająca twarz|cicho|uciszać
+🤔	myśląca twarz	myśląca twarz|buźka|myślę|zamyślony|zastanawiam się
+🤐	twarz z zamkiem błyskawicznym na ustach	twarz z zamkiem błyskawicznym na ustach|buzia na kłódkę|nic nie powiem
+🤨	twarz z podniesioną brwią	twarz z podniesioną brwią|brew|buźka|sceptyczny
+😐	neutralna twarz	neutralna twarz|hm|nic|nie mam zdania
+😑	twarz bez wyrazu	twarz bez wyrazu|nic|nie mam zdania|nie obchodzi mnie
+😶	twarz bez ust	twarz bez ust|buźka|cisza|nic nie mówię
+😏	twarz z uśmieszkiem	twarz z uśmieszkiem|uśmieszek
+😒	niezadowolona twarz	niezadowolona twarz|niezadowolona buźka
+🙄	twarz przewracająca oczami	twarz przewracająca oczami|buźka|przewracam oczami
+😬	twarz z grymasem	twarz z grymasem|grymaśna buźka
+🤥	twarz kłamcy	twarz kłamcy|długi nos|kłamać|pinokio
+😌	twarz z wyrazem ulgi	twarz z wyrazem ulgi|odprężona buźka
+😔	zamyślona twarz	zamyślona twarz|zamyślona buźka
+😪	senna twarz	senna twarz|śpiąca buźka
+🤤	śliniąca się twarz	śliniąca się twarz|ślina|ślinka
+😴	śpiąca twarz	śpiąca twarz|sen|spanie|twarz|zzz
+😷	twarz w masce medycznej	twarz w masce medycznej|choroba|lekarz|maska|operacja|pielęgniarka|twarz
+🤒	twarz z termometrem	twarz z termometrem|choroba|gorączka|temperatura|termometr
+🤕	twarz z bandażem	twarz z bandażem|bandaż|czoło|głowa|rana|skaleczenie
+🤢	twarz z mdłościami	twarz z mdłościami|mdłości|wymiotować
+🤮	wymiotująca twarz	wymiotująca twarz|chory|wymioty
+🤧	kichająca twarz	kichająca twarz|katar|kichać|na zdrowie|smarkanie
+🥵	rozgrzana twarz	rozgrzana twarz|czerwona buźka|rozgrzana buźka|rozpalony|spocony|udar cieplny|upał
+🥶	zmarznięta twarz	zmarznięta twarz|mróz|niebieska twarz|odmrożenie|sopel lodu|zimno
+🥴	zamroczona twarz	zamroczona twarz|faliste usta|na gazie|nierówne oczy|odurzony|pod wpływem|wstawiony
+😵	oszołomiona twarz	oszołomiona twarz|oszołomiony
+🤯	eksplodująca głowa	eksplodująca głowa|szok
+🤠	głowa w kapeluszu kowbojskim	głowa w kapeluszu kowbojskim|kapelusz|kowboj|kowbojka
+🥳	świętująca twarz	świętująca twarz|czapeczka|piszczałka|przyjęcie|świętowanie|świętująca buźka|trąbka
+😎	uśmiechnięta twarz w okularach przeciwsłonecznych	uśmiechnięta twarz w okularach przeciwsłonecznych|luzak|na luzie|okulary|zadowolony
+🤓	kujon	kujon|buźka w okularach|inteligent
+🧐	twarz z monoklem	twarz z monoklem|wyniosły
+😕	zdezorientowana twarz	zdezorientowana twarz|zakłopotana buźka
+😟	zmartwiona twarz	zmartwiona twarz|zmartwiona buźka
+🙁	lekko zachmurzona twarz	lekko zachmurzona twarz|grymas|niezadowolenie
+☹️	zachmurzona twarz	zachmurzona twarz|grymas|niezadowolenie
+😮	twarz z otwartymi ustami	twarz z otwartymi ustami|zaskoczenie|zaskoczona buźka
+😯	zdumiona twarz	zdumiona twarz|zaskoczenie|zaskoczona buźka
+😲	zadziwiona twarz	zadziwiona twarz|zaskoczenie|zaskoczona buźka
+😳	twarz z rumieńcami	twarz z rumieńcami|twarz z wypiekami
+🥺	błagająca twarz	błagająca twarz|błaganie|litość|słodkie oczy
+😦	zachmurzona twarz z otwartymi ustami	zachmurzona twarz z otwartymi ustami|rozzłoszczona buźka
+😧	udręczona twarz	udręczona twarz|złość
+😨	przestraszona twarz	przestraszona twarz|wystraszona buźka
+😰	zaniepokojona twarz oblana potem	zaniepokojona twarz oblana potem|zziajana buźka
+😥	smutna twarz z wyrazem ulgi	smutna twarz z wyrazem ulgi|smutna ulga
+😢	płacząca twarz	płacząca twarz|buźka ze łzą w oku
+😭	głośno płacząca twarz	głośno płacząca twarz|zapłakana buźka
+😱	twarz krzycząca ze strachu	twarz krzycząca ze strachu|krzycząca buźka
+😖	zakłopotana twarz	zakłopotana twarz|zirytowana buźka
+😣	uparta twarz	uparta twarz|napięcie|zacięta twarz
+😞	rozczarowana twarz	rozczarowana twarz|rozczarowana buźka
+😓	twarz ze spuszczonymi oczami oblana potem	twarz ze spuszczonymi oczami oblana potem|kropla potu|spocony
+😩	znużona twarz	znużona twarz|zmęczenie|zmęczona buźka
+😫	zmęczona twarz	zmęczona twarz|zmęczenie|zmęczona buźka
+🥱	ziewająca twarz	ziewająca twarz|nuda|ziewać|zmęczenie|znudzony
+😤	prychająca twarz	prychająca twarz|triumf|twarz z parą wylatującą z nosa|wygrana
+😡	nadąsana twarz	nadąsana twarz|dąsy|twarz|wściekłość|złość
+😠	zagniewana twarz	zagniewana twarz|rozgniewana buźka
+🤬	twarz z symbolami na ustach	twarz z symbolami na ustach|przekleństwo
+😈	uśmiechnięta twarz z rogami	uśmiechnięta twarz z rogami|diabełek|fantasy|rogi|różki|wesoły
+👿	zagniewana twarz z rogami	zagniewana twarz z rogami|diabełek|fantasy|rogi|różki|smutny
+💀	czaszka	czaszka|duch|kościotrup|potwór|śmierć|szkielet|trupia czaszka
+☠️	czaszka z piszczelami	czaszka z piszczelami|duch|kościotrup|piraci|piszczele|potwór|śmierć|szkielet|trupia czaszka
+💩	kupa	kupa|gnój|obornik|odchody|potwór|twarz
+🤡	twarz klauna	twarz klauna|cyrk|klown
+👹	ogr	ogr|maska|potwór
+👺	goblin	goblin|diabeł|maska|stwór
+👻	duch	duch|duszek|język|wesoły duch
+👽	ufoludek	ufoludek|kosmita|obcy|pozaziemski|twarz|ufo
+👾	kosmiczny potwór	kosmiczny potwór|kosmita|obcy|potwór|pozaziemski|twarz|ufo
+🤖	głowa robota	głowa robota|monstrum|robot|twarz
+😺	uśmiechnięty kot	uśmiechnięty kot|kot|uśmiech|uśmiechnięty kot z otwartym pyszczkiem|zęby
+😸	uśmiechnięty kot o wesołych oczach	uśmiechnięty kot o wesołych oczach|kot|oczy|roześmiany|uśmiech|wesoły
+😹	kot ze łzami radości	kot ze łzami radości|kot|płaczę ze śmiechu|uśmiech|zęby
+😻	uśmiechnięty kot z oczami w kształcie serca	uśmiechnięty kot z oczami w kształcie serca|kot|miłość|oczy|serca|zakochany
+😼	kot z drwiącym uśmiechem	kot z drwiącym uśmiechem|ironia|ironiczny|kot|kpiarski|kpina
+😽	kot przesyłający całusa	kot przesyłający całusa|całuję|całuski|kot|rumieniec
+🙀	przestraszony kot	przestraszony kot|kot|w szoku|zaskoczony|zdumiony|zszokowany
+😿	płaczący kot	płaczący kot|kot|łza|płaczę|smutny
+😾	nadąsany kot	nadąsany kot|grymas|kot|obrażony
+❤️	czerwone serce	czerwone serce|czerwone|kocham|miłość|serce
+🧡	pomarańczowe serce	pomarańczowe serce|pomarańczowe
+💛	żółte serce	żółte serce|serce|żółte
+💚	zielone serce	zielone serce|serce|zielone
+💙	niebieskie serce	niebieskie serce|niebieskie|serce
+💜	purpurowe serce	purpurowe serce|fioletowe|serce
+🖤	czarne serce	czarne serce|czarny|serce|zło
+🤍	białe serce	białe serce|białe|serce
+🤎	brązowe serce	brązowe serce|brązowe|serce
+💔	złamane serce	złamane serce|pęknięte|serce
+❣️	wykrzyknik w kształcie serca	wykrzyknik w kształcie serca|czerwony wykrzyknik|serce|wykrzyknik|znak interpunkcyjny
+💕	dwa serca	dwa serca|kocham|miłość|serca
+💞	wirujące serca	wirujące serca|miłość|para|serca dwa|tańczące serca
+💓	bijące serce	bijące serce|kocham cię
+💗	rosnące serce	rosnące serce|bicie serca|puls|serce rośnie|tętno|zdenerwowany
+💖	migoczące serce	migoczące serce|błyszczące serce
+💘	serce przebite strzałą	serce przebite strzałą|przebite strzałą|serce ze strzałą
+💝	serce ze wstążką	serce ze wstążką|serce|walentynki|wstążka
+💯	sto punktów	sto punktów|100|setka|stówa|stówka
+💢	symbol gniewu	symbol gniewu|złość
+💥	kolizja	kolizja|wybuch|żartobliwy
+💫	zawroty głowy	zawroty głowy|spadająca gwiazda
+💦	krople potu	krople potu|krople|pot|woda
+💨	szybkie poruszanie się	szybkie poruszanie się|pęd|pędzić|podmuch wiatru|szybkość|wiatr
+💬	dymek	dymek|dialog|rozmowa
+💭	dymek myśli	dymek myśli|myśl|myśleć
+💤	chrapanie	chrapanie|zabawny|żartobliwy
+👋	machająca dłoń	machająca dłoń
+🤚	wzniesiony grzbiet dłoni	wzniesiony grzbiet dłoni|powitanie|pozdrowienie|pożegnanie|uniesiona dłoń
+🖐️	uniesiona otwarta dłoń	uniesiona otwarta dłoń|otwarta dłoń wszystkie palce|palce|rozpostarte palce
+✋	wzniesiona dłoń	wzniesiona dłoń|dłoń|stop|uwaga
+🖖	salut wolkański	salut wolkański|dłoń|palce|Spock|wolkański
+👌	dłoń z gestem OK	dłoń z gestem OK|znak OK
+🤌	złączone palce	złączone palce|gest|palce|przesłuchanie|sarkazm
+🤏	dłoń z gestem „trochę”	dłoń z gestem „trochę”|mała ilość
+✌️	gest V	gest V|gest zwycięstwa|znak V|znak Victorii
+🤞	skrzyżowane palce	skrzyżowane palce|kciuki|powodzenia|trzymać
+🤟	gest Kocham cię	gest Kocham cię|kocham|ręka
+🤘	gest rogów	gest rogów|rocker|rogi|znak rockersów
+🤙	dłoń w geście „Zadzwoń do mnie”	dłoń w geście „Zadzwoń do mnie”|dzwonić|telefonować
+👈	palec w lewo	palec w lewo|lewa strona|palec|w lewo|wskazujący
+👉	dłoń z palcem wskazującym w prawo	dłoń z palcem wskazującym w prawo|palec|prawa strona|w prawo|wskazujący
+👆	dłoń z palcem wskazującym w górę	dłoń z palcem wskazującym w górę|do góry|góra|palec|w górę|wskazujący
+🖕	środkowy palec	środkowy palec|gest|wulgarny gest
+👇	dłoń z palcem wskazującym w dół	dłoń z palcem wskazującym w dół|dół|na dół|palec|w dół|wskazujący
+☝️	palec wskazujący w górę	palec wskazujący w górę|do góry|góra|palec|w górę|wskazujący
+👍	kciuk w górę	kciuk w górę|brawo|lubię|OK|podoba mi się
+👎	kciuk w dół	kciuk w dół|brzydkie|nie lubię|nie podoba mi się
+✊	wzniesiona pięść	wzniesiona pięść|pięść|uniesiona|zaciśnięta
+👊	pięść od przodu	pięść od przodu|cios pięścią|pięść|prawy prosty|sierpowy|zaciśnięta pięść
+🤛	pięść skierowana w lewo	pięść skierowana w lewo|cios|pięść|uderzenie z prawej
+🤜	pięść skierowana w prawo	pięść skierowana w prawo|cios|pięść|uderzenie z lewej
+👏	klaskanie	klaskanie|brawa|klaskać|oklaski
+🙌	wzniesione ręce	wzniesione ręce|hura!|super
+👐	otwarte dłonie	otwarte dłonie|puste ręce|złapać
+🤲	dłonie do góry razem	dłonie do góry razem|modlitwa
+🤝	uścisk dłoni	uścisk dłoni|powitanie|spotkanie|uścisk|zgoda
+🙏	złożone ręce	złożone ręce|modlitwa|prosić
+✍️	pisząca dłoń	pisząca dłoń|pisać|pisać odręcznie|piszę
+💅	lakier do paznokci	lakier do paznokci|ciało|kosmetyki|lakierować paznokcie|manicure|pielęgnacja
+🤳	selfie	selfie|aparat|telefon|zdjęcie
+💪	napięty biceps	napięty biceps|mięśnie|muskularny|muskuły|siła|silny
+🧠	mózg	mózg|inteligentny
+👀	oczy	oczy|oko|twarz
+👁️	oko	oko|ciało
+👅	język	język|ciało
+👄	usta	usta|ciało|wargi
+👶	niemowlę	niemowlę|dziecko
+🧒	dziecko	dziecko|młody|płeć neutralna
+👦	chłopiec	chłopiec
+👧	dziewczynka	dziewczynka|panna|znak zodiaku
+🧑	dorosły	dorosły|płeć neutralna
+👨	mężczyzna	mężczyzna
+👩	kobieta	kobieta
+🧓	starszy dorosły	starszy dorosły|płeć neutralna|stary
+👴	starszy mężczyzna	starszy mężczyzna|staruszek|starzec
+👵	starsza kobieta	starsza kobieta|kobieta|staruszka
+🙍	zachmurzona osoba	zachmurzona osoba|smutek na twarzy|smutny
+🙎	nadąsana osoba	nadąsana osoba|buźka|kapryśna|mina|niezadowolona
+🙅	osoba pokazująca gest NIE	osoba pokazująca gest NIE|nie wolno|zakaz
+🙆	osoba pokazująca gest OK	osoba pokazująca gest OK|OK|ręce
+💁	osoba z wystawioną dłonią	osoba z wystawioną dłonią|pomoc|pomocna dłoń|pomogę|życzliwy
+🙋	osoba podnosząca rękę	osoba podnosząca rękę|ręka do góry|witaj!
+🙇	osoba w ukłonie	osoba w ukłonie|opuszczona głowa|przepraszam|przykro mi
+🤦	osoba trzymająca się za czoło	osoba trzymająca się za czoło|fejspalm|niedowierzanie|załamanie
+🤷	osoba wzruszająca ramionami	osoba wzruszająca ramionami|niewiedza|obojętność|wątpliwość
+👮	policjant	policjant|oficer
+🕵️	detektyw	detektyw|śledczy|szpieg
+💂	gwardzista	gwardzista|strażnik
+👷	budowlaniec	budowlaniec|kask
+🤴	książę	książę
+👸	księżniczka	księżniczka|bajka|baśń|królewna
+🧙	mag	mag|czarnoksiężnik|czarodziej
+🧚	wróżka	wróżka|Oberon|Puk|Tytania
+🧛	wampir	wampir|Drakula|nieumarli
+🧜	syrena	syrena
+🧝	elf	elf|magiczny
+🧞	dżin	dżin
+🧟	zombie	zombie|chodzące trupy|nieumarli
+🏃	biegnąca osoba	biegnąca osoba|bieg|bieganie|maraton|pośpiech
+💃	tańcząca kobieta	tańcząca kobieta|tańczyć|taniec
+🕺	tańczący mężczyzna	tańczący mężczyzna|tańczyć|taniec
+👯	osoby z uszami królika na przyjęciu	osoby z uszami królika na przyjęciu|dziewczyny|kobiety|króliczki|tancerki|uszy
+🧘	osoba w pozycji lotosu	osoba w pozycji lotosu|joga|medytacja
+🛌	osoba w łóżku	osoba w łóżku|hotel|nocleg|sen
+👪	rodzina	rodzina|dziecko|mama|matka|ojciec|rodzice|tata
+👫	mężczyzna i kobieta trzymający się za ręce	mężczyzna i kobieta trzymający się za ręce|miłość|para|za ręce|zakochani
+🐶	głowa psa	głowa psa|pies|psiaczek|pysk|pyszczek
+🐱	głowa kota	głowa kota|kicia|kot|pysk|pyszczek|zwierzę
+🐭	głowa myszy	głowa myszy|buźka|mysz|myszka
+🐹	głowa chomika	głowa chomika|mysz
+🐰	głowa królika	głowa królika|królik|zając
+🦊	głowa lisa	głowa lisa|lis|zwierzę
+🐻	głowa niedźwiedzia	głowa niedźwiedzia|buźka|niedźwiedź
+🐼	głowa pandy	głowa pandy|miś
+🐨	koala	koala|miś
+🐯	głowa tygrysa	głowa tygrysa|buźka|kot|pyszczek
+🦁	głowa lwa	głowa lwa|buźka|grzywa|lew|pysk
+🐮	głowa krowy	głowa krowy|głowa|krowa|łeb
+🐷	głowa świni	głowa świni|buźka|świnia|świnka
+🐸	głowa żaby	głowa żaby|ropucha|traszka|żaba|żabka
+🐵	głowa małpy	głowa małpy|buźka|małpka
+🙈	małpa zasłaniająca oczy	małpa zasłaniająca oczy|gest|nie|nie widzę|nie widzieć|niedobre|zabronione|zakrywam oczy
+🙉	małpa zasłaniająca uszy	małpa zasłaniająca uszy|gest|nie|nie słyszę|nie słyszeć|niedobre|zabronione|zakrywam uszy
+🙊	małpa zasłaniająca pyszczek	małpa zasłaniająca pyszczek|co ja mówię|gest|nie|nie mówić|nie mówię|niedobre|zabronione|zakrywam usta
+🐔	kura	kura|kurczak
+🐧	pingwin	pingwin
+🐦	ptak	ptak|ptaszek
+🐤	kurczątko	kurczątko|kurczaczek|pisklak
+🦆	kaczka	kaczka|ptak
+🦅	orzeł	orzeł|ptak
+🦉	sowa	sowa|mądrość|ptak
+🦇	nietoperz	nietoperz|wampir|zwierzę
+🐺	głowa wilka	głowa wilka|pysk
+🐗	dzik	dzik|dzika świnia|knur
+🐴	głowa konia	głowa konia|głowa|konia|końska|koński|łeb
+🦄	głowa jednorożca	głowa jednorożca|głowa|jednorożec|łeb
+🐝	pszczoła	pszczoła|insekt|owad|pszczółka
+🐛	gąsienica	gąsienica|insekt|owad
+🦋	motyl	motyl|kolorowy|owad
+🐌	ślimak	ślimak
+🐞	biedronka	biedronka|chrabąszcz|kropki|owad|żuk
+🐜	mrówka	mrówka|insekt|owad
+🕷️	pająk	pająk|pajączek|pajęczak
+🐢	żółw	żółw
+🐍	wąż	wąż|dusiciel|jadowity|żmija
+🦎	jaszczurka	jaszczurka|gad
+🦖	t-rex	t-rex
+🐙	ośmiornica	ośmiornica
+🦑	kałamarnica	kałamarnica|jedzenie|mięczak|ośmiornica
+🦀	krab	krab|rak|zodiak
+🐠	ryba tropikalna	ryba tropikalna|ryba|tropikalna
+🐬	delfin	delfin
+🐳	wieloryb tryskający wodą	wieloryb tryskający wodą|fontanna|strumień wody|wieloryb
+🦈	rekin	rekin|ryba
+🐊	krokodyl	krokodyl|aligator
+🐘	słoń	słoń
+🦒	żyrafa	żyrafa
+🐪	wielbłąd	wielbłąd|dromader
+🐿️	pręgowiec	pręgowiec|gryzoń|wiewiórka
+🦔	jeż	jeż
+🌵	kaktus	kaktus|roślina
+🎄	choinka bożonarodzeniowa	choinka bożonarodzeniowa|boże narodzenie|drzewko|święta
+🌲	wiecznie zielone drzewo	wiecznie zielone drzewo|drzewo iglaste
+🌳	drzewo liściaste	drzewo liściaste|roślina
+🌴	palma	palma|drzewo
+🌱	sadzonka	sadzonka|pęd|roślinka
+🌿	zioło	zioło|liście|zioła
+☘️	koniczyna	koniczyna|koniczynka|roślina
+🍀	czterolistna koniczyna	czterolistna koniczyna|koniczyna|koniczynka|szczęście
+🍁	liść klonowy	liść klonowy|liść|liść jesienny|liść klonu
+🍂	spadające liście	spadające liście|liście|roślina|spadanie
+🍄	grzyb	grzyb|muchomor|trujący
+🌷	tulipan	tulipan|kwiat|kwiatek|pąk
+🌹	róża	róża|kwiat|roślina
+🥀	zwiędły kwiat	zwiędły kwiat|kwiat|róża|więdnąć
+🌺	kwiat hibiskusa	kwiat hibiskusa|kwiatek|kwitnie|roślina
+🌸	kwiat wiśni	kwiat wiśni|kwitnąca wiśnia
+🌼	kwiat	kwiat|kwiatek|kwitnie|roślina
+🌻	słonecznik	słonecznik|kwiat|roślina|słońce
+🌞	słońce z twarzą	słońce z twarzą|ciepło|promienny|uśmiech
+🌝	pełnia z twarzą	pełnia z twarzą|księżyc w pełni|pełnia
+🌙	półksiężyc	półksiężyc|księżyc|sierp
+⭐	gwiazda	gwiazda
+🌟	błyszcząca gwiazda	błyszcząca gwiazda|błyszcząca|lśniąca|świecąca gwiazdka
+✨	gwiazdki	gwiazdki|*|gwiazda|gwiazdy
+⚡	wysokie napięcie	wysokie napięcie|błysk|błyskawica|elektryczność|napięcie|niebezpieczeństwo|piorun
+🔥	ogień	ogień|płomień
+🌈	tęcza	tęcza|deszcz|pogoda|słońce
+☀️	słońce	słońce|jasne|kosmos|pogoda|promienie|słonecznie
+⛅	słońce zza chmury	słońce zza chmury|chmura|pogoda|słońce
+☁️	chmura	chmura|pogoda
+🌧️	chmura i deszcz	chmura i deszcz|chmura|deszcz|pogoda
+⛈️	chmura z piorunem i deszczem	chmura z piorunem i deszczem|błyskawica|chmura|deszcz|piorun|pogoda
+❄️	płatek śniegu	płatek śniegu|pogoda|śnieg|zimno
+☃️	bałwanek i płatki śniegu	bałwanek i płatki śniegu|bałwan|bałwan i płatki śniegu|pogoda|śnieg|zabawa na śniegu|zimno
+🌊	fala	fala|fale|morze|ocean|tsunami
+💧	kropla	kropla|kropelka|łza|pot
+🌍	kula ziemska przedstawiająca Europę i Afrykę	kula ziemska przedstawiająca Europę i Afrykę|Afryka|Europa|Ziemia
+🍏	zielone jabłko	zielone jabłko|jabłko|owoc|zielone jabłuszko
+🍎	czerwone jabłko	czerwone jabłko|czerwone|owoc|słodkie
+🍐	gruszka	gruszka|owoc
+🍊	mandarynka	mandarynka|cytrus|owoc|pomarańcza
+🍋	cytryna	cytryna|cytrus|kwaśny|owoc|żółty
+🍌	banan	banan|egzotyczny|owoc
+🍉	arbuz	arbuz|kawałek arbuza|owoc
+🍇	winogrona	winogrona|owoce
+🍓	truskawka	truskawka|owoc
+🫐	borówka amerykańska	borówka amerykańska|borówka|jagoda|owoc
+🍒	wiśnie	wiśnie|owoce
+🍑	brzoskwinia	brzoskwinia|owoc
+🥭	mango	mango|owoc|tropikalny
+🍍	ananas	ananas|egzotyczny|owoc
+🥥	kokos	kokos
+🥝	owoc kiwi	owoc kiwi|jedzenie|kiwi|owoc
+🍅	pomidor	pomidor|szklarniowe|warzywo
+🥑	awokado	awokado|jedzenie|owoc
+🍆	bakłażan	bakłażan|oberżyna|warzywo
+🥔	ziemniak	ziemniak|jedzenie|kartofel|warzywo
+🥕	marchew	marchew|jedzenie|marchewka|warzywo
+🌽	kolba kukurydzy	kolba kukurydzy|kukurydza
+🌶️	ostra papryka	ostra papryka|ostry|papryka
+🥒	ogórek	ogórek|jedzenie|korniszon|pikle|warzywo
+🥦	brokuł	brokuł
+🧄	czosnek	czosnek|aromatyczny
+🧅	cebula	cebula|aromatyczna
+🥜	orzeszki ziemne	orzeszki ziemne|fistaszki|jedzenie|orzeszki
+🍞	chleb	chleb|bochenek|kawałek chleba|pieczywo
+🥐	rogalik	rogalik|jedzenie|pieczywo|rogal|rogalik francuski
+🥖	bagietka	bagietka|bułka|chleb|jedzenie|pieczywo
+🥨	precel	precel
+🧀	kawałek sera	kawałek sera|ser|szwajcarski|z dziurami|żółty
+🥚	jajko	jajko|jajo|jedzenie
+🍳	gotowanie	gotowanie|jajko|smażyć
+🥓	boczek	boczek|bekon|jedzenie|mięso
+🥩	kawałek mięsa	kawałek mięsa
+🍗	udko kurczaka	udko kurczaka|nóżka
+🍖	mięso z kością	mięso z kością|kość|mięso
+🌭	hot dog	hot dog|bułka|frankfurterka|gorący pies|hotdog|parówka
+🍔	hamburger	hamburger|fast food
+🍟	frytki	frytki
+🍕	pizza	pizza|kawałek pizzy
+🥪	kanapka	kanapka
+🌮	taco	taco|meksykańskie jedzenie
+🌯	burrito	burrito|burito|meksykańskie jedzenie
+🥗	sałatka	sałatka|jedzenie|sałata
+🍝	spaghetti	spaghetti|kluski|makaron|pasta
+🍜	miska parującego jedzenia	miska parującego jedzenia|miska|parująca miska
+🍲	garnek z jedzeniem	garnek z jedzeniem|jedzenie|potrawka
+🍛	ryż curry	ryż curry|curry|ryż|sos
+🍣	sushi	sushi|suszi
+🍱	pudełko bento	pudełko bento|bento
+🥟	pieróg	pieróg
+🍤	smażona krewetka	smażona krewetka
+🍙	kulka ryżowa	kulka ryżowa|onigiri|ryż
+🍚	gotowany ryż	gotowany ryż|ryż
+🍦	lody włoskie	lody włoskie|lody śmietankowe|w kubku
+🍩	pączek z dziurką	pączek z dziurką|ciasto|deser|pączek|z dziurką
+🍪	ciastko	ciastko|deser|słodki|słodkie ciastko
+🎂	tort urodzinowy	tort urodzinowy|świeczki|zdmuchnąć
+🍰	tort	tort|ciasto|deser|słodycze
+🧁	babeczka	babeczka|cukiernia|deser
+🍫	tabliczka czekolady	tabliczka czekolady|deser|słodycze
+🍬	cukierek	cukierek|deser|słodki|słodycze
+🍭	lizak	lizak|deser|słodki|słodycze
+🍯	garnek miodu	garnek miodu|beczka z miodem|słoik miodu
+🍼	butelka ze smoczkiem	butelka ze smoczkiem|butelka|dzidziuś|mleko|napój|niemowlęca|ze smoczkiem
+🥛	szklanka mleka	szklanka mleka|mleko|napój|szklanka
+☕	gorący napój	gorący napój|gorąca|herbata|kawa|napój|parująca|picie
+🍵	filiżanka bez uszka	filiżanka bez uszka|filiżanka|spodek
+🍶	sake	sake|butelka i kubek
+🍾	butelka z wystrzelającym korkiem	butelka z wystrzelającym korkiem|bar|butelka|korek|nowy rok|sylwester|toast
+🍷	kieliszek wina	kieliszek wina|alkohol|kieliszek|wino
+🍸	kieliszek z koktajlem	kieliszek z koktajlem|kieliszek|koktajl
+🍹	drink tropikalny	drink tropikalny|bar|tropikalny
+🍺	kufel piwa	kufel piwa|kufel|kufel z piwem
+🍻	stukające się kufle piwa	stukające się kufle piwa|kufle|kufle z piwem|piwiarnia
+🥂	stukające się kieliszki	stukające się kieliszki|kieliszki|na zdrowie|świętowanie|toast
+🥃	szklanka z grubym dnem	szklanka z grubym dnem|alkohol|drink|grube dno|szklanka|whisky
+🧃	napój w kartoniku	napój w kartoniku|słodki|słomka|sok w kartoniku
+🧉	yerba mate	yerba mate|napój
+🧊	kostka lodu	kostka lodu|lód|zimny
+⚽	piłka nożna	piłka nożna|futbolówka|nożna|piłka
+🏀	koszykówka	koszykówka|do kosza|piłka
+🏈	futbol amerykański	futbol amerykański|piłka
+⚾	baseball	baseball|piłka
+🎾	tenis	tenis|piłka
+🏐	siatkówka	siatkówka|gra|piłka
+🏉	piłka do rugby	piłka do rugby|piłka|rugby
+🎱	bila 8	bila 8|8|bila|kula
+🏓	tenis stołowy	tenis stołowy|piłeczka|ping pong|rakietka|siatka
+🏸	badminton	badminton|gra|lotka|paletki|rakieta
+🏒	hokej na lodzie	hokej na lodzie|gra|hokej|kijek|krążek|lód|na lodzie
+🥅	bramka	bramka|gol|sport
+⛳	flaga w dołku	flaga w dołku|golf|otwór
+🏹	łuk i strzała	łuk i strzała|broń|łucznik|łuk|narzędzie|strzała|strzelec|zodiak
+🎣	wędka	wędka|łowienie ryb|złowić
+🥊	rękawica bokserska	rękawica bokserska|boks|rękawica|sport
+🥋	strój do sztuk walki	strój do sztuk walki|judo|karate|sport|sztuki walki|taekwondo
+⛸️	but z łyżwą	but z łyżwą|lód|lodowisko|łyżwa
+🎿	narty	narty|śnieg|stok
+🛷	sanie	sanie
+🏂	snowboardzista	snowboardzista|snowboard
+🏋️	osoba podnosząca ciężary	osoba podnosząca ciężary|atleta
+🤸	osoba robiąca gwiazdę	osoba robiąca gwiazdę|gimnastyka|gwiazda|sport
+⛹️	osoba kozłująca piłkę	osoba kozłująca piłkę|kozłować|piłka
+🤺	osoba uprawiająca szermierkę	osoba uprawiająca szermierkę|sport|szermierka|szermierz|szpada
+🏇	wyścigi konne	wyścigi konne|jeździec|koń
+🏊	pływająca osoba	pływająca osoba|kraulem|pływak
+🏄	surfująca osoba	surfująca osoba|deska|fale|surfing
+🚴	osoba na rowerze	osoba na rowerze|kolarz|peleton|rower
+🏆	puchar	puchar|nagroda|trofeum
+🥇	medal za 1. miejsce	medal za 1. miejsce|medal|pierwsze miejsce|złoto|zwycięstwo
+🥈	medal za 2. miejsce	medal za 2. miejsce|drugie miejsce|medal|srebro
+🥉	medal za 3. miejsce	medal za 3. miejsce|brąz|medal|trzecie miejsce
+🏅	medal sportowy	medal sportowy|medal|nagroda
+🎖️	order wojskowy	order wojskowy|medal|uroczystość|wojsko
+🎗️	wstążka pamięci	wstążka pamięci|upamiętnić|uroczystość|wstążka
+🎫	bilet	bilet|wstęp
+🎟️	bilety wstępu	bilety wstępu|bilet|wstęp
+🎪	namiot cyrkowy	namiot cyrkowy|namiot
+🎭	maski teatralne	maski teatralne|teatr|występować
+🎨	paleta malarska	paleta malarska|farby|kolory|malarz|muzeum|sztuka
+🎬	klaps	klaps|film|kino
+🎤	mikrofon	mikrofon|karaoke|muzyka
+🎧	słuchawki	słuchawki
+🎼	partytura	partytura|klucz|muzyka|nuty|pięciolinia
+🎹	klawisze	klawisze|fortepian|instrument|keyboard|klawiatura|muzyka|pianino
+🥁	bęben	bęben|bębenek|grać|muzyka
+🎷	saksofon	saksofon|instrument|muzyka
+🎺	trąbka	trąbka|instrument|muzyka
+🎸	gitara	gitara|instrument|muzyka
+🎻	skrzypce	skrzypce|altówka|instrument|muzyczny|smyczek|strunowy
+🎲	kostka do gry	kostka do gry|gra|kostka|w kości
+♟️	pionek	pionek|szachy
+🎯	strzał w 10	strzał w 10|dziesiątka|strzał|trafienie|w dziesiątkę
+🎳	kręgle	kręgle|gra|kula
+🎮	gra wideo	gra wideo|gamepad|pad
+🕹️	dżojstik	dżojstik|gra|gra komputerowa|gra wideo|joystick
+🧩	element układanki	element układanki|element|łączenie|łamigłówka|puzzle
+🎉	tuba z konfetti	tuba z konfetti|bal|impreza|konfetti|uroczystość
+🎊	kula z konfetti	kula z konfetti|bal|impreza|konfetti|uroczystość
+🎈	balon	balon|impreza|uroczystość
+🎁	zapakowany prezent	zapakowany prezent|kokarda|kokardka|paczka|podarunek
+🎀	wstążka	wstążka|kokarda|kokardka|ozdoba|podarunek|prezent
+🎃	dynia na halloween	dynia na halloween|dynia|halloween
+🎆	fajerwerki	fajerwerki|nowy rok|obchody|święta
+🎇	zimne ognie	zimne ognie|ognie|petardy|sztuczne|zimne
+🧨	petarda	petarda|dynamit|fajerwerki|materiał wybuchowy
+🚗	samochód	samochód|auto|pojazd
+🚕	taksówka	taksówka|taxi
+🚙	samochód SUV	samochód SUV|pojazd|samochód|wypoczynkowy
+🚌	autobus	autobus|autokar|pojazd
+🚎	trolejbus	trolejbus|autobus|elektryczny|pojazd
+🏎️	samochód wyścigowy	samochód wyścigowy|samochód|wyścigi
+🚓	samochód policyjny	samochód policyjny|patrol|policja
+🚑	karetka pogotowia	karetka pogotowia|ambulans|erka|karetka|pogotowie
+🚒	samochód strażacki	samochód strażacki|pożar|straż pożarna|wóz strażacki
+🚐	minibus	minibus|busik
+🚚	samochód dostawczy	samochód dostawczy|ciężarówka|dostawczy
+🚜	ciągnik	ciągnik|rolniczy
+🛴	hulajnoga	hulajnoga|pojazd
+🚲	rower	rower|pojazd|rowerek
+🛵	skuter	skuter|motor|pojazd
+🏍️	motocykl	motocykl|wyścigi
+🚨	kogut policyjny	kogut policyjny|lampa obrotowa|policyjny|sygnalizator świetlny
+🚔	nadjeżdżający radiowóz	nadjeżdżający radiowóz|patrol|policja|samochód policyjny
+🚍	nadjeżdżający autobus	nadjeżdżający autobus|autobus|nadjeżdżać|przód
+🚘	nadjeżdżający samochód	nadjeżdżający samochód|auto|nadjeżdżające auto|nadjeżdżający pojazd|pojazd|samochód
+🚖	nadjeżdżająca taksówka	nadjeżdżająca taksówka|nadjeżdżać|taksówka|taxi
+🚡	kolej linowa	kolej linowa|gondola|górska|kolejka|linowa|podwieszana|wagonik
+🚠	górska kolej linowa	górska kolej linowa|gondola|gondolowa|górska|linowa
+🚟	kolej podwieszana	kolej podwieszana|kolej|pociąg|podwieszana
+🚃	wagon kolejowy	wagon kolejowy|elektryczny|kolejowy|pociąg|pojazd|szynowy|tramwaj
+🚋	wagon tramwajowy	wagon tramwajowy|pojazd|szynowy|tramwaj|trolejbus|wagon
+🚞	kolej górska	kolej górska|górski|kolej|pojazd|wagon
+🚝	kolej jednoszynowa	kolej jednoszynowa|kolej|pojazd|szynowy
+🚄	szybki pociąg	szybki pociąg|kolej|pendolino|pojazd szynowy|shinkansen
+🚅	szybki pociąg z zaokrąglonym przodem	szybki pociąg z zaokrąglonym przodem|kolej|pendolino|pojazd szynowy|szybki pociąg
+🚈	kolej miejska	kolej miejska|kolej|kolejka|pociąg|podmiejski
+🚂	lokomotywa	lokomotywa|ciuchcia|kolej|pociąg|stara lokomotywa
+🚆	pociąg	pociąg|kolej|pojazd
+🚇	metro	metro|kolejka|pociąg|tunel
+🚊	tramwaj	tramwaj|szynowy|trolejbus
+🚉	stacja	stacja|dworzec|kolej
+✈️	samolot	samolot
+🛫	odlot samolotu	odlot samolotu|odlot|odprawa|samolot|start|wylot
+🛬	przylot samolotu	przylot samolotu|lądowanie|przylot|samolot
+🛩️	mały samolot	mały samolot|awionetka|samolot
+💺	fotel	fotel|krzesło
+🛰️	satelita	satelita|kosmos|statek kosmiczny
+🚀	rakieta	rakieta|kosmiczny|statek
+🛸	latający talerz	latający talerz|UFO
+🚁	helikopter	helikopter|śmigłowiec
+🛶	kajak	kajak|łódź
+⛵	żaglówka	żaglówka|jacht|kurort|łódka|morze|pojazd
+🚤	ścigacz wodny	ścigacz wodny|łódka|łódź
+🛳️	statek pasażerski	statek pasażerski|okręt|pasażerski|pojazd|statek
+⛴️	prom	prom|łódź
+🚢	statek	statek|okręt
+⚓	kotwica	kotwica|okręt|przyrząd|statek
+⛽	dystrybutor paliwa	dystrybutor paliwa|benzyna|dystrybutor|stacja paliw
+🚧	prace drogowe	prace drogowe|bariera|znak drogowy
+🚦	pionowa sygnalizacja uliczna	pionowa sygnalizacja uliczna|sygnalizacja świetlna
+🗺️	mapa świata	mapa świata|mapa|świat
+🗿	moai	moai|posąg|twarz|wyspa wielkanocna
+🗽	Statua Wolności	Statua Wolności|statua|wolności
+🗼	Tokyo Tower	Tokyo Tower|tokio|wieża
+🏰	zamek	zamek|budynek|europejski
+🏯	japoński zamek	japoński zamek|budynek|japoński|zamek
+🏟️	stadion	stadion|boisko
+🎡	diabelski młyn	diabelski młyn|diabelski|karuzela|młyn|park rozrywki|wesołe miasteczko
+🎢	kolejka górska	kolejka górska|park rozrywki|wesołe miasteczko
+🎠	koń z karuzeli	koń z karuzeli|konik
+⛲	fontanna	fontanna
+⛱️	parasol plażowy wbity w ziemię	parasol plażowy wbity w ziemię|deszcz|parasol|pogoda|słońce
+🏖️	parasol na plaży	parasol na plaży|morze|parasol|piasek|plaża
+🏝️	bezludna wyspa	bezludna wyspa|bezludna|pusta|pustynia|samotna|wyspa
+🏜️	pustynia	pustynia
+🌋	wulkan	wulkan|erupcja|góra
+⛰️	góra	góra
+🏔️	góra z czapą lodową	góra z czapą lodową|góra|śnieg|zima
+🗻	góra Fudżi	góra Fudżi|fudżi|fuji|góra
+🏕️	kemping	kemping|kamping|namiot|obóz
+⛺	namiot	namiot|kemping|obóz|pole namiotowe
+🏠	dom	dom|budynek|mieszkalny
+🏡	dom z ogrodem	dom z ogrodem|dom|drzewo|ogród
+🏢	biurowiec	biurowiec|blok
+🏥	szpital	szpital|budynek|lecznica|lekarz|medycyna
+🏦	bank	bank|budynek
+🏨	hotel	hotel|budynek
+🏪	sklep całodobowy	sklep całodobowy|sklep
+🏫	szkoła	szkoła|budynek
+⛪	kościół	kościół|chrześcijański|krzyż|religia|świątynia
+🕌	meczet	meczet|islam|muzułmanin|religia
+🌃	noc z gwiazdami	noc z gwiazdami|gwiazdy|rozgwieżdżone niebo
+🌆	miasto o zmierzchu	miasto o zmierzchu|budynki|miasto|wieżowce|zachód słońca|zmierzch
+🌅	wschód słońca	wschód słońca|brzask
+🌄	wschód słońca zza gór	wschód słońca zza gór|góry|ranek|słońce|wschód
+🌉	most nocą	most nocą|most w nocy
+⌚	zegarek	zegarek|godzina
+📱	telefon komórkowy	telefon komórkowy|komóra|komórka|smartfon|telefon
+💻	laptop	laptop|komputer|notebook|osobisty|wyświetlacz
+⌨️	klawiatura	klawiatura|komputer|pisać
+🖥️	komputer	komputer|biurkowy|ekran|stacjonarny|wyświetlacz
+🖨️	drukarka	drukarka|komputer
+🖱️	mysz komputerowa	mysz komputerowa|komputerowa|mysz|trójprzyciskowa|trzyprzyciskowa
+💽	dysk komputerowy	dysk komputerowy|dysk MD|płyta
+💾	dyskietka	dyskietka|komputerowa|miękki dysk
+💿	dysk optyczny	dysk optyczny|Blu-ray|CD|DVD|dysk
+📀	DVD	DVD|Blu-ray|CD|dysk
+📷	aparat fotograficzny	aparat fotograficzny|fotografia|robić zdjęcie|wideo|zdjęcie
+📸	aparat fotograficzny z lampą błyskową	aparat fotograficzny z lampą błyskową|aparat|flesz|lampa błyskowa
+📹	kamera wideo	kamera wideo|kamera|wideo
+🎥	kamera filmowa	kamera filmowa|film|kamera|kinematografia|kino
+📞	słuchawka telefoniczna	słuchawka telefoniczna|słuchawka|telefon
+☎️	telefon	telefon|aparat telefoniczny
+📺	telewizja	telewizja|kineskop|kineskopowy|odbiornik|stary telewizor|z anteną
+📻	radio	radio|odbiornik radiowy|radioodbiornik|radyjko
+🎙️	mikrofon studyjny	mikrofon studyjny|mikrofon|muzyka|nagrywać|studio|studyjny
+⏰	budzik	budzik|zegar
+⏳	klepsydra z przesypującym się piaskiem	klepsydra z przesypującym się piaskiem|czas|klepsydra|odmierzać|piasek
+📡	antena satelitarna	antena satelitarna|czasza|satelita|talerz
+🔋	bateria	bateria|akumulator|akumulatorek
+🔌	wtyczka elektryczna	wtyczka elektryczna|elektryczna|podłączyć
+💡	żarówka	żarówka|pomysł|światło
+🔦	latarka	latarka|elektryczna|lampka|światło
+🕯️	świeca	świeca|światło|świeczka
+💸	uskrzydlone pieniądze	uskrzydlone pieniądze|bank|banknot|pieniądze|rachunek|skrzydła|waluta
+💵	banknot dolara	banknot dolara|bank|banknot|pieniądze|rachunek|waluta
+💶	banknot euro	banknot euro|bank|banknot|pieniądze|rachunek|waluta
+💰	worek z pieniędzmi	worek z pieniędzmi|dolary|pieniądze|worek
+💳	karta kredytowa	karta kredytowa|bank|karta|kredyt|pieniądze
+💎	kamień szlachetny	kamień szlachetny|diament|miłość|romans
+⚖️	waga szalkowa	waga szalkowa|ciężar|narzędzie|równowaga|sprawiedliwość|waga|ważyć|zodiak
+🔧	klucz warsztatowy	klucz warsztatowy|mechanik|narzędzie|warsztat
+🔨	młotek	młotek|młot|narzędzie
+⚒️	młoty	młoty|kilof|młot|narzędzia
+🛠️	młot i klucz	młot i klucz|klucz|młot|narzędzia|warsztatowy
+⛏️	kilof	kilof|górnicze|narzędzie
+🔩	śruba i nakrętka	śruba i nakrętka|gwint|mocowanie|nakrętka|śruba
+⚙️	koło zębate	koło zębate|kółko|skrzynia biegów|zębate|zębatka
+🧲	magnes	magnes|magnetyzm|podkowa|przyciąganie
+🔫	pistolet na wodę	pistolet na wodę|broń|broń palna|pistolet|rewolwer
+💣	bomba	bomba|żartobliwy
+🔪	nóż kuchenny	nóż kuchenny|broń|gotowanie|narzędzie|nóż
+🗡️	sztylet	sztylet|broń|nóż
+⚔️	skrzyżowane miecze	skrzyżowane miecze|biała broń|miecze|skrzyżowane
+🛡️	tarcza	tarcza|ochrona|osłona
+🔮	kryształowa kula	kryształowa kula|fortuna|kryształowa|kula|przepowiadać|wróżka|wróżyć
+🧿	amulet nazar	amulet nazar|błękitne oko|koralik|nazar|oko proroka|talizman
+💈	słup fryzjerski	słup fryzjerski|fryzjer
+⚗️	alembik	alembik|chemia|kolba|menzurka|naczynie|probówka|szklane
+🔭	teleskop	teleskop|luneta|obserwacja|powiększenie
+🔬	mikroskop	mikroskop|obserwacja|powiększenie
+💊	kapsułka	kapsułka|lekarstwo|tabletka
+💉	strzykawka	strzykawka|chory|lekarstwo|szczepienie|szczepionka|zastrzyk
+🧬	dna	dna|biolog|ewolucja|gen|genetyka|życie
+🦠	zarazek	zarazek|ameba|bakteria|drobnoustrój|mikrob|wirus
+🧪	probówka	probówka|chemia|chemik|eksperyment|laboratorium|nauka
+🌡️	termometr	termometr|pogoda|temperatura
+🧹	miotła	miotła|czarownica|sprzątanie|zamiatanie
+🧺	kosz	kosz|piknik|pranie|rolnictwo
+🧻	rolka papieru	rolka papieru|papier toaletowy|ręczniki papierowe
+🚽	muszla klozetowa	muszla klozetowa|dolnopłuk|sedes|toaleta|ubikacja
+🛁	wanna	wanna|kąpiel
+🔑	klucz	klucz|hasło|zamek|zamknąć
+🗝️	staroświecki klucz	staroświecki klucz|kłódka|klucz|stary|zamek|zamknąć
+🚪	drzwi	drzwi
+🛋️	kanapa i lampa	kanapa i lampa|hotel|kanapa|lampa
+🛏️	łóżko	łóżko|hotel|nocleg|sen
+🧸	miś pluszowy	miś pluszowy|pluszak|pluszowa|wypchana|zabawka
+🖼️	obrazek w ramce	obrazek w ramce|malarstwo|muzeum|obraz|ramka|sztuka
+🛍️	torby na zakupy	torby na zakupy|torby|torebki
+🛒	wózek sklepowy	wózek sklepowy|koszyk|sklep|wózek|zakupy
+✉️	koperta	koperta|e-mail|list|wiadomość
+📧	e-mail	e-mail|email|list|mail|poczta elektroniczna
+📦	paczka	paczka|pakunek|przesyłka|pudełko
+📫	zamknięta skrzynka pocztowa z podniesioną flagą	zamknięta skrzynka pocztowa z podniesioną flagą|zamknięta skrzynka pocztowa
+📝	notatka	notatka|kartka|ołówek|papier|zapiski
+📄	strona	strona|kartka|maszynopis|pismo
+📅	kalendarz	kalendarz|data
+📆	kalendarz z wyrywanymi kartkami	kalendarz z wyrywanymi kartkami|data|spirala|zdzierany kalendarz
+📈	wykres wzrostu	wykres wzrostu|tendencja wzrostowa|trend zwyżkowy|wzrost
+📉	wykres spadku	wykres spadku|spadek|strata|tendencja spadkowa|trend zniżkowy
+📊	wykres słupkowy	wykres słupkowy|słupek|wykres
+📋	podkładka do pisania	podkładka do pisania|kartka|notes|pisać|pisanie|podkładka
+📌	pinezka	pinezka|przypiąć
+📍	okrągła pinezka	okrągła pinezka|z główką
+📎	spinacz	spinacz|druciany|spinać
+✂️	nożyczki	nożyczki|narzędzie|ostre|przeciąć
+🗑️	kosz na śmieci	kosz na śmieci|kosz|odpadki|śmieci
+🔒	zamknięta kłódka	zamknięta kłódka|kłódka|zablokowane|zamknięte
+🔓	otwarta kłódka	otwarta kłódka|kłódka|odblokować|otwarta
+🔐	zamknięta kłódka z kluczem	zamknięta kłódka z kluczem|blokada|kłódka|kluczyk|zamknięcie
+📚	książki	książki|książka
+📖	otwarta książka	otwarta książka|książka|otwarta
+🔗	ogniwa	ogniwa|hiperłącze|link|ogniwo|połączenie
+✏️	ołówek	ołówek|pisak
+🖊️	długopis	długopis|pióro
+🔍	lupa pochylona w lewo	lupa pochylona w lewo|lupa|skierowana w lewo|szukaj
+🔎	lupa pochylona w prawo	lupa pochylona w prawo|lupa|skierowana w prawo|szukaj
+✅	przycisk ze znacznikiem wyboru	przycisk ze znacznikiem wyboru|parafka|ptaszek|zaznaczenie|znacznik wyboru
+☑️	pole ze znacznikiem wyboru	pole ze znacznikiem wyboru|parafka|ptaszek|zaznaczenie
+✔️	znacznik wyboru	znacznik wyboru|gruby znacznik wyboru|parafka|ptaszek|zaznaczenie
+❌	znak krzyżyka	znak krzyżyka|×|anuluj|krzyżyk|mnożenie|x|znak|znak mnożenia
+❎	przycisk z krzyżykiem	przycisk z krzyżykiem|anuluj|iks|iks w kwadracie|krzyżyk w kwadracie|mnożenie
+➕	znak plus	znak plus|+|dodać|dodawać|dodawanie|matematyka|plus|znak
+➖	znak minus	znak minus|-|−|matematyka|odejmowanie|znak
+➗	znak dzielenia	znak dzielenia|÷|dzielenie|matematyka|znak
+✖️	znak mnożenia	znak mnożenia|×|anuluj|iks|mnożenie|x|znak
+♾️	nieskończoność	nieskończoność|bezgraniczność|wieczność
+❓	czerwony znak zapytania	czerwony znak zapytania|?|o co chodzi|pytajnik|pytanie|znak zapytania
+❔	biały znak zapytania	biały znak zapytania|o co chodzi?|pytajnik|pytanie|znak zapytania
+❗	czerwony wykrzyknik	czerwony wykrzyknik|!|krzyk|okrzyk|wykrzyknik
+❕	biały wykrzyknik	biały wykrzyknik|!|krzyk|okrzyk|wykrzyknik
+‼️	podwójny wykrzyknik	podwójny wykrzyknik|!|!!|krzyk|okrzyk|wykrzykniki
+⁉️	wykrzyknik ze znakiem zapytania	wykrzyknik ze znakiem zapytania|!|!?|?|nie rozumiem|pytajnik|pytanie|wykrzyknik|zaskoczenie|znak zapytania
+⚠️	ostrzeżenie	ostrzeżenie|uwaga|wykrzyknik|znak ostrzegawczy
+🚫	zakaz	zakaz|brak przejścia|wejście|zabronione
+⛔	zakaz wjazdu	zakaz wjazdu|wejście|wstęp|zabroniony|zakaz
+📛	plakietka	plakietka|z imieniem
+🔞	zakaz poniżej osiemnastego roku życia	zakaz poniżej osiemnastego roku życia|18|niedozwolone poniżej osiemnastego roku życia|od lat osiemnastu|ograniczenie wiekowe|zakaz
+📵	zakaz korzystania z telefonów komórkowych	zakaz korzystania z telefonów komórkowych|komórka|nie wnosić|nie wolno|telefon komórkowy|zabroniony|zakaz
+🚭	zakaz palenia	zakaz palenia|nie wolno|palenie wzbronione|papieros|zabronione|zakaz
+♻️	recykling	recykling|odpady|surowce wtórne
+🔰	japoński symbol początkującego kierowcy	japoński symbol początkującego kierowcy|niebieski|początkujący|szewron|w dół|żółty
+💠	romb z kropką	romb z kropką|klejnot|romb
+🌀	cyklon	cyklon|pogoda|spirala|tajfun
+🔴	czerwone koło	czerwone koło|czerwone|figura geometryczna|kółko|koło
+🟠	pomarańczowe koło	pomarańczowe koło|kółko|koło|pomarańczowe
+🟡	żółte koło	żółte koło|kółko|koło|żółte
+🟢	zielone koło	zielone koło|kółko|koło|zielone
+🔵	niebieskie koło	niebieskie koło|figura geometryczna|kółko|koło|niebieskie
+🟣	fioletowe koło	fioletowe koło|fioletowe|kółko|koło
+⚫	czarne koło	czarne koło|czarne|figura geometryczna|kółko|koło
+⚪	białe koło	białe koło|białe|figura geometryczna|kółko|koło
+🟥	czerwony kwadrat	czerwony kwadrat|czerwony|kwadrat|kwadratowy
+🟩	zielony kwadrat	zielony kwadrat|kwadrat|kwadratowy|zielony
+🟦	niebieski kwadrat	niebieski kwadrat|kwadrat|kwadratowy|niebieski
+⬛	duży czarny kwadrat	duży czarny kwadrat|czarny|duży|figura geometryczna|kwadrat|średni
+⬜	duży biały kwadrat	duży biały kwadrat|biały|duży|figura geometryczna|kwadrat
+🔶	duży pomarańczowy romb	duży pomarańczowy romb|duży|figura geometryczna|kształt|pomarańczowy|romb
+🔷	duży niebieski romb	duży niebieski romb|duży|figura geometryczna|kształt|niebieski|romb
+🔺	czerwony trójkąt skierowany w górę	czerwony trójkąt skierowany w górę|czerwony|do góry|figura geometryczna|trójkąt|w górę|wierzchołkiem
+🔻	czerwony trójkąt skierowany w dół	czerwony trójkąt skierowany w dół|czerwony|figura geometryczna|na dół|trójkąt|w dół|wierzchołkiem
+➡️	strzałka w prawo	strzałka w prawo|kierunek|strzałka|wschód
+⬅️	strzałka w lewo	strzałka w lewo|kierunek|strzałka|zachód
+⬆️	strzałka w górę	strzałka w górę|kierunek|północ|strzałka|strzałka do góry
+⬇️	strzałka w dół	strzałka w dół|kierunek|południe|strzałka|strzałka na dół
+↗️	strzałka w górę w prawo	strzałka w górę w prawo|kierunek|północny wschód|strzałka|strzałka do góry w prawo
+↘️	strzałka w dół w prawo	strzałka w dół w prawo|kierunek|południowy wschód|strzałka
+↙️	strzałka w dół w lewo	strzałka w dół w lewo|kierunek|południowy zachód|strzałka|strzałka na dół w lewo
+↖️	strzałka w górę w lewo	strzałka w górę w lewo|kierunek|północny zachód|strzałka|strzałka do góry w lewo
+↕️	strzałka w górę i w dół	strzałka w górę i w dół|dwukierunkowa|góra-dół|strzałka do góry i na dół
+↔️	strzałka w lewo i w prawo	strzałka w lewo i w prawo|dwukierunkowa|lewo-prawo|na boki
+🔄	przycisk ze strzałkami przeciwnie do ruchu wskazówek zegara	przycisk ze strzałkami przeciwnie do ruchu wskazówek zegara|dookoła|okrężny|przycisk ze strzałkami w kierunku przeciwnym do ruchu wskazówek zegara|strzałka
+🔃	pionowe strzałki zgodne z ruchem wskazówek zegara	pionowe strzałki zgodne z ruchem wskazówek zegara|odśwież|okrężny|pionowe strzałki zgodnie z ruchem wskazówek zegara|strzałka
+🔙	strzałka z napisem BACK	strzałka z napisem BACK|strzałka|wstecz
+🔚	strzałka z napisem END	strzałka z napisem END|koniec|strzałka
+🔛	strzałka z napisem ON!	strzałka z napisem ON!|strzałka|włączone
+🔜	strzałka z napisem SOON	strzałka z napisem SOON|strzałka|wkrótce
+🔝	strzałka z napisem TOP	strzałka z napisem TOP|góra|strzałka
+🆗	przycisk OK	przycisk OK|dobrze|w porządku|zgoda
+🆒	przycisk COOL	przycisk COOL|aprobata|cool|świetnie|zachwyt
+🆕	przycisk NEW	przycisk NEW|NEW|nowość|nowy
+🆓	przycisk FREE	przycisk FREE|znak braku opłaty|znak FREE
+🆙	przycisk UP!	przycisk UP!|do góry|znak UP!
+🆘	przycisk SOS	przycisk SOS|na pomoc|ratunek|ratunku
+🔢	cyfry	cyfry|1234|liczby|pisać
+🔤	litery (alfabet łaciński)	litery (alfabet łaciński)|abecadło|alfabet|małe litery|pierwsze litery
+#️⃣	klawisz: #	klawisz: #|klawisz
+*️⃣	klawisz: *	klawisz: *|klawisz
+0️⃣	klawisz: 0	klawisz: 0|klawisz
+1️⃣	klawisz: 1	klawisz: 1|klawisz
+2️⃣	klawisz: 2	klawisz: 2|klawisz
+3️⃣	klawisz: 3	klawisz: 3|klawisz
+4️⃣	klawisz: 4	klawisz: 4|klawisz
+5️⃣	klawisz: 5	klawisz: 5|klawisz
+6️⃣	klawisz: 6	klawisz: 6|klawisz
+7️⃣	klawisz: 7	klawisz: 7|klawisz
+8️⃣	klawisz: 8	klawisz: 8|klawisz
+9️⃣	klawisz: 9	klawisz: 9|klawisz
+🔟	klawisz: 10	klawisz: 10|klawisz
+©️	znak praw autorskich	znak praw autorskich|copyright|prawa autorskie
+®️	zarejestrowany znak towarowy	zarejestrowany znak towarowy|R|towarowy|zarejestrowany
+™️	znak towarowy	znak towarowy|TM
+ℹ️	informacja	informacja|i|informacje|punkt informacyjny|źródło informacji
+🔔	dzwonek	dzwonek|dzwon
+🔕	przekreślony dzwonek	przekreślony dzwonek|cicho|cisza|dzwonek|nie wolno|zabroniony|zakazany
+📢	głośnik	głośnik|głośno|komunikaty publiczne
+📣	megafon	megafon|kibicować
+🎵	nuta	nuta|muzyka
+🎶	nuty	nuty|muzyka|nuta
+💲	gruby symbol dolara	gruby symbol dolara|dolary|pieniądze|usd|waluta
+✳️	gwiazdka ośmioramienna	gwiazdka ośmioramienna|*|gwiazdka
+❇️	iskra	iskra|*
+〰️	falista kreska	falista kreska|fala|linia|pofalowana
+➰	pętla	pętla|zawijas
+🏁	flaga w szachownicę	flaga w szachownicę|flaga w kratkę|wyścigi
+🚩	flaga trójkątna	flaga trójkątna|chorągiewka|czerwona flaga|flaga|słupek
+🏳️	biała flaga	biała flaga|flaga|kapitulacja|na wietrze|poddaję się|powiewająca biała flaga
+🏴	czarna flaga	czarna flaga|flaga|na wietrze|żałoba
+🏳️‍🌈	tęczowa flaga	tęczowa flaga|flaga|tęcza
+🏴‍☠️	piracka flaga	piracka flaga|czaszka i kości|Jolly Roger|piraci|pirat|skarb

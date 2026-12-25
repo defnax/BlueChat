@@ -1,0 +1,755 @@
+😀	sırıtan yüz	sırıtan yüz|gülen yüz|gülme|lol|neşeli|yüz
+😃	ağzı açık sırıtma	ağzı açık sırıtma|ağzı açık gülen yüz|gülen yüz|gülme|gülümseme|lol|neşeli|yüz
+😄	gülen gözlerle ağzı açık sırıtma	gülen gözlerle ağzı açık sırıtma|ağzı açık gülen gözler|gülen yüz|gülme|gülümseme|lol|neşeli
+😁	gülen gözlerle sırıtma	gülen gözlerle sırıtma|gülen gözlerle sırıtan yüz|gülen yüz|gülme|gülümseme|gülümseyen gözler|lol|neşeli|yüz
+😆	kapalı gözlerle ağzı açık sırıtma	kapalı gözlerle ağzı açık sırıtma|ağız açık|gözler kapalı|kapalı gözlerle gülümseme|yüz
+😅	soğuk terli ağzı açık gülümseme	soğuk terli ağzı açık gülümseme|soğuk ter
+🤣	gülmekten yerlere yatma	gülmekten yerlere yatma|gülme|yatma|yer|yüz
+😂	sevinç gözyaşları	sevinç gözyaşları|gözyaşları|sevinç|sevinç gözyaşları olan yüz|yüz
+🙂	hafifçe gülümseyen yüz	hafifçe gülümseyen yüz|gülme|yüz
+🙃	ters yüz	ters yüz|yüz
+😉	göz kırpan yüz	göz kırpan yüz|göz kırpma|yüz
+😊	ağzı açık gülme	ağzı açık gülme|gülümseyen gözler|gülümseyen yüz|gülümseyen yüz ve gözler|yüz
+😇	ışık halkalı gülümseme	ışık halkalı gülümseme|gülümseme|ışık halkası|yüz
+🥰	3 kalpli gülümseyen yüz	3 kalpli gülümseyen yüz|aşık olma|çarpılma|hayranlık|kalpler|kalpli gülümseyen yüz
+😍	kalp gözlü gülümseme	kalp gözlü gülümseme|aşk|değer verme|gözler|kalp|yüz
+🤩	yıldız çarpmış	yıldız çarpmış|gözler|sırıtan|yıldız|yüz
+😘	öpücük gönderen yüz	öpücük gönderen yüz|yüz
+😗	öpen yüz	öpen yüz|öpücük|yüz
+😚	kapalı gözlerle öpen yüz	kapalı gözlerle öpen yüz|gözler kapalı|gözler kapalı öpüşme|yüz
+😙	gülen gözlerle öpen yüz	gülen gözlerle öpen yüz|gülümseme|gülümseyen gözler|gülümseyerek öpen yüz|yüz
+😋	lezzetli yiyecek beğenen yüz	lezzetli yiyecek beğenen yüz|gülümseyen yüz|harika yemek|lezzetli|oh oh harika|yüz
+😛	dil dışarıda	dil dışarıda|dil çıkarmış yüz|dil dışarıda kalmış|yüz
+😜	dili dışarda göz kırpma	dili dışarda göz kırpma|dil dışardayken göz kırpma|göz kırpma|kışkırtma|şaka|yüz
+🤪	çılgın surat	çılgın surat|büyük|göz|küçük
+😝	dil dışarıda ve gözler kapalı	dil dışarıda ve gözler kapalı|dil dışarıda|gözler kapalı|gözler kapalı ve dil dışarıda|korkunç|yüz
+🤑	para ağızlı yüz	para ağızlı yüz|ağız|para|yüz
+🤗	kucaklayarak gülümseme	kucaklayarak gülümseme|kucaklama|sarılma|yüz
+🤭	eliyle ağzını kapatan yüz	eliyle ağzını kapatan yüz|tüh
+🤫	sus işareti yapan yüz	sus işareti yapan yüz|sessiz|şişt
+🤔	düşünen yüz	düşünen yüz|düşünme|yüz
+🤐	ağzı fermuarlı yüz	ağzı fermuarlı yüz|ağız|fermuar|yüz
+🤨	tek kaşı çatık yüz	tek kaşı çatık yüz|güvenmeyen|şüpheci
+😐	duygusuz yüz	duygusuz yüz|duygusuz|nötr|yorum yok|yüz
+😑	ifadesiz yüz	ifadesiz yüz|yorum yok|yüz
+😶	ağzı olmayan yüz	ağzı olmayan yüz|ağız|sakin|sessiz|yüz
+😏	imalı gülümseme	imalı gülümseme|yapmacık gülümseyen|yapmacık gülümseyen yüz|yüz
+😒	keyifsiz yüz	keyifsiz yüz|mutsuz|yüz
+🙄	gözlerini deviren yüz	gözlerini deviren yüz|gözler|yuvarlanma|yüz
+😬	dişlerini gösteren yüz	dişlerini gösteren yüz|yüz
+🤥	yalan söyleyen yüz	yalan söyleyen yüz|pinokyo|yalan söyleme|yüz
+😌	rahatlamış yüz	rahatlamış yüz|rahatlamış|yüz
+😔	düşünceli yüz	düşünceli yüz|düşünceli|karamsar|yüz
+😪	uykulu yüz	uykulu yüz|yüz
+🤤	salya akıtan yüz	salya akıtan yüz|salya akıtma|yüz
+😴	uyuyan yüz	uyuyan yüz|uykulu yüz|yüz
+😷	maskeli yüz	maskeli yüz|maske|rahatsız|soğuk|tıbbi maske|yüz
+🤒	ağzında termometre olan yüz	ağzında termometre olan yüz|hasta|termometre|yüz
+🤕	kafası sarılı yüz	kafası sarılı yüz|bandaj|yara|yüz
+🤢	kusmak üzere olan yüz	kusmak üzere olan yüz|istifra|kusmak üzere|yüz
+🤮	kusan yüz	kusan yüz|hasta|istifra|kusmak
+🤧	hapşıran yüz	hapşıran yüz|çok yaşa|hapşırma|yüz
+🥵	kızarmış yüz	kızarmış yüz|ateşi çıkmış|kırmızı yüz|sıcak|sıcak çarpması|terleme
+🥶	üşümüş yüz	üşümüş yüz|buz kesme|buz sarkıtları|donma|morarmış yüz|soğuk
+🥴	sarhoş yüz	sarhoş yüz|çakırkeyif|kaymış gözler|sarhoş|sersemlemiş|titreyen ağız
+😵	sersemlemiş yüz	sersemlemiş yüz|yüz
+🤯	patlayan kafa	patlayan kafa|şoke
+🤠	kovboy şapkalı yüz	kovboy şapkalı yüz|kadın kovboy|kovboy|şapka|yüz
+🥳	partide eğlenen yüz	partide eğlenen yüz|kutlama|parti|parti düdüğü|şapka
+😎	güneş gözlüklü gülümseme	güneş gözlüklü gülümseme|gülümseme|güneş gözlükleri|güneş gözlükleriyle gülümseme|soğukkanlı Jane|soğukkanlı Joe|yüz
+🤓	ukala yüz	ukala yüz|bilgili|inek öğrenci|ukala|yüz
+🧐	tek cam gözlüklü yüz	tek cam gözlüklü yüz|kendini beğenmiş
+😕	kafası karışık yüz	kafası karışık yüz|kafası karışmış|yüz
+😟	endişeli yüz	endişeli yüz|yüz
+🙁	biraz asık surat	biraz asık surat|asık surat|yüz
+☹️	asık surat	asık surat|asık|yüz
+😮	ağzı açık yüz	ağzı açık yüz|ağız|ağzı açık|yüz
+😯	şaşkın yüz	şaşkın yüz|şaşırmış|şok olmuş|yüz
+😲	afallamış yüz	afallamış yüz|afallamış|şoke olmuş|tamamen şoke olmuş|yüz
+😳	kızarmış ve şaşkın yüz	kızarmış ve şaşkın yüz|kızarmış yüz|şaşırmış|şaşkınlık içinde|yüz
+🥺	yalvaran yüz	yalvaran yüz|acıklı bakışlar|merhamet|yalvarma
+😦	hoşnutsuz yüz	hoşnutsuz yüz|açık ağızlı hoşnutsuz yüz|ağzı açık|hoşnutsuz|yüz
+😧	kederli yüz	kederli yüz|acı çeken|yüz
+😨	korkulu yüz	korkulu yüz|korkmuş|yüz
+😰	terli ve endişeli yüz	terli ve endişeli yüz|açık ağız|soğuk ter|soğuk ter döken mavi yüz|yüz
+😥	üzgün ama rahatlamış yüz	üzgün ama rahatlamış yüz|canı sıkkın|canı sıkkın ama rahatlamış|rahatlamış|yüz
+😢	ağlayan yüz	ağlayan yüz|gözyaşları|üzüntülü|yüz
+😭	avaz avaz ağlayan yüz	avaz avaz ağlayan yüz|ağlama|gözyaşları|yüz
+😱	korkuyla çığlık atan yüz	korkuyla çığlık atan yüz|korkmuş|korku|korku içinde bağıran yüz|korkunç|korkuyla haykıran yüz|yüz
+😖	kafası çok karışık yüz	kafası çok karışık yüz|kafası çok karışmış|yüz
+😣	kararlı yüz	kararlı yüz|dayanıklı|yüz|zorlanan yüz
+😞	memnuniyetsiz yüz	memnuniyetsiz yüz|kırgın yüz|kırgınlık|yüz
+😓	soğuk ter	soğuk ter|soğuk terli yüz|yüz
+😩	çok yorgun	çok yorgun|yorgun yüz|yorulmuş|yüz
+😫	yorgun yüz	yorgun yüz|yüz
+🥱	esneyen yüz	esneyen yüz|esneme|sıkılmış|yorgun
+😤	burnundan soluyan yüz	burnundan soluyan yüz|ben kazandım|ben kazandım yüzü|yüz|zafer
+😡	somurtkan yüz	somurtkan yüz|deli gibi|kırmızı somurtkan yüz|kırmızı yüz|öfkeli|yüz
+😠	öfkeli yüz	öfkeli yüz|deli gibi|yüz
+🤬	ağzında semboller olan yüz	ağzında semboller olan yüz|küfür eden
+😈	boynuzlu gülen yüz	boynuzlu gülen yüz|boynuzlar|gülümseme|yüz
+👿	boynuzlu kızgın yüz	boynuzlu kızgın yüz|küçük şeytan|şeytan|yüz
+💀	kafatası	kafatası|masal|ölüm|yüz
+☠️	kuru kafa	kuru kafa|canavar|kemik|ölüm|tehlike|yüz
+💩	kaka	kaka|kaka yığını|pislik|yığın
+🤡	palyaço yüzü	palyaço yüzü|palyaço|yüz
+👹	dev	dev|canavar|japon canavarı|oni|peri masalı|yüz
+👺	goblin	goblin|canavar|japon cini|peri masalı|tengu|yüz
+👻	hayalet	hayalet|peri masalı|yüz
+👽	uzaylı	uzaylı|dünya dışı|fantastik|UFO|yaratık|yüz
+👾	uzaylı canavar	uzaylı canavar|canavar|dünya dışı|UFO|uzaylı|yaratık|yüz
+🤖	robot	robot|canavar|yüz
+😺	sırıtan kedi	sırıtan kedi|açık|ağız|gülümseme|kedi|sırıtan|yüz
+😸	gülen gözlerle sırıtan kedi	gülen gözlerle sırıtan kedi|göz|gülümseme|kedi|sırıtma|yüz
+😹	sevinç gözyaşları döken kedi	sevinç gözyaşları döken kedi|göz yaşı|kedi|sevinç|yüz
+😻	kalp gözlü gülümseyen kedi	kalp gözlü gülümseyen kedi|aşk|gülümseme|kalp|kedi|sevgi|yüz
+😼	iğneleyici kedi yüzü	iğneleyici kedi yüzü|iğneleyici|iğneleyici gülümseme|ironik|kedi|yüz
+😽	öpen kedi	öpen kedi|göz|kedi|öpücük|yüz
+🙀	korkuyla bağıran kedi	korkuyla bağıran kedi|aman tanrım|kedi|sahiden şaşırmış|şaşkın kedi yüzü|yüz
+😿	ağlayan kedi	ağlayan kedi|ağlama|göz yaşı|kedi|üzgün|yüz
+😾	somurtan kedi	somurtan kedi|kedi|somurtan|somurtma|yüz
+❤️	kırmızı kalp	kırmızı kalp|kalp
+🧡	turuncu kalp	turuncu kalp|portakal
+💛	sarı kalp	sarı kalp|duygu|kalp|sarı
+💚	yeşil kalp	yeşil kalp|duygu|kalp|yeşil
+💙	mavi kalp	mavi kalp|duygu|kalp|mavi
+💜	mor kalp	mor kalp|duygu|kalp|mor
+🖤	siyah kalp	siyah kalp|fena|kalp|kötü|siyah
+🤍	beyaz kalp	beyaz kalp|beyaz|kalp
+🤎	kahverengi kalp	kahverengi kalp|kahverengi|kalp
+💔	kırık kalp	kırık kalp|duygu|kalp|kırılmış|kırma
+❣️	kalp şeklinde ünlem işareti	kalp şeklinde ünlem işareti|işaret|kalp|noktalama|ünlem işareti
+💕	iki kalp	iki kalp|aşıklar|aşk|duygu
+💞	dönen kalpler	dönen kalpler|aşk|dönen|kalp|kawaii|sevimli
+💓	çarpan kalp	çarpan kalp|aşk|duygu|kalp
+💗	büyüyen kalp	büyüyen kalp|aşk|coşkulu|duygu|kalp|sinirli
+💖	pırıldayan kalp	pırıldayan kalp|duygu|heyecanlı|kalp|pırıldayan
+💘	ok saplanmış kalp	ok saplanmış kalp|aşk|duygu|kalp|ok
+💝	kurdeleli kalp	kurdeleli kalp|duygu|kalp|kurdele|sevgililer günü
+💯	yüz puan	yüz puan|100|100 puan|skor
+💢	öfke simgesi	öfke simgesi|çizgi roman|duygu|öfke işareti|öfkeli
+💥	çarpışma	çarpışma|çarpışma işareti|çizgi roman|duygu
+💫	baş dönmesi	baş dönmesi|çizgi roman|duygu|yıldızlar|yıldızları görme
+💦	ter damlası	ter damlası|çizgi roman|duygu|ter|terli
+💨	hızla fırlama	hızla fırlama|çizgi roman|duygu|kaçma|koşma
+💬	konuşma balonu	konuşma balonu|balon|çizgi roman|iletişim|iletişim balonu
+💭	düşünce balonu	düşünce balonu|balon|çizgi roman|düşünce
+💤	zzz	zzz|çizgi roman|duygu|horlama|uyuma|Zzz
+👋	el sallama	el sallama|el|sallama
+🤚	elinin tersini kaldırma	elinin tersini kaldırma|elinin tersi|kaldırma
+🖐️	parmaklar açık el kaldırma	parmaklar açık el kaldırma|avuç|beden|el|parmak
+✋	el kaldırma	el kaldırma|havada el
+🖖	Vulkan selamı	Vulkan selamı|beden|el|parmak|spock|vulcan selamı|vulkan
+👌	tamam işareti	tamam işareti|el|işaret|Tamam|Tamam el işareti
+🤌	kıstırma hareketi yapan parmaklar	kıstırma hareketi yapan parmaklar|bravo|çok güzel|harika|lezzetli|parmaklar
+🤏	kıstırma hareketi yapan el	kıstırma hareketi yapan el|azıcık|bir tutam
+✌️	zafer işareti	zafer işareti|oleey|zafer|zafer eli
+🤞	şans dileme	şans dileme|çapraz|el|parmak|şans
+🤟	seni seviyorum işareti	seni seviyorum işareti|el|SS
+🤘	boynuz işareti	boynuz işareti|beden|boynuz|el|parmak|rock
+🤙	beni ara işareti	beni ara işareti|ara|el
+👈	elinin tersiyle solu gösteren işaret parmağı	elinin tersiyle solu gösteren işaret parmağı|elin arkası|işaret parmağı|parmak|solu gösteren parmak
+👉	elinin tersiyle sağı gösteren işaret parmağı	elinin tersiyle sağı gösteren işaret parmağı|elin arkası|işaret parmağı|parmak|sağı gösteren parmak
+👆	elinin tersiyle yukarıyı gösteren işaret parmağı	elinin tersiyle yukarıyı gösteren işaret parmağı|elin arkası|işaret parmağı|parmak|yukarıyı gösteren parmak
+🖕	orta parmak	orta parmak|beden|el|parmak
+👇	elinin tersiyle aşağıyı gösteren işaret parmağı	elinin tersiyle aşağıyı gösteren işaret parmağı|aşağıyı gösteren parmak|elin arkası|işaret parmağı|parmak
+☝️	yukarıyı gösteren işaret parmağı	yukarıyı gösteren işaret parmağı|beden|el|gösterme|işaret parmağı|parmak|yukarı
+👍	baş parmak yukarıda	baş parmak yukarıda|baş parmak|el|işaret|yukarı
+👎	baş parmak aşağıda	baş parmak aşağıda|aşağı|baş parmak|el|işaret
+✊	yumruk kaldırma	yumruk kaldırma|havada yumruk
+👊	yaklaşan yumruk	yaklaşan yumruk|el|yumruk
+🤛	sola bakan yumruk	sola bakan yumruk|sola doğru|yumruk
+🤜	sağa bakan yumruk	sağa bakan yumruk|sağa doğru|yumruk
+👏	el çırpma	el çırpma|çırpma|eller|işaret
+🙌	eller havaya	eller havaya|her iki el|kutlama|kutlamak için iki eli birden kaldırma
+👐	eller açık	eller açık|açık|el|eller açık işareti|işaret
+🤲	iki avuç açık	iki avuç açık|dua eden eller
+🤝	el sıkışma	el sıkışma|anlaşma|el|sallama|toplantı
+🙏	birleşen eller	birleşen eller|dua|dua etme|el|hareket
+✍️	yazı yazan el	yazı yazan el|beden|el|yazma
+💅	oje sürme	oje sürme|kozmetik|manikür|oje|tırnak
+🤳	selfie	selfie|kamera|telefon
+💪	pazı	pazı|çizgi roman|esnek|güçlü|kas|kas esnetme
+🧠	beyin	beyin|zeki
+👀	gözler	gözler|yüz
+👁️	göz	göz|beden
+👅	dil	dil|gövde|yüz
+👄	ağız	ağız|dudaklar|gövde|yüz
+👶	bebek	bebek|kişiler
+🧒	çocuk	çocuk|genç|kişi
+👦	erkek çocuk	erkek çocuk|kişiler
+👧	kız çocuk	kız çocuk|genç|kişiler
+🧑	yetişkin	yetişkin|kişi
+👨	erkek	erkek|kişiler
+👩	kadın	kadın|kişiler
+🧓	yaşlı yetişkin	yaşlı yetişkin|kişi|yaşlı
+👴	yaşlı erkek	yaşlı erkek|erkek|kişiler|yaşlı
+👵	yaşlı kadın	yaşlı kadın|kadın|kişiler|yaşlı
+🙍	somurtma	somurtma|hareket|kişi|somurtan kişi
+🙎	darılma	darılma|darılan kişi|hareket|kişi
+🙅	hayır hareketi	hayır hareketi|hareket|hayır|iyi değil|yasak|yüz
+🙆	tamam hareketi	tamam hareketi|hareket|oldu|yüz
+💁	elini yana yatırma	elini yana yatırma|bilgilendirme|kişiler|yardım
+🙋	elini kaldırma	elini kaldırma|el kaldıran kişi|hareket|kalkan el|kişi|mutlu
+🙇	başını öne eğme	başını öne eğme|eğilme|hareket|kişi|üzgünüm
+🤦	yüzünü eliyle kapama	yüzünü eliyle kapama|avuç|çileden çıkma|inanmama|yüz
+🤷	omuz silkme	omuz silkme|bilmeme|ilgisizlik|kararsız
+👮	polis memuru	polis memuru|görevli|kişiler|polis
+🕵️	dedektif	dedektif|casus|hafiye
+💂	muhafız	muhafız|bekçi|kişiler
+👷	inşaat işçisi	inşaat işçisi|inşaat|işçi|kişiler
+🤴	prens	prens
+👸	prenses	prenses|kişiler|peri masalı
+🧙	büyücü	büyücü|cadı|sihirbaz
+🧚	peri	peri|Oberon|Puck|Titania
+🧛	vampir	vampir|Drakula|hortlak
+🧜	balık insan	balık insan
+🧝	elf	elf|sihirli
+🧞	cin	cin
+🧟	zombi	zombi|hortlak|yürüyen ölü
+🏃	koşan kişi	koşan kişi|koşu|maraton|spor
+💃	dans eden kadın	dans eden kadın|dans|kişiler
+🕺	dans eden adam	dans eden adam|adam|dans
+👯	tavşan kulaklı kişiler	tavşan kulaklı kişiler|dansçı|parti|tavşan kulaklar
+🧘	lotus pozisyonundaki kişi	lotus pozisyonundaki kişi|meditasyon|yoga
+🛌	yatakta yatan kişi	yatakta yatan kişi|otel|uyuma
+👪	aile	aile|anne|baba|çocuk|kişiler
+👫	el ele tutuşan erkek ve kadın	el ele tutuşan erkek ve kadın|çift|el ele tutuşan|erkek|kadın
+🐶	köpek yüzü	köpek yüzü|hayvan|köpek|yüz
+🐱	kedi yüzü	kedi yüzü|hayvan|kedi|yüz
+🐭	fare yüzü	fare yüzü|fare|hayvan|yüz
+🐹	hamster	hamster|evcil hayvan|yüz
+🐰	tavşan yüzü	tavşan yüzü|hayvan|tavşan|yüz
+🦊	tilki	tilki|yüz
+🐻	ayı	ayı|yüz
+🐼	panda	panda|yüz
+🐨	koala	koala|hayvan|koala ayısı
+🐯	kaplan yüzü	kaplan yüzü|kaplan|yüz
+🦁	aslan	aslan|aslan yüzü|burç|yüz
+🐮	inek yüzü	inek yüzü|hayvan|inek|yüz
+🐷	domuz yüzü	domuz yüzü|domuz|hayvan|yüz
+🐸	kurbağa	kurbağa|yüz
+🐵	maymun yüzü	maymun yüzü|hayvan|maymun|yüz
+🙈	görmedim	görmedim|görmeyen maymun|maymun
+🙉	duymadım	duymadım|duymayan maymun|maymun
+🙊	bilmiyorum	bilmiyorum|maymun|söylemeyen maymun
+🐔	tavuk	tavuk|kuş
+🐧	penguen	penguen|hayvan
+🐦	kuş	kuş|hayvan
+🐤	civciv	civciv|hayvan|piliç|tavuk|yavru
+🦆	ördek	ördek|kuş
+🦅	kartal	kartal|kuş
+🦉	baykuş	baykuş|bilge|kuş
+🦇	yarasa	yarasa|hayvan|vampir
+🐺	kurt	kurt|yüz
+🐗	yaban domuzu	yaban domuzu|domuz
+🐴	at yüzü	at yüzü|at|hayvan|yüz
+🦄	tek boynuzlu at	tek boynuzlu at|unicorn|yüz
+🐝	bal arısı	bal arısı|arı|hayvan
+🐛	tırtıl	tırtıl|böcek|hayvan|kırkayak
+🦋	kelebek	kelebek|böcek|şirin
+🐌	salyangoz	salyangoz
+🐞	uğur böceği	uğur böceği|böcek|hanım|hanımböceği|hayvan
+🐜	karınca	karınca|böcek
+🕷️	örümcek	örümcek|böcek
+🐢	kaplumbağa	kaplumbağa|hayvan
+🐍	yılan	yılan|hayvan
+🦎	kertenkele	kertenkele|sürüngen
+🦖	T-Rex	T-Rex|Tyrannosaurus Rex
+🐙	ahtapot	ahtapot|hayvan
+🦑	mürekkep balığı	mürekkep balığı|yiyecek|yumuşakçalar sınıfı
+🦀	yengeç	yengeç|burç|ıstakoz
+🐠	tropikal balık	tropikal balık|balık|hayvan
+🐬	yunus	yunus|hayvan
+🐳	su püskürten balina	su püskürten balina|balina|hayvan|su püskürten
+🦈	köpek balığı	köpek balığı|balık
+🐊	timsah	timsah|hayvan
+🐘	fil	fil
+🦒	zürafa	zürafa|noktalar|puanlar
+🐪	deve	deve|hayvan|hecin devesi|hörgüç
+🐿️	sincap	sincap
+🦔	kirpi	kirpi|dikenli
+🌵	kaktüs	kaktüs|bitki
+🎄	Noel ağacı	Noel ağacı|ağaç|kutlama
+🌲	yaprak dökmeyen ağaç	yaprak dökmeyen ağaç|ağaç|yaprak dökmeyen
+🌳	yaprak döken ağaç	yaprak döken ağaç|ağaç|yaprak döken
+🌴	palmiye ağacı	palmiye ağacı|ağaç|palmiye
+🌱	filizlenme	filizlenme|fide|genç
+🌿	ot	ot|yaprak
+☘️	yonca	yonca|bitki
+🍀	dört yapraklı yonca	dört yapraklı yonca|dört|şanslı|yaprak|yonca
+🍁	akçaağaç yaprağı	akçaağaç yaprağı|düşen yaprak|yaprak
+🍂	düşen yapraklar	düşen yapraklar|düşen|düşmüş|yaprak|yapraklar
+🍄	mantar	mantar|bitki
+🌷	lale	lale|bitki|çiçek
+🌹	gül	gül|bitki|çiçek
+🥀	solmuş çiçek	solmuş çiçek|çiçek|solmuş
+🌺	çingülü	çingülü|bitki|çiçek|hatmi çiçeği
+🌸	kiraz çiçeği	kiraz çiçeği|çiçek|çiçek izleme|kiraz
+🌼	çiçek açma	çiçek açma|bitki|çiçek
+🌻	ayçiçeği	ayçiçeği|bitki|çiçek|güneş
+🌞	güneş yüz	güneş yüz|güneş|yüz
+🌝	dolunay yüzü	dolunay yüzü|ay|dolu|dolunay|yüz|yüzü olan ay|yüzü olan dolunay
+🌙	hilal	hilal|ay
+⭐	yıldız	yıldız|beyaz orta yıldız
+🌟	parıldayan yıldız	parıldayan yıldız|kıvılcım|parıldama|pırıltı|yıldız
+✨	parıltılar	parıltılar|*|parıltı|pırıltı|yıldız
+⚡	yüksek voltaj	yüksek voltaj|işaret|tehlike|voltaj|yüksek|yüksek voltaj işareti|yüksek voltaj tehlikesi
+🔥	ateş	ateş|alev
+🌈	gökkuşağı	gökkuşağı|hava durumu|yağmur
+☀️	güneş	güneş|aydınlık|güneşli|hava durumu|ışık|uzay
+⛅	bulutlar ardındaki güneş	bulutlar ardındaki güneş|bulut|bulutlu güneş|güneş
+☁️	bulut	bulut|hava durumu
+🌧️	yağmur bulutu	yağmur bulutu|bulut|hava durumu|yağmur
+⛈️	şimşek ve yağmurlu bulut	şimşek ve yağmurlu bulut|bulut|gökgürültüsü|hava durumu|yağmur
+❄️	kar tanesi	kar tanesi|hava durumu|kar|soğuk
+☃️	kardan adam	kardan adam|hava durumu|kar|soğuk
+🌊	dalga	dalga|okyanus dalgası|su dalgası
+💧	damlacık	damlacık|çizgi roman|ter|terli
+🌍	yerkürede Avrupa-Afrika	yerkürede Avrupa-Afrika|Afrika|Avrupa|dünya
+🍏	yeşil elma	yeşil elma|elma|meyve|yeşil
+🍎	kırmızı elma	kırmızı elma|elma|kırmızı|meyve
+🍐	armut	armut|meyve
+🍊	mandalina	mandalina|meyve|portakal
+🍋	limon	limon|meyve|narenciye
+🍌	muz	muz|meyve
+🍉	karpuz	karpuz|meyve
+🍇	üzüm	üzüm|meyve
+🍓	çilek	çilek|meyve|yumuşak meyve
+🫐	yaban mersini	yaban mersini|dağ mersini|mavi|mersin
+🍒	kiraz	kiraz|meyve
+🍑	şeftali	şeftali|meyve
+🥭	mango	mango|meyve|tropikal
+🍍	ananas	ananas|meyve
+🥥	Hindistan cevizi	Hindistan cevizi|palmiye|pina colada
+🥝	kivi	kivi|meyve|yiyecek
+🍅	domates	domates|meyve|sebze
+🥑	avokado	avokado|meyve|yiyecek
+🍆	patlıcan	patlıcan|sebze
+🥔	patates	patates|sebze|yiyecek
+🥕	havuç	havuç|sebze|yiyecek
+🌽	mısır koçanı	mısır koçanı|başak
+🌶️	acı biber	acı biber|acı|biber|bitki
+🥒	salatalık	salatalık|sebze|turşu|yiyecek
+🥦	brokoli	brokoli|yabani lahana
+🧄	sarımsak	sarımsak|baharat
+🧅	soğan	soğan|baharat
+🥜	yer fıstığı	yer fıstığı|fındık|fıstık|sebze|yiyecek
+🍞	ekmek	ekmek|ekmek dilimi|restoran
+🥐	kruvasan	kruvasan|ay çöreği|ekmek|fransız|yiyecek
+🥖	baget ekmek	baget ekmek|baget|ekmek|fransız|yiyecek
+🥨	pretzel	pretzel|burgu
+🧀	peynir dilimi	peynir dilimi|peynir
+🥚	yumurta	yumurta|yiyecek
+🍳	yemek pişirme	yemek pişirme|pişirme|restoran
+🥓	domuz pastırması	domuz pastırması|et|yiyecek
+🥩	parça et	parça et|biftek|kuşbaşı|sote|steak
+🍗	tavuk butu	tavuk butu|but|restoran|tavuk
+🍖	kemikli et	kemikli et|restoran
+🌭	sosisli sandviç	sosisli sandviç|hot dog|sosis
+🍔	hamburger	hamburger|restoran
+🍟	patates kızartması	patates kızartması|kızartma patates|restoran
+🍕	pizza dilimi	pizza dilimi|dilim|pizza|restoran
+🥪	sandviç	sandviç|ekmek
+🌮	tako	tako|Meksika sandviçi
+🌯	burito	burito|Meksika dürümü
+🥗	yeşil salata	yeşil salata|salata|yeşil|yiyecek
+🍝	spagetti	spagetti|makarna|restoran
+🍜	erişte	erişte|buharda pişmiş|noodle|noodle tabağı|restoran|tabak
+🍲	yemek tenceresi	yemek tenceresi|restoran|tencere yemeği
+🍛	körili pilav	körili pilav|köri|pirinç|restoran
+🍣	suşi	suşi|restoran
+🍱	bento	bento|bento paketi|paket|restoran
+🥟	mantı	mantı|empanada|gyōza|jiaozi|pierogi|potsticker
+🍤	kızarmış karides	kızarmış karides|karides|restoran
+🍙	pirinç topu	pirinç topu|onigiri|pirinç|restoran
+🍚	pilav	pilav|pirinç|restoran
+🍦	yumuşak dondurma	yumuşak dondurma|dondurma|krema|restoran
+🍩	donut	donut|donat|doughnut|restoran
+🍪	kurabiye	kurabiye|restoran
+🎂	doğum günü pastası	doğum günü pastası|doğum günü|kutlama|pasta
+🍰	pasta dilimi	pasta dilimi|dilim pasta|pasta|restoran
+🧁	cupcake	cupcake|fırın|kapkek|tatlı|top kek
+🍫	çikolata	çikolata|bar|çikolata barı|restoran
+🍬	şekerleme	şekerleme|restoran
+🍭	lolipop	lolipop|restoran|şekerleme
+🍯	bal kabı	bal kabı|bal|kap|restoran
+🍼	biberon	biberon|içecek|şişe|süt
+🥛	süt bardağı	süt bardağı|bardak|içecek|süt
+☕	sıcak içecek	sıcak içecek|çay|dumanı tüten|içecek|kahve|sıcak
+🍵	çay fincanı	çay fincanı|çay|içecek
+🍶	sake	sake|bar|fincan|içecek|restoran|sake şişesi ve fincanı|şişe
+🍾	patlayan mantarlı şişe	patlayan mantarlı şişe|bar|içki|mantar|şişe
+🍷	şarap kadehi	şarap kadehi|bar|bardak|bardak şarap|içecek|kadeh|şarap bardağı
+🍸	kokteyl kadehi	kokteyl kadehi|bar|kokteyl bardağı|restoran
+🍹	tropik içecek	tropik içecek|bar|içecek|restoran|tropik
+🍺	bira kupası	bira kupası|bar|kupa|restoran
+🍻	bira kupaları tokuşturma	bira kupaları tokuşturma|bar|bira|kupa|kupalar|restoran
+🥂	kadeh tokuşturma	kadeh tokuşturma|bardak|içecek|kutlama|tokuşturma
+🥃	kısa ve geniş bardak	kısa ve geniş bardak|bardak|kısa ve geniş|likör|tek içki|viski
+🧃	içecek kutusu	içecek kutusu|kutu meyve suyu
+🧉	mate çayı	mate çayı|içecek
+🧊	buz küpü	buz küpü|aysberg|soğuk
+⚽	futbol topu	futbol topu|futbol|top
+🏀	basketbol	basketbol|basketbol potası|pota|spor|top
+🏈	amerikan futbolu	amerikan futbolu|amerikan|spor|top
+⚾	beyzbol	beyzbol|top
+🎾	tenis	tenis|spor|tenis raketi ve topu|tenis topu|top
+🏐	voleybol	voleybol|maç|top
+🏉	ragbi	ragbi|futbol topu|spor|top
+🎱	bilardo	bilardo|oyun|sekiz top
+🏓	masa tenisi	masa tenisi|maç|pinpon|raket|top
+🏸	badminton	badminton|maç|raket|tüylü top
+🏒	buz hokeyi	buz hokeyi|buz|disk|hokey|maç|sopa
+🥅	kale ağı	kale ağı|ağ|kale|spor
+⛳	delikteki bayrak	delikteki bayrak|delik|golf|golf bayrağı
+🏹	ok ve yay	ok ve yay|araç|burç|ok|okçu|silah|yay
+🎣	olta	olta|balık|dinlenme|eğlence|kamış|kamış olta ve balık
+🥊	boks eldiveni	boks eldiveni|boks|eldiven|spor
+🥋	dövüş sporu forması	dövüş sporu forması|dövüş sporu|forma|judo|karate|spor|tekvando
+⛸️	buz pateni	buz pateni|buz|paten
+🎿	kayak	kayak|bot|kayak ve bot|spor
+🛷	kızak	kızak
+🏂	snowbordçu	snowbordçu|snowboard|snowboard yapmak|spor
+🏋️	ağırlık kaldıran kişi	ağırlık kaldıran kişi|ağırlık|halter
+🤸	perende atan kişi	perende atan kişi|birey|jimnastik|spor|yanlamasına takla
+⛹️	top sektiren kişi	top sektiren kişi|top
+🤺	eskrimci	eskrimci|birey|eskrim|kılıç|spor
+🏇	at yarışı	at yarışı|at|jokey|spor|yarış|yarış atı
+🏊	yüzen kişi	yüzen kişi|spor|yüzme
+🏄	sörf yapan kişi	sörf yapan kişi|sörfçü|spor
+🚴	bisiklet süren kişi	bisiklet süren kişi|bisiklet
+🏆	zafer kupası	zafer kupası|ödül
+🥇	birincilik madalyası	birincilik madalyası|altın|birinci|madalya
+🥈	ikincilik madalyası	ikincilik madalyası|gümüş|ikinci|madalya
+🥉	üçüncülük madalyası	üçüncülük madalyası|bronz|madalya|üçüncü
+🏅	spor madalyası	spor madalyası|madalya
+🎖️	askeri madalya	askeri madalya|askeri|kutlama|madalya
+🎗️	anma kurdelesi	anma kurdelesi|anma|kurdele|kutlama
+🎫	bilet	bilet|giriş
+🎟️	giriş bileti	giriş bileti|bilet|giriş
+🎪	sirk çadırı	sirk çadırı|çadır|eğlence
+🎭	sahne sanatları	sahne sanatları|eğlence|performans|performans sanatı|sanat
+🎨	boya paleti	boya paleti|boya|palet|sanat|sanatçı|sanatçı paleti
+🎬	film tahtası	film tahtası|eğlence|film|tahta
+🎤	mikrofon	mikrofon|eğlence|Karaoke
+🎧	kulaklık	kulaklık|eğlence
+🎼	sol anahtarı	sol anahtarı|müzik|partisyon
+🎹	müzik klavyesi	müzik klavyesi|alet|klavye|müzik|müzik aleti
+🥁	davul	davul|müzik|tokmak
+🎷	saksafon	saksafon|alet|müzik|müzik aleti
+🎺	trompet	trompet|alet|müzik|müzik aleti
+🎸	gitar	gitar|alet|müzik|müzik aleti
+🎻	keman	keman|alet|müzik|müzik aleti
+🎲	oyun zarı	oyun zarı|oyun|zar
+♟️	piyon	piyon|harcanabilir|kullanılma|satranç
+🎯	tam isabet	tam isabet|hedef|hedefe isabet|isabet|oyun
+🎳	bovling	bovling|bovling topu|oyun|top
+🎮	video oyunu	video oyunu|kontrol cihazı|oyun|oyun kontrol cihazı
+🕹️	oyun çubuğu	oyun çubuğu|oyun|video oyunu
+🧩	yapboz parçası	yapboz parçası|ipucu|kenetleme|parça|puzzle|yapboz
+🎉	parti konfetisi	parti konfetisi|konfeti|kutlama|parti
+🎊	konfeti	konfeti|konfeti topu|kutlama|top
+🎈	balon	balon|kutlama
+🎁	paketlenmiş hediye	paketlenmiş hediye|kutlama|paketli|paketli hediye
+🎀	kurdele	kurdele|kutlama
+🎃	kabak fener	kabak fener|cadılar bayramı|fener|halloween|jack|kabak|kutlama
+🎆	havai fişek	havai fişek|kutlama
+🎇	fişek	fişek|havai fişek|kutlama
+🧨	maytap	maytap|dinamit|havai fişek|patlayıcı
+🚗	araba	araba|otomobil|taşıt
+🚕	taksi	taksi|taşıt
+🚙	cip	cip|araba|eğlence taşıtı|taşıt
+🚌	otobüs	otobüs|taşıt
+🚎	troleybüs	troleybüs|otobüs|taşıt|troley
+🏎️	yarış arabası	yarış arabası|araba|yarış
+🚓	polis arabası	polis arabası|devriye arabası|polis|taşıt
+🚑	ambulans	ambulans|taşıt
+🚒	itfaiye arabası	itfaiye arabası|araba|itfaiye kamyonu|taşıt|yangın
+🚐	minibüs	minibüs|otobüs|taşıt
+🚚	nakliye kamyonu	nakliye kamyonu|kamyon|taşıt
+🚜	traktör	traktör|taşıt
+🛴	ayakla sürülen skuter	ayakla sürülen skuter|ayak|skuter
+🚲	bisiklet	bisiklet|taşıt
+🛵	motorlu skuter	motorlu skuter|motor|skuter
+🏍️	motosiklet	motosiklet|yarış
+🚨	polis lambası	polis lambası|polis arabası|polis tepe lambası
+🚔	yaklaşan polis arabası	yaklaşan polis arabası|polis|polis arabası|taşıt
+🚍	yaklaşan otobüs	yaklaşan otobüs|otobüs|taşıt|yaklaşan
+🚘	yaklaşan araba	yaklaşan araba|araba|otomobil|taşıt|yaklaşan
+🚖	yaklaşan taksi	yaklaşan taksi|taksi|taşıt
+🚡	teleferik	teleferik|gondol|hava tramvayı|havadan yol|kablo yolu|taşıt|tramvay
+🚠	dağ teleferik hattı	dağ teleferik hattı|dağ|dağ teleferiği|kablo|taşıt|vagon
+🚟	asma demiryolu	asma demiryolu|asma|demiryolu|taşıt
+🚃	vagon	vagon|demir yolu|elektrik|elektrikli tren|taşıt|tramvay
+🚋	tramvay vagonu	tramvay vagonu|taşıt|tramvay|vagon
+🚞	dağ demiryolu	dağ demiryolu|dağ|dağ teleferiği|demiryolu|taşıt|vagon
+🚝	monoray	monoray|taşıt
+🚄	yüksek hızlı tren	yüksek hızlı tren|shinkansen|taşıt|tren
+🚅	yuvarlak uçlu yüksek hızlı tren	yuvarlak uçlu yüksek hızlı tren|mermi burunlu|mermi burunlu shinkansen|shinkansen|taşıt|tren
+🚈	hafif raylı	hafif raylı|demiryolu|hafif|taşıt
+🚂	buharlı lokomotif	buharlı lokomotif|lokomotif|taşıt|tren
+🚆	tren	tren|demiryolu|taşıt
+🚇	metro	metro|taşıt
+🚊	tramvay	tramvay|taşıt
+🚉	tren istasyonu	tren istasyonu|istasyon|tren
+✈️	uçak	uçak|taşıt
+🛫	kalkan uçak	kalkan uçak|check in|kalkış|taşıt|uçak
+🛬	inen uçak	inen uçak|iniş|inme|taşıt|uçak|varış
+🛩️	küçük uçak	küçük uçak|taşıt|uçak
+💺	koltuk	koltuk|sandalye
+🛰️	uydu	uydu|araç|uzay
+🚀	roket	roket|taşıt
+🛸	uçan daire	uçan daire|UFO
+🚁	helikopter	helikopter|taşıt
+🛶	kano	kano|bot
+⛵	yelkenli tekne	yelkenli tekne|deniz tatil yeri|tatil yeri|tekne|yat
+🚤	sürat teknesi	sürat teknesi|taşıt|tekne
+🛳️	yolcu gemisi	yolcu gemisi|gemi|taşıt|yolcu
+⛴️	feribot	feribot|tekne
+🚢	gemi	gemi|taşıt
+⚓	çıpa	çıpa|gemi|işaret
+⛽	akaryakıt istasyonu	akaryakıt istasyonu|benzin|istasyon|yakıt|yakıt pompası
+🚧	inşaat	inşaat|inşaat işareti|işaret
+🚦	dikey trafik ışıkları	dikey trafik ışıkları|dikey trafik ışığı|ışık|trafik|trafik sinyalleri
+🗺️	dünya haritası	dünya haritası|dünya|harita
+🗿	moyai heykeli	moyai heykeli|heykel|Moyai
+🗽	Özgürlük Heykeli	Özgürlük Heykeli|heykel|özgürlük
+🗼	Tokyo kulesi	Tokyo kulesi|kule|Tokyo
+🏰	şato	şato|bina|kale
+🏯	Japon şatosu	Japon şatosu|bina|kale|şato
+🏟️	stadyum	stadyum
+🎡	dönme dolap	dönme dolap|dolap|dönme|eğlence|eğlence parkı
+🎢	hız treni	hız treni|eğlence|eğlence parkı|hız|tren
+🎠	atlıkarınca	atlıkarınca|at|atlıkarınca atı|eğlence
+⛲	fıskiye	fıskiye|çeşme
+⛱️	sabit şemsiye	sabit şemsiye|güneş|hava durumu|şemsiye|yağmur
+🏖️	plaj ve şemsiye	plaj ve şemsiye|kumsal|plaj|şemsiye
+🏝️	ıssız ada	ıssız ada|ada|çöl
+🏜️	çöl	çöl
+🌋	yanardağ	yanardağ|dağ|volkan|yanardağ patlaması
+⛰️	dağ	dağ
+🏔️	karla kaplı dağ	karla kaplı dağ|dağ|kar|soğuk
+🗻	Fuji Dağı	Fuji Dağı|dağ
+🏕️	kamp	kamp|kamp yapma
+⛺	çadır	çadır|kamp yeri
+🏠	ev	ev|bina
+🏡	bahçeli ev	bahçeli ev|bahçe|bina
+🏢	ofis binası	ofis binası|bina
+🏥	hastane	hastane|bina
+🏦	banka	banka|bina
+🏨	otel	otel|bina
+🏪	sürekli açık market	sürekli açık market|bina|market|sürekli açık
+🏫	okul	okul|bina|okul binası
+⛪	kilise	kilise|din|haç|Hristiyan
+🕌	cami	cami|din|İslam|Müslüman
+🌃	yıldızlı gece	yıldızlı gece|gece|yıldızlar
+🌆	şehirde alacakaranlık	şehirde alacakaranlık|akşam|alacakaranlık|bina|gün batımı|manzara|şehir
+🌅	güneşin doğuşu	güneşin doğuşu|gün doğumu|güneş|sabah|sabah güneşi|şafak
+🌄	dağların arasından güneşin doğuşu	dağların arasından güneşin doğuşu|dağ|dağların ardında güneş|sabah güneşi
+🌉	gece vakti köprü	gece vakti köprü|gece
+⌚	kol saati	kol saati|saat
+📱	cep telefonu	cep telefonu|mobil telefon|telefon
+💻	dizüstü bilgisayar	dizüstü bilgisayar|bilgisayar|kişisel
+⌨️	klavye	klavye|bilgisayar
+🖥️	masaüstü bilgisayar	masaüstü bilgisayar|bilgisayar|masaüstü
+🖨️	yazıcı	yazıcı|bilgisayar
+🖱️	bilgisayar faresi	bilgisayar faresi|bilgisayar|düğme|fare
+💽	mini disk	mini disk|disk
+💾	disket	disket|floppy
+💿	optik disk	optik disk|CD|disk|DVD
+📀	dvd	dvd|blu-ray|disk
+📷	fotoğraf makinesi	fotoğraf makinesi|video
+📸	flaşlı fotoğraf makinesi	flaşlı fotoğraf makinesi|flaş|kamera|video
+📹	video kamera	video kamera|kamera|video
+🎥	film kamerası	film kamerası|eğlence|film|sinema
+📞	ahize	ahize|alıcı|telefon
+☎️	telefon	telefon
+📺	televizyon	televizyon|tv|video
+📻	radyo	radyo|video
+🎙️	stüdyo mikrofonu	stüdyo mikrofonu|mikrofon|müzik|stüdyo
+⏰	çalar saat	çalar saat|alarm|saat
+⏳	akan kum saati	akan kum saati|sayaç|zamanlayıcı
+📡	uydu anteni	uydu anteni|anten|çanak|iletişim|uydu
+🔋	pil	pil
+🔌	elektrik fişi	elektrik fişi|elektrik
+💡	ampul	ampul|bir fikrim var|çizgi roman|elektrik|ışık
+🔦	el feneri	el feneri|elektrik|ışık
+🕯️	mum	mum|ışık
+💸	kanatlı para	kanatlı para|banka|banknot|para|uçan banknot
+💵	dolar banknot	dolar banknot|banknot|dolar|döviz|para
+💶	euro banknot	euro banknot|avro|banknot|döviz|euro|para
+💰	para torbası	para torbası|çanta|dolar çantası|para
+💳	kredi kartı	kredi kartı|kart|kredi
+💎	mücevher	mücevher|elmas|mücevher taşı|romantizm
+⚖️	terazi	terazi|adalet|ağırlık|alet|burç|denge|ölçek
+🔧	somun anahtarı	somun anahtarı|araç|ingiliz anahtarı
+🔨	çekiç	çekiç|araç
+⚒️	çekiç ve kazma	çekiç ve kazma|alet|çekiç|kazma
+🛠️	çekiç ve somun anahtarı	çekiç ve somun anahtarı|alet|çekiç|çekiç ve ingiliz anahtarı|ingiliz anahtarı
+⛏️	kazma	kazma|alet|maden
+🔩	somun ve vida	somun ve vida|araç|somun|vida
+⚙️	dişli	dişli|alet
+🧲	mıknatıs	mıknatıs|at nalı|çekim|manyetik
+🔫	su tabancası	su tabancası|revolver|silah|tabanca
+💣	bomba	bomba|çizgi roman|duygu
+🔪	mutfak bıçağı	mutfak bıçağı|bıçak
+🗡️	hançer	hançer|bıçak|silah
+⚔️	çapraz kılıçlar	çapraz kılıçlar|çapraz|çarpı|çatma|kılıç|silah
+🛡️	kalkan	kalkan|silah
+🔮	kristal küre	kristal küre|fal|fal bakma|kristal|küre
+🧿	nazarlık	nazarlık|boncuk|kem göz|mavi boncuk|muska|nazar|tılsım
+💈	berber dükkanı	berber dükkanı|berber|berber işareti|işaret
+⚗️	imbik	imbik|alet|damıtıcı|kimya
+🔭	teleskop	teleskop|alet
+🔬	mikroskop	mikroskop|alet|bilim
+💊	hap	hap|doktor|ilaç
+💉	şırınga	şırınga|doktor|iğne|ilaç
+🧬	dna	dna|biyolog|evrim|gen|genetik|yaşam
+🦠	mikrop	mikrop|amip|bakteri|virüs
+🧪	deney tüpü	deney tüpü|bilim|deney|kimya|kimyacı|laboratuvar
+🌡️	termometre	termometre|hava durumu
+🧹	süpürge	süpürge|cadı|süpürme|temizlik
+🧺	sepet	sepet|çamaşır|çiftçilik|piknik
+🧻	kağıt rulosu	kağıt rulosu|kağıt havlu|tuvalet kağıdı
+🚽	klozet	klozet|tuvalet|WC
+🛁	banyo küveti	banyo küveti|banyo
+🔑	anahtar	anahtar|kilit|parola|şifre
+🗝️	eski anahtar	eski anahtar|anahtar|eski|ipucu|kilit
+🚪	kapı	kapı
+🛋️	kanepe ve lamba	kanepe ve lamba|kanepe|lamba|otel
+🛏️	yatak	yatak|otel|uyuma
+🧸	oyuncak ayı	oyuncak ayı|dolgu|oyun|oyuncak|pelüş
+🖼️	resimli çerçeve	resimli çerçeve|çerçeve|müze|resim|sanat|yağlı boya
+🛍️	alışveriş çantası	alışveriş çantası|alışveriş|çanta|otel
+🛒	alışveriş arabası	alışveriş arabası|alışveriş|araba|pazar arabası
+✉️	zarf	zarf|e-mail|e-posta|mektup
+📧	e-posta	e-posta|ileti|iletişim|mektup|posta
+📦	paket	paket|kutu
+📫	işareti yukarıda kapalı posta kutusu	işareti yukarıda kapalı posta kutusu|işaret|işareti kaldırılmış posta kutusu|kapalı|posta
+📝	not	not|iletişim|not defteri
+📄	yüzü yukarıda sayfa	yüzü yukarıda sayfa|doküman|ön yüz|ön yüzü görünen sayfa|sayfa
+📅	takvim	takvim|tarih
+📆	koparmalı takvim	koparmalı takvim|takvim
+📈	artış grafiği	artış grafiği|grafik|yukarı yönlü|yükselen grafik
+📉	iniş grafiği	iniş grafiği|alçalan grafik|aşağı yönlü|grafik
+📊	çubuk grafiği	çubuk grafiği|grafik
+📋	pano	pano
+📌	raptiye	raptiye|iğne
+📍	yuvarlak raptiye	yuvarlak raptiye|iğne|raptiye
+📎	ataş	ataş|klips
+✂️	makas	makas|alet
+🗑️	çöp sepeti	çöp sepeti
+🔒	kilit	kilit|kapalı kilit
+🔓	açık kilit	açık kilit|açık|kilidini açma|kilit
+🔐	anahtarlı kapalı kilit	anahtarlı kapalı kilit|anahtarlı kilit|güvenli
+📚	kitaplar	kitaplar|kitap
+📖	açık kitap	açık kitap|kitap
+🔗	bağlantı işareti	bağlantı işareti|bağlantılar|iki halka
+✏️	kurşun kalem	kurşun kalem
+🖊️	kalem	kalem|tükenmez kalem
+🔍	sola dönük büyüteç	sola dönük büyüteç|arama|cam|solu gösteren|solu gösteren büyüteç
+🔎	sağa dönük büyüteç	sağa dönük büyüteç|arama|cam|sağı gösteren|sağı gösteren büyüteç
+✅	onay işareti düğmesi	onay işareti düğmesi|✓|düğme|işaret|onay
+☑️	seçilmiş onay kutusu	seçilmiş onay kutusu|✓|kutu|kutulu|onay|seçili onay işareti
+✔️	onay işareti	onay işareti|✓|işaret|onay
+❌	çarpı işareti	çarpı işareti|×|çarpı|çarpma|iptal|işaret|x
+❎	çarpı işareti düğmesi	çarpı işareti düğmesi|×|kare|x
+➕	artı	artı|+|artı işareti|işaret|matematik
+➖	eksi	eksi|-|−|eksi işareti|işaret|matematik
+➗	bölü işareti	bölü işareti|÷|bölü|işaret|matematik
+✖️	çarpım işareti	çarpım işareti|×|çarpım|çarpma|iptal|işaret|x
+♾️	sonsuz	sonsuz|evrensel|sınırsız|sonsuzluk
+❓	kırmızı soru işareti	kırmızı soru işareti|?|işaret|noktalama|soru|soru işareti
+❔	beyaz soru işareti	beyaz soru işareti|?|işaret|noktalama|soru
+❗	kırmızı ünlem işareti	kırmızı ünlem işareti|!|noktalama|ünlem|ünlem işareti
+❕	beyaz ünlem işareti	beyaz ünlem işareti|!|işaret|noktalama|ünlem
+‼️	çift ünlem	çift ünlem|!|!!|işaret|noktalama|ünlem
+⁉️	ünlemli soru işareti	ünlemli soru işareti|!|!?|?|işaret|noktalama|soru|ünlem
+⚠️	uyarı işareti	uyarı işareti|işaret|uyarı
+🚫	girmek yasak	girmek yasak|Girilmez|işaret
+⛔	girilmez	girilmez|Girilmez|hayır|işaret|yasak
+📛	ad rozeti	ad rozeti|ad|rozet
+🔞	18 yaş altı yasak	18 yaş altı yasak|18|18 yaş altı|18 yaş altı yasaktır
+📵	cep telefonu yasak	cep telefonu yasak|çağrı yapılmaz|mobil|telefon
+🚭	sigara içilmez	sigara içilmez|duman|tütün|yasak
+♻️	geri dönüşüm simgesi	geri dönüşüm simgesi|evrensel|geri dönüşüm|işaret|koyu renk evrensel geri dönüşüm simgesi
+🔰	Japonca yeni başlayan sembolü	Japonca yeni başlayan sembolü|Japonca|yeni başlayan|yeşil ve sarı|yeşil ve sarı yaprak
+💠	içinde noktalı karo	içinde noktalı karo|baklava|çizgi roman|geometrik|içinde noktalı baklava şekli|karo
+🌀	siklon	siklon|baş dönmesi|hortum|tayfun
+🔴	kırmızı daire	kırmızı daire|büyük kırmızı çember|çember|kırmızı
+🟠	turuncu daire	turuncu daire|daire|turuncu
+🟡	sarı daire	sarı daire|daire|sarı
+🟢	yeşil daire	yeşil daire|daire|yeşil
+🔵	mavi daire	mavi daire|büyük mavi çember|çember|mavi
+🟣	mor daire	mor daire|daire|mor
+⚫	siyah daire	siyah daire|daire|geometri
+⚪	beyaz daire	beyaz daire|daire|geometri
+🟥	kırmızı kare	kırmızı kare|kare|kırmızı
+🟩	yeşil kare	yeşil kare|kare|yeşil
+🟦	mavi kare	mavi kare|kare|mavi
+⬛	büyük siyah kare	büyük siyah kare|geometri|kare
+⬜	büyük beyaz kare	büyük beyaz kare|geometri|kare
+🔶	büyük turuncu karo	büyük turuncu karo|karo|turuncu
+🔷	büyük mavi karo	büyük mavi karo|karo|mavi
+🔺	yukarı bakan kırmızı üçgen	yukarı bakan kırmızı üçgen|kırmızı|üçgen|yukarı kırmızı üçgen
+🔻	aşağı bakan kırmızı üçgen	aşağı bakan kırmızı üçgen|aşağı kırmızı üçgen|kırmızı|üçgen
+➡️	sağ ok	sağ ok|ana yön|doğu|ok|yön
+⬅️	sol ok	sol ok|ana yön|batı|ok|yön
+⬆️	yukarı ok	yukarı ok|ana yön|kuzey|ok|yön|yukarı yönlü ok
+⬇️	aşağı ok	aşağı ok|ana yön|aşağı|aşağı yönlü ok|güney|ok|yön
+↗️	sağ yukarı ok	sağ yukarı ok|ara yön|kuzey doğu|ok|yön
+↘️	sağ aşağı ok	sağ aşağı ok|ara yön|güney doğu|ok|yön
+↙️	sol aşağı ok	sol aşağı ok|ara yön|güney batı|ok|yön
+↖️	sol yukarı ok	sol yukarı ok|ara yön|kuzey batı|ok|yön
+↕️	yukarı ve aşağı ok	yukarı ve aşağı ok|ok
+↔️	sol ve sağ ok	sol ve sağ ok|ok
+🔄	saat yönünün tersinde dönen oklar	saat yönünün tersinde dönen oklar|oklar|saat yönünün tersine|saat yönünün tersine dönen oklar
+🔃	saat yönünde dönen oklar	saat yönünde dönen oklar|oklar|saat yönünde dikey oklar|saat yönüne dönen oklar|yeniden yükle işareti
+🔙	geri oku	geri oku|ok|sol geri ok|sol ok
+🔚	bitiş oku	bitiş oku|ok|sol bitiş oku|sol ok
+🔛	açık oku	açık oku|ok|ünlem|ünlem işareti|ünlem işareti ve okla AÇIK
+🔜	yakında işareti	yakında işareti|ok|sağ okla Yakında|Yakında
+🔝	yukarı oku	yukarı oku|Yukarı|yukarı ok|yukarı okla Yukarı
+🆗	OK düğmesi	OK düğmesi|OK işareti|tamam|tamam işareti
+🆒	COOL düğmesi	COOL düğmesi|harika|hoş|serin|serin işareti
+🆕	NEW düğmesi	NEW düğmesi|işaret|yeni|Yeni işareti
+🆓	FREE düğmesi	FREE düğmesi|bedava|bedelsiz|işaret|ücretsiz|ücretsiz işareti
+🆙	UP! düğmesi	UP! düğmesi|işaret|YUKARI!|YUKARI! işareti
+🆘	SOS düğmesi	SOS düğmesi|işaret|SOS|SOS işareti|Yardım
+🔢	sayılar	sayılar|sayı girişi
+🔤	Latin alfabesi	Latin alfabesi|ABC|İngilizce|Latin|Latin alfabesiyle giriş
+#️⃣	tuş: #	tuş: #|tuş
+*️⃣	tuş: *	tuş: *|tuş
+0️⃣	tuş: 0	tuş: 0|tuş
+1️⃣	tuş: 1	tuş: 1|tuş
+2️⃣	tuş: 2	tuş: 2|tuş
+3️⃣	tuş: 3	tuş: 3|tuş
+4️⃣	tuş: 4	tuş: 4|tuş
+5️⃣	tuş: 5	tuş: 5|tuş
+6️⃣	tuş: 6	tuş: 6|tuş
+7️⃣	tuş: 7	tuş: 7|tuş
+8️⃣	tuş: 8	tuş: 8|tuş
+9️⃣	tuş: 9	tuş: 9|tuş
+🔟	tuş: 10	tuş: 10|tuş
+©️	telif hakkı işareti	telif hakkı işareti|c|telif hakkı
+®️	tescil işareti	tescil işareti|r|tescilli|tescilli işareti
+™️	ticari marka işareti	ticari marka işareti|işaret|ticari marka
+ℹ️	bilgi	bilgi|i harfi
+🔔	zil	zil|çan|kilise
+🔕	üzeri çizili zil	üzeri çizili zil|çan|iptal işaretli çan|ses yok
+📢	hoparlör	hoparlör|halka hitap|iletişim|megafon
+📣	megafon	megafon|iletişim|karşılama
+🎵	müzik notası	müzik notası|müzik|nota
+🎶	müzik notaları	müzik notaları|müzik|nota|notalar
+💲	dolar işareti	dolar işareti|dolar|koyu renk dolar işareti|para
+✳️	sekiz uçlu yıldız	sekiz uçlu yıldız|*|asterisk|yıldız
+❇️	parlama	parlama|*
+〰️	dalgalı çizgi	dalgalı çizgi|çizgi|dalgalı|uzun ses işareti
+➰	kıvrık döngü	kıvrık döngü|döngü|dönüş
+🏁	damalı bayrak	damalı bayrak|bayrak|damalı|spor|yarış
+🚩	üçgen bayrak	üçgen bayrak|işaret|konum|konum bilgisi işareti|üçgen işaret|üçgen konum işareti
+🏳️	beyaz bayrak	beyaz bayrak|bayrak
+🏴	siyah bayrak	siyah bayrak|bayrak
+🏳️‍🌈	gökkuşağı bayrağı	gökkuşağı bayrağı|bayrak|gökkuşağı
+🏴‍☠️	korsan bayrağı	korsan bayrağı|hazine|Jolly Roger|korsan|yağmacı

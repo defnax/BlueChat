@@ -1643,7 +1643,7 @@ bool BlueChatMainPage::runCommand(const QString &line)
 		showSystemNote(tr("Commands: %1").arg(QStringLiteral(
 		        "/me /notice /topic /name /welcome /kick /ban <nick> [10m|2h|1d|perm] [reason] /unban "
 		        "/mute <nick> [time] /unmute /voice /devoice /op /deop /admin /mode [+-mtiprLIc] [+k pass] [+l n] "
-		        "/slow <seconds|off> /invite <id> /whois /msg /clear /part /join <link>")));
+		        "/slow <seconds|off> /roll [count]d[sides] /invite <id> /whois /msg /clear /part /join <link>")));
 		return true;
 	}
 	showSystemNote(tr("Unknown command %1, try %2").arg("/" + cmd, QStringLiteral("/help")), true);

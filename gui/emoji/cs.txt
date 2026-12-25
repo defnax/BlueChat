@@ -1,0 +1,755 @@
+😀	zubící se obličej	zubící se obličej|smajlík|tvář|úšklebek|výraz
+😃	zubící se obličej s velkýma očima	zubící se obličej s velkýma očima|otevřený|smajlík|tvář|úsměv|ústa|výraz
+😄	zubící se obličej s usměvavýma očima	zubící se obličej s usměvavýma očima|oko|otevřený|smajlík|tvář|úsměv|ústa|výraz
+😁	rozzářený obličej s usměvavýma očima	rozzářený obličej s usměvavýma očima|oko|smajlík|tvář|úšklebek|úsměv|výraz
+😆	zubící se obličej s mžourajícíma očima	zubící se obličej s mžourajícíma očima|otevřený|smajlík|smích|spokojený|tvář|úsměv|ústa|výraz
+😅	zubící se obličej s kapkou potu	zubící se obličej s kapkou potu|otevřený|pot|smajlík|studený|tvář|úsměv|výraz
+🤣	obličej válející se smíchy	obličej válející se smíchy|smajlík|smích|tvář|válet|výraz
+😂	obličej slzící smíchy	obličej slzící smíchy|radost|slzy|smajlík|smích|tvář|výraz
+🙂	obličej s mírným úsměvem	obličej s mírným úsměvem|smajlík|tvář|úsměv|výraz
+🙃	převrácený obličej	převrácený obličej|smajlík|tvář|výraz|vzhůru nohama
+😉	mrkající obličej	mrkající obličej|mrknutí|smajlík|tvář|výraz
+😊	smějící se obličej s usměvavýma očima	smějící se obličej s usměvavýma očima|červenání|oko|ruměnec|smajlík|tvář|úsměv|výraz|zardění
+😇	usmívající se obličej se svatozáří	usmívající se obličej se svatozáří|anděl|fantasy|nevinný|pohádka|smajlík|svatozář|tvář|úsměv|výraz
+🥰	usmívající se obličej se třemi srdíčky	usmívající se obličej se třemi srdíčky|láska|zamilovanost|zbožňování
+😍	usmívající se obličej se srdíčky místo očí	usmívající se obličej se srdíčky místo očí|láska|oko|smajlík|srdce|tvář|úsměv|výraz
+🤩	obličej s hvězdami v očích	obličej s hvězdami v očích|hvězda|oči|šklebící|smajlík|tvář|výraz
+😘	obličej posílající polibek	obličej posílající polibek|polibek|pusa|smajlík|srdce|tvář|výraz
+😗	líbající obličej	líbající obličej|polibek|pusa|smajlík|tvář|výraz
+😚	líbající obličej se zavřenýma očima	líbající obličej se zavřenýma očima|oko|polibek|pusa|smajlík|tvář|výraz|zavřený
+😙	líbající obličej s usměvavýma očima	líbající obličej s usměvavýma očima|oko|polibek|pusa|smajlík|tvář|úsměv|výraz
+😋	olizující se obličej	olizující se obličej|chutný|lahodný|mňam|smajlík|tvář|úsměv|výraz
+😛	obličej s vyplazeným jazykem	obličej s vyplazeným jazykem|jazyk|smajlík|tvář|výraz
+😜	mrkající obličej s vypláznutým jazykem	mrkající obličej s vypláznutým jazykem|jazyk|mrknutí|oko|smajlík|tvář|vtip|výraz
+🤪	šílený obličej	šílený obličej|malé|oko|velké
+😝	mžourající obličej s vypláznutým jazykem	mžourající obličej s vypláznutým jazykem|chuť|děs|jazyk|oko|smajlík|tvář|výraz
+🤑	obličej s penězi na jazyku	obličej s penězi na jazyku|peníze|smajlík|tvář|ústa|výraz
+🤗	obličej s otevřenou náručí	obličej s otevřenou náručí|obejmout|objetí|smajlík|tvář|výraz
+🤭	obličej s dlaní před pusou	obličej s dlaní před pusou|ajaj|jejda|jéje|oj|oops|ouha|ups
+🤫	obličej s prstem na puse	obličej s prstem na puse|pst|pšt|ticho|tiše|tišit|utišit
+🤔	zamyšlený obličej	zamyšlený obličej|smajlík|tvář|výraz|zamyšlení
+🤐	obličej s pusou na zip	obličej s pusou na zip|smajlík|tvář|ústa|výraz|zip
+🤨	obličej se zvednutým obočím	obličej se zvednutým obočím|nedůvěra|skepse|skeptický
+😐	obličej s neutrálním výrazem	obličej s neutrálním výrazem|kamenná tvář|neutrální|smajlík|tvář|výraz
+😑	obličej bez výrazu	obličej bez výrazu|bez výrazu|prázdný výraz|smajlík|tvář|výraz
+😶	obličej bez úst	obličej bez úst|smajlík|tichý|tvář|ústa|výraz
+😏	ušklíbající se obličej	ušklíbající se obličej|drzost|drzý|smajlík|tvář|úšklebek|výraz
+😒	obličej se znuděným výrazem	obličej se znuděným výrazem|nešťastný|smajlík|tvář|výraz|znuděný
+🙄	obličej s očima v sloup	obličej s očima v sloup|koulející|oči|smajlík|tvář|v sloup|výraz
+😬	grimasa s vyceněnými zuby	grimasa s vyceněnými zuby|grimasa|smajlík|tvář|výraz
+🤥	obličej lháře	obličej lháře|lhát|pinocchio|smajlík|tvář|výraz
+😌	obličej s výrazem úlevy	obličej s výrazem úlevy|smajlík|tvář|úleva|výraz
+😔	obličej se skleslým výrazem	obličej se skleslým výrazem|skleslý|smajlík|trudnomyslný|trudomyslný|tvář|výraz|zádumčivý|zahloubaný
+😪	ospalý obličej	ospalý obličej|smajlík|spánek|tvář|výraz
+🤤	slintající obličej	slintající obličej|slina|slintání|slintat|smajlík|tvář|výraz
+😴	spící obličej	spící obličej|chrr|smajlík|spánek|tvář|výraz|zzz
+😷	obličej s lékařskou rouškou	obličej s lékařskou rouškou|doktor|lék|lékař|maska|nachlazený|nemocný|smajlík|tvář|výraz
+🤒	obličej s teploměrem	obličej s teploměrem|nemocný|smajlík|teploměr|tvář|výraz
+🤕	obličej s ovázanou hlavou	obličej s ovázanou hlavou|bolest|obvaz|smajlík|tvář|výraz|zranění
+🤢	obličej se znechuceným výrazem	obličej se znechuceným výrazem|smajlík|tvář|výraz|znechucení|zvracet
+🤮	zvracející obličej	zvracející obličej|smajlík|špatně|tvář|výraz|zvracet
+🤧	kýchající obličej	kýchající obličej|kýchat|smajlík|tvář|výraz
+🥵	rozpálený obličej	rozpálený obličej|horečka|horko|pocení|rudý obličej|vedro
+🥶	zmrzlý obličej	zmrzlý obličej|modrý obličej|mráz|promrzlý|rampouchy|zima
+🥴	zpitomělý obličej	zpitomělý obličej|líznutý|opilost|různě velké oči|závrať|zvlněná pusa
+😵	obličej s výrazem závrati	obličej s výrazem závrati|smajlík|tvář|výraz|závrať
+🤯	explodující hlava	explodující hlava|obličej|smajlík|šok|tvář|výbuch|výraz
+🤠	obličej s kovbojským kloboukem	obličej s kovbojským kloboukem|klobouk|kovboj|smajlík|tvář|výraz
+🥳	oslavující obličej	oslavující obličej|čepice|čepička|frkačka|oslava|párty
+😎	usmívající se obličej s brýlemi	usmívající se obličej s brýlemi|brýle|cool|frajer|jasno|oko|počasí|slunce|sluneční brýle|smajlík|tvář|úsměv|výraz
+🤓	obličej šprta	obličej šprta|geek|nerd|smajlík|šplhoun|šprt|tvář|výraz
+🧐	obličej s brýlovým monoklem	obličej s brýlovým monoklem|konvenční|prudérní|staromódní
+😕	zmatený obličej	zmatený obličej|smajlík|tvář|výraz|zmatený
+😟	ustaraný obličej	ustaraný obličej|obavy|smajlík|starost|tvář|výraz
+🙁	mírně zamračený obličej	mírně zamračený obličej|smajlík|tvář|výraz|zamračení
+☹️	zamračený obličej	zamračený obličej|smajlík|tvář|výraz|zamračení
+😮	obličej s otevřenou pusou	obličej s otevřenou pusou|otevřený|smajlík|soucit|tvář|ústa|výraz
+😯	obličej se zaraženým výrazem	obličej se zaraženým výrazem|překvapený|smajlík|tichý|tvář|výraz|zaražený
+😲	užaslý obličej	užaslý obličej|naprosto|ohromený|smajlík|šok|tvář|úplně|úžas|výraz
+😳	červenající se obličej	červenající se obličej|červenání|omámení|ruměnec|smajlík|tvář|výraz|zardění|zčervenání|zrudnutí
+🥺	prosebný obličej	prosebný obličej|milost|prosba|psí oči|slitování|žadonění
+😦	zamračený obličej s otevřenou pusou	zamračený obličej s otevřenou pusou|otevřený|smajlík|tvář|ústa|výraz|zamračení
+😧	obličej s úzkostným výrazem	obličej s úzkostným výrazem|nepříjemný|překvapení|smajlík|šok|trpící|tvář|utrápený|utrpení|úzkost|výraz|ztrápený
+😨	ustrašený obličej	ustrašený obličej|děs|smajlík|strach|tvář|výraz
+😰	úzkostný obličej se studeným potem	úzkostný obličej se studeným potem|modrá|otevřený|pot|smajlík|studený|tvář|ústa|uštvaný|výraz
+😥	smutný obličej s výrazem úlevy	smutný obličej s výrazem úlevy|smajlík|tvář|údiv|úleva|výraz|zklamání
+😢	plačící obličej	plačící obličej|pláč|slza|smajlík|smutek|tvář|výraz
+😭	zoufale plačící obličej	zoufale plačící obličej|nářek|pláč|slza|smajlík|smutek|tvář|výraz
+😱	obličej křičící hrůzou	obličej křičící hrůzou|děs|hrůza|munch|smajlík|strach|tvář|výkřik|výraz
+😖	obličej s pláčem na krajíčku	obličej s pláčem na krajíčku|naštvaný|překvapený|rozpačitý|smajlík|tvář|výraz|zatraceně|zmatený
+😣	obličej s umíněným výrazem	obličej s umíněným výrazem|smajlík|tvář|umíněnost|výraz|vytrvalost
+😞	zklamaný obličej	zklamaný obličej|smajlík|tvář|výraz|zklamání
+😓	sklíčený obličej se studeným potem	sklíčený obličej se studeným potem|pot|smajlík|studený|tvář|výraz
+😩	vyčerpaný obličej	vyčerpaný obličej|smajlík|tvář|únava|vyčerpání|výraz
+😫	unavený obličej	unavený obličej|smajlík|tvář|únava|výraz
+🥱	zívající obličej	zívající obličej|unavený|výraz|znuděný
+😤	obličej pouštějící páru nosem	obličej pouštějící páru nosem|frustrace|hněv|odfouknutí|rozhořčení|smajlík|triumf|tvář|vítězství|výdech|vyfouknutí|výraz|vztek|zloba|zlost
+😡	obličej s podrážděným výrazem	obličej s podrážděným výrazem|červený|hněv|naštvaný|nazlobený|podrážděný|rudý|smajlík|tvář|výraz|vztek|zloba|zlost|zuřivý
+😠	rozzlobený obličej	rozzlobený obličej|hněv|hněvivý|naštvaný|rozhněvaný|rozzlobený|smajlík|tvář|výraz|vztek|zloba|zlost|zuřivost|zuřivý
+🤬	obličej se symboly na puse	obličej se symboly na puse|klení|nadávající|nadávka
+😈	usmívající se obličej s rohy	usmívající se obličej s rohy|fantasy|pohádka|rohy|smajlík|tvář|úsměv|výraz
+👿	rozzlobený obličej s rohy	rozzlobený obličej s rohy|ďábel|démon|fantasy|pohádka|skřet|smajlík|tvář|výraz
+💀	lebka	lebka|pohádka|příšera|smajlík|smrt|tělo|tvář|výraz
+☠️	lebka a zkřížené hnáty	lebka a zkřížené hnáty|lebka|příšera|smajlík|smrt|tělo|tvář|výraz|zkřížené hnáty
+💩	hovínko	hovínko|hromádka|obrázek|příšera|smajlík|tvář|výkal|výraz
+🤡	klaunský obličej	klaunský obličej|klaun|smajlík|tvář|výraz
+👹	zlobr	zlobr|bytost|fantasy|japonský|lidožrout|obr|pohádka|příšera|smajlík|strašák|strašidlo|tvář|výraz
+👺	šotek	šotek|bytost|fantasy|japonský|pohádka|příšera|skřítek|smajlík|strašák|strašidlo|tvář|výraz
+👻	duch	duch|bytost|fantasy|pohádka|příšera|smajlík|strašidlo|tvář|výraz
+👽	mimozemšťan	mimozemšťan|bytost|fantasy|pohádka|příšera|smajlík|tvář|ufo|vesmír|výraz
+👾	mimozemská příšera	mimozemská příšera|bytost|fantasy|marťan|mimozemšťan|pohádka|příšera|smajlík|tvář|ufo|vesmír|vetřelec|výraz
+🤖	obličej robota	obličej robota|příšera|robot|smajlík|tvář|výraz
+😺	šklebící se kočičí obličej	šklebící se kočičí obličej|kočka|otevřený|smajlík|tvář|úšklebek|úsměv|ústa|výraz
+😸	šklebící se kočka s usměvavýma očima	šklebící se kočka s usměvavýma očima|kočka|oko|smajlík|tvář|úšklebek|úsměv|výraz
+😹	kočičí obličej slzící smíchy	kočičí obličej slzící smíchy|kočka|radost|slzy|smajlík|smích|tvář|výraz
+😻	usmívající se kočka se srdíčky místo očí	usmívající se kočka se srdíčky místo očí|kočka|láska|oko|smajlík|srdce|tvář|úsměv|výraz
+😼	kočičí obličej s jízlivým úsměvem	kočičí obličej s jízlivým úsměvem|ironie|jízlivý|kočka|smajlík|tvář|úsměv|výraz
+😽	líbající kočičí obličej	líbající kočičí obličej|kočka|oko|polibek|pusa|smajlík|tvář|výraz
+🙀	vyčerpaný kočičí obličej	vyčerpaný kočičí obličej|jej|kočka|překvapení|smajlík|tvář|uf|únava|vyčerpání|vyčerpaný|výraz
+😿	plačící kočičí obličej	plačící kočičí obličej|kočka|pláč|slza|smajlík|smutek|tvář|výraz
+😾	kočičí obličej s podrážděným výrazem	kočičí obličej s podrážděným výrazem|hněv|kočka|naštvaný|nazlobený|podráždění|podrážděný|smajlík|tvář|výraz|vztek|zloba|zlost|zuřivý
+❤️	rudé srdce	rudé srdce|srdce
+🧡	oranžové srdce	oranžové srdce|oranžová|srdce
+💛	žluté srdce	žluté srdce|srdce|žlutá
+💚	zelené srdce	zelené srdce|srdce|zelená
+💙	modré srdce	modré srdce|modrá|srdce
+💜	fialové srdce	fialové srdce|fialová|srdce
+🖤	černé srdce	černé srdce|černá|smutek|srdce|zkaženost|zlo
+🤍	bílé srdce	bílé srdce|bílá|srdce
+🤎	hnědé srdce	hnědé srdce|hnědá|srdce
+💔	zlomené srdce	zlomené srdce|srdce|zlomený|zlomit
+❣️	srdce jako vykřičník	srdce jako vykřičník|interpunkce|srdce|vykřičník|značka|znaménko
+💕	dvě srdce	dvě srdce|láska|srdce
+💞	srdce vířící v kole	srdce vířící v kole|kolo|otáčení|srdce|víření
+💓	bušící srdce	bušící srdce|bušení|puls|srdce|tep
+💗	rostoucí srdce	rostoucí srdce|nervozita|puls|rostoucí|srdce|vzrušení
+💖	jiskřící srdce	jiskřící srdce|jiskra|srdce|vzrušení
+💘	srdce se šípem	srdce se šípem|amor|amorek|láska|romance|romantika|šíp|srdce|střela
+💝	srdce s mašlí	srdce s mašlí|mašle|srdce|stuha|stužka|valentýn
+💯	sto bodů	sto bodů|100|plný|skóre|sto
+💢	japonský symbol hněvu	japonský symbol hněvu|hněv|komiks|manga|naštvaný|úder|vztek|žíly|zloba|zlost
+💥	srážka	srážka|bum|komiks|náraz
+💫	závrať	závrať|hvězda|hvězdičky|komiks
+💦	kapky potu	kapky potu|cákání|kapky|komiks|pot
+💨	spěch	spěch|běh|komiks
+💬	řečová bublina	řečová bublina|bublina|dialog|komiks|řeč
+💭	myšlenková bublina	myšlenková bublina|bublina|komiks|myšlenka
+💤	zzz	zzz|chrr|komiks|spánek|spát
+👋	mávající ruka	mávající ruka|mávání|mávat|ruka|tělo
+🤚	hřbet zvednuté ruky	hřbet zvednuté ruky|hřbet|ruka|zdvižená|zvednutá
+🖐️	ruka s roztaženými prsty	ruka s roztaženými prsty|prst|roztažené|ruka|tělo
+✋	zvednutá ruka	zvednutá ruka|ruka|tělo
+🖖	vulkánský pozdrav	vulkánský pozdrav|prst|ruka|spock|tělo|vulkán
+👌	gesto OK	gesto OK|OK|ruka|tělo
+🤌	špetka z pěti prstů	špetka z pěti prstů|gesto rukou|ironie|italské sarkastické gesto|otázka|prsty|sarkasmus|sevřené
+🤏	gesto „málo“	gesto „málo“|malé množství|špetka|troška
+✌️	gesto vítězství	gesto vítězství|ruka|tělo|v|vítězství
+🤞	zkřížené prsty	zkřížené prsty|prsty|ruka|štěstí|zkřížit
+🤟	gesto „miluji tě“	gesto „miluji tě“|gesto|láska|miluju|ruka
+🤘	gesto parohů	gesto parohů|paroháč|parohy|prst|rock|rohy|ruka|tělo
+🤙	gesto „zavolej mi“	gesto „zavolej mi“|ruka|zatelefonovat|zavolat|zavolej
+👈	ruka s prstem ukazujícím vlevo	ruka s prstem ukazujícím vlevo|hřbet ruky|prst|ruka|tělo|ukazováček|ukazovat
+👉	ruka s prstem ukazujícím vpravo	ruka s prstem ukazujícím vpravo|hřbet ruky|prst|ruka|tělo|ukazováček|ukazovat
+👆	ruka s prstem ukazujícím nahoru	ruka s prstem ukazujícím nahoru|hřbet ruky|nahoru|prst|ruka|tělo|ukazováček|ukazovat
+🖕	prostředníček	prostředníček|prst|ruka|tělo
+👇	ruka s prstem ukazujícím dolů	ruka s prstem ukazujícím dolů|dolů|hřbet ruky|prst|ruka|tělo|ukazováček|ukazovat
+☝️	ruka ukazující nahoru	ruka ukazující nahoru|nahoru|prst|ruka|tělo|ukazováček|ukazovat
+👍	palec nahoru	palec nahoru|+1|nahoru|palec|ruka|tělo
+👎	palec dolů	palec dolů|-1|dolů|palec|ruka|tělo
+✊	zvednutá pěst	zvednutá pěst|pěst|ruka|tělo|úder|zaťatá
+👊	namířená pěst	namířená pěst|pěst|ruka|tělo|úder|zaťatá
+🤛	pěst mířící doleva	pěst mířící doleva|doleva|pěst
+🤜	pěst mířící doprava	pěst mířící doprava|doprava|pěst
+👏	tleskající ruce	tleskající ruce|ruka|tělo|tleskat
+🙌	zvednuté ruce	zvednuté ruce|gesto|hurá|oslava|ruka|tělo|zdvižená|zvednutá
+👐	rozevřené dlaně	rozevřené dlaně|otevřený|ruka|tělo
+🤲	zdvižené dlaně vedle sebe	zdvižené dlaně vedle sebe|prosba
+🤝	stisk rukou	stisk rukou|podání|potřást|potřesení|ruka|rukou|ruky|seznámení|souhlas|stisk
+🙏	sepjaté ruce	sepjaté ruce|díky|gesto|modlitba|otázka|prosím|ruka|sepjaté|tělo|úklona
+✍️	píšící ruka	píšící ruka|psát|ruka|tělo
+💅	lak na nehty	lak na nehty|kosmetika|lak|manikúra|nehet|péče|tělo
+🤳	selfie	selfie|fotoaparát|selfíčko|telefon
+💪	zatnutý biceps	zatnutý biceps|biceps|obrázek|síla|sval|svaly|tělo
+🧠	mozek	mozek|inteligence|inteligentní
+👀	oči	oči|obličej|oko|tělo
+👁️	oko	oko|tělo
+👅	jazyk	jazyk|tělo
+👄	ústa	ústa|pusa|rty|tělo
+👶	nemluvně	nemluvně|batole|kojenec|malé dítě
+🧒	dítě	dítě|malé|neutrální
+👦	chlapec	chlapec|hoch|kluk
+👧	dívka	dívka|děvče|holka|panna|zvěrokruh
+🧑	dospělý člověk	dospělý člověk|člověk|dospělák|neutrální|osoba
+👨	muž	muž
+👩	žena	žena
+🧓	starší dospělý člověk	starší dospělý člověk|člověk|neutrální|osoba|stará|starý
+👴	starý muž	starý muž|muž|pán|senior|stařec|starý
+👵	stará žena	stará žena|paní|seniorka|stará|stařena|starý|žena
+🙍	zamračená osoba	zamračená osoba|výraz|zamračení
+🙎	podrážděná osoba	podrážděná osoba|podráždění|výraz
+🙅	gesto nesouhlasu	gesto nesouhlasu|gesto|ne|ruka|zákaz|zakázáno
+🙆	gesto souhlasu	gesto souhlasu|gesto|ok|ruka
+💁	osoba s dlaní vzhůru	osoba s dlaní vzhůru|concierge|drzost|informace|ironie|pomoc|poslíček|recepce|recepční|ruka|sarkasmus
+🙋	osoba se zvednutou rukou	osoba se zvednutou rukou|gesto|ruka|šťastný|zvednutá
+🙇	uklánějící se osoba	uklánějící se osoba|gesto|lítost|omluva|poklona|prosba|úcta|úklona
+🤦	osoba chytající se za hlavu	osoba chytající se za hlavu|čelo|chycení|dlaň|facepalm|hlava|nevíra|rozhořčení|smajlík|tvář|výraz|zoufalství
+🤷	osoba krčící rameny	osoba krčící rameny|nejistota|nerozhodnost|nevědomost|nevím|nezájem|pochybnost|pochyby|pokrčení|pokrčit|ramena
+👮	strážník	strážník|policajt|policie|policista
+🕵️	detektiv	detektiv|agent|čmuchal|inspektor|očko|špeh|špión|vyšetřovatel
+💂	gardista	gardista|stráž
+👷	dělník na stavbě	dělník na stavbě|helma|stavba
+🤴	princ	princ|fantasy|pohádka
+👸	princezna	princezna|fantasy|pohádka
+🧙	mág	mág|čaroděj|čarodějník|kouzelník
+🧚	víla	víla|duch|oberon|puk|skřítek|titánie
+🧛	obličej upíra	obličej upíra|drákula|nemrtvý|vampýr
+🧜	mořská bytost	mořská bytost|moře|mořská|mořský|muž|nymfa|panic|panna|postava
+🧝	obličej elfa	obličej elfa|elf|kouzelná|les|magie|postava
+🧞	duch z lahve	duch z lahve|aladin|duch|džin|lahev|lampa
+🧟	zombie	zombie|chodící|ghúl|mrtvá|mrtvola|mrtvý|nemrtvá|nemrtvý
+🏃	běžící osoba	běžící osoba|běh|maraton
+💃	tanečnice	tanečnice|tanec|žena
+🕺	tanečník	tanečník|muž|tanec
+👯	osoby se zaječími oušky	osoby se zaječími oušky|párty|tanec|tanečnice|tanečník|uši|zajíček
+🧘	osoba v lotosovém sedu	osoba v lotosovém sedu|jóga|lotos|lotosová|meditace|pozice
+🛌	osoba v posteli	osoba v posteli|hotel|spánek
+👪	rodina	rodina|dítě|matka|otec
+👫	muž a žena držící se za ruce	muž a žena držící se za ruce|držet|dvojice|muž|pár|ruka|žena
+🐶	hlava psa	hlava psa|domácí|mazlíček|pes|smajlík|tvář|výraz
+🐱	hlava kočky	hlava kočky|kočka|mazlíček|smajlík|tvář|výraz
+🐭	hlava myši	hlava myši|myš|smajlík|tvář|výraz
+🐹	hlava křečka	hlava křečka|domácí|křeček|smajlík|tvář|výraz
+🐰	hlava králíka	hlava králíka|domácí|králík|mazlíček|smajlík|tvář|ušák|výraz|zajíc
+🦊	hlava lišky	hlava lišky|hlava|liška|zvíře
+🐻	hlava medvěda	hlava medvěda|medvěd|smajlík|tvář|výraz
+🐼	hlava pandy	hlava pandy|panda|smajlík|tvář|výraz
+🐨	koala	koala|medvěd|medvídek
+🐯	hlava tygra	hlava tygra|smajlík|tvář|tygr|výraz
+🦁	hlava lva	hlava lva|lev|smajlík|tvář|výraz|zvěrokruh
+🐮	hlava krávy	hlava krávy|kráva|smajlík|tvář|výraz
+🐷	hlava prasete	hlava prasete|prase|smajlík|tvář|výraz
+🐸	hlava žáby	hlava žáby|smajlík|tvář|výraz|žába
+🐵	hlava opice	hlava opice|opice|smajlík|tvář|výraz
+🙈	opička „nic nevidím“	opička „nic nevidím“|gesto|ne|opice|smajlík|tvář|vidět|výraz|zákaz|zakázáno|zlo
+🙉	opička „nic neslyším“	opička „nic neslyším“|gesto|ne|opice|slyšet|smajlík|tvář|výraz|zákaz|zakázáno|zlo
+🙊	opička „nic nepovím“	opička „nic nepovím“|gesto|mluvit|ne|opice|smajlík|tvář|výraz|zákaz|zakázáno|zlo
+🐔	slepice	slepice|pták
+🐧	tučňák	tučňák|pták
+🐦	pták	pták|ptáček
+🐤	kuřátko	kuřátko|kuře|ptáček|pták
+🦆	kachna	kachna|kachnička|pták
+🦅	orel	orel|pták
+🦉	sova	sova|moudrost|pták
+🦇	netopýr	netopýr|upír|vampýr|zvíře
+🐺	hlava vlka	hlava vlka|smajlík|tvář|vlk|výraz
+🐗	kanec	kanec|divoké|kňour|prase
+🐴	hlava koně	hlava koně|kůň|smajlík|tvář|výraz
+🦄	hlava jednorožce	hlava jednorožce|jednorožec|smajlík|tvář|výraz
+🐝	včela	včela|hmyz
+🐛	housenka	housenka|hmyz
+🦋	motýl	motýl|hmyz|krásný
+🐌	hlemýžď	hlemýžď|šnek
+🐞	beruška	beruška|brouk|hmyz|sedmitečné|slunéčko
+🐜	mravenec	mravenec|hmyz
+🕷️	pavouk	pavouk|hmyz
+🐢	želva	želva|obojživelník
+🐍	had	had|hadonoš|plaz|zvěrokruh
+🦎	ještěrka	ještěrka|plaz
+🦖	tyranosaurus rex	tyranosaurus rex|dinosaurus|t-rex
+🐙	chobotnice	chobotnice|chobotnička|hlavonožec|krakatice|měkkýš
+🦑	oliheň	oliheň|hlavonožec|jídlo|kalamár|měkkýš|sépie
+🦀	krab	krab|rak|zvěrokruh
+🐠	tropická ryba	tropická ryba|ryba|tropický
+🐬	delfín	delfín|delfínek|skákající
+🐳	velryba stříkající vodu	velryba stříkající vodu|odfukující|smajlík|stříkající|tvář|velryba|vodotrysk|výraz
+🦈	žralok	žralok|ryba
+🐊	krokodýl	krokodýl|aligátor
+🐘	slon	slon
+🦒	žirafa	žirafa|fleky|skvrny
+🐪	velbloud jednohrbý	velbloud jednohrbý|dromedár|hrb|velbloud
+🐿️	veverka	veverka
+🦔	ježek	ježek|bodliny|ostny
+🌵	kaktus	kaktus|rostlina
+🎄	vánoční stromeček	vánoční stromeček|oslava|strom|svátek|svátky|vánoce
+🌲	jehličnatý strom	jehličnatý strom|rostlina|stálezelený|strom
+🌳	listnatý strom	listnatý strom|opadavý|rostlina|strom
+🌴	palma	palma|rostlina|strom
+🌱	výhonek	výhonek|klíček|klíčící|mladý|rostlina
+🌿	bylina	bylina|bylinka|list|lístek|rostlina
+☘️	trojlístek	trojlístek|jetel|rostlina
+🍀	čtyřlístek	čtyřlístek|4|čtyři|jetel|list|rostlina
+🍁	javorový list	javorový list|javor|list|padající|rostlina
+🍂	spadlý list	spadlý list|list|padající|rostlina
+🍄	houba	houba|muchomůrka
+🌷	tulipán	tulipán|květ|květina|rostlina
+🌹	růže	růže|květ|květina|rostlina
+🥀	zvadlá květina	zvadlá květina|květ|květina|uvadlá|uvadnutá|zvadnutá
+🌺	ibišek	ibišek|květ|květina|rostlina
+🌸	třešňový květ	třešňový květ|květ|květina|rostlina|třešeň
+🌼	květ	květ|květina|rostlina
+🌻	slunečnice	slunečnice|květ|květina|rostlina|slunce
+🌞	slunce s obličejem	slunce s obličejem|jasný|počasí|slunce|smajlík|tvář|vesmír|výraz
+🌝	měsíc v úplňku s obličejem	měsíc v úplňku s obličejem|fáze měsíce|jasný|měsíc|smajlík|tvář|úplněk|vesmír|výraz
+🌙	srpek měsíce	srpek měsíce|měsíc|srpek|vesmír
+⭐	bílá hvězda střední velikosti	bílá hvězda střední velikosti|hvězda
+🌟	zářící hvězda	zářící hvězda|hvězda|jas|jiskra|záře|zářící
+✨	jiskry	jiskry|*|hvězda|jiskra
+⚡	vysoké napětí	vysoké napětí|blesk|bzz|elektrický|elektřina|jiskra|napětí|nebezpečí|výboj
+🔥	oheň	oheň|hranice|nástroj|plamen|plameny|plamínek
+🌈	duha	duha|déšť|počasí
+☀️	slunce	slunce|jasný|paprsky|počasí|slunečno|vesmír
+⛅	slunce za mrakem	slunce za mrakem|mrak|oblak|počasí|slunce
+☁️	mrak	mrak|oblak|počasí
+🌧️	mrak s deštěm	mrak s deštěm|déšť|mrak|oblak|počasí
+⛈️	mrak s bleskem a deštěm	mrak s bleskem a deštěm|blesk|déšť|hrom|mrak|oblak|počasí
+❄️	sněhová vločka	sněhová vločka|počasí|sníh|zima
+☃️	sněhulák	sněhulák|počasí|sníh|zima
+🌊	vodní vlna	vodní vlna|oceán|počasí|vlna|voda
+💧	kapka	kapka|komiks|pot|slza|zima
+🌍	glóbus s Evropou a Afrikou	glóbus s Evropou a Afrikou|afrika|evropa|svět|země|zeměkoule
+🍏	zelené jablko	zelené jablko|jablko|ovoce|rostlina|zelená
+🍎	červené jablko	červené jablko|červená|jablko|ovoce|rostlina
+🍐	hruška	hruška|ovoce|rostlina
+🍊	mandarinka	mandarinka|oranžová|ovoce|rostlina
+🍋	citron	citron|citrus|ovoce|rostlina
+🍌	banán	banán|ovoce|rostlina
+🍉	meloun	meloun|ovoce|rostlina|vodní
+🍇	hrozny	hrozny|hrozen|ovoce|rostlina|víno
+🍓	jahoda	jahoda|ovoce|rostlina
+🫐	borůvky	borůvky|bobule|lesní|modrý|plod
+🍒	třešně	třešně|ovoce|rostlina|třešeň
+🍑	broskev	broskev|ovoce|rostlina
+🥭	mango	mango|ovoce|tropické
+🍍	ananas	ananas|ovoce|rostlina
+🥥	kokos	kokos|ořech|palma|piňa colada
+🥝	kiwi	kiwi|jídlo|kivi|ovoce
+🍅	rajče	rajče|rostlina|zelenina
+🥑	avokádo	avokádo|jídlo|ovoce
+🍆	lilek	lilek|baklažán|rostlina|zelenina
+🥔	brambor	brambor|brambora|jídlo|zelenina
+🥕	mrkev	mrkev|jídlo|zelenina
+🌽	kukuřičný klas	kukuřičný klas|klas|obilí|rostlina|zrno
+🌶️	feferonka	feferonka|chilli|čili|ostrý|pálivý|paprička|paprika|rostlina
+🥒	okurka	okurka|jídlo|kyselá|nakládaná|okurek|zelenina
+🥦	brokolice	brokolice|brukev|kapusta|rostlina|zelenina
+🧄	česnek	česnek|koření|ochucování|zelenina
+🧅	cibule	cibule|koření|ochucování|zelenina
+🥜	arašídy	arašídy|arašíd|burák|burský|jídlo|lusk|olejná|ořech|podzemnice
+🍞	chleba	chleba|bochník|chléb|pecen
+🥐	croissant	croissant|francouzské|jídlo|loupáček|loupák|pečivo|rohlík
+🥖	bageta	bageta|francouzské|jídlo|pečivo
+🥨	preclík	preclík|jídlo|kroucené|pečivo
+🧀	klínek sýra	klínek sýra|sýr
+🥚	vejce	vejce|jídlo
+🍳	vejce na pánvi	vejce na pánvi|pánev|smažení|vaření|vejce
+🥓	slanina	slanina|jídlo|maso
+🥩	plátek masa	plátek masa|flákota|hovězí|jehněčí|kotleta|kus masa|maso|řízek|steak|vepřové|žebírko
+🍗	kuřecí stehýnko	kuřecí stehýnko|drůbež|kost|kuře|noha|stehno
+🍖	maso na kosti	maso na kosti|kost|maso
+🌭	párek v rohlíku	párek v rohlíku|hot dog|hotdog|párek
+🍔	hamburger	hamburger|burger|burgr|hamburgr
+🍟	hranolky	hranolky|bramborové|brambory|pomfrity
+🍕	pizza	pizza|díl|dílek|klínek|kousek|salám|salámová|sýr|sýrová
+🥪	sendvič	sendvič|chleba|sandwich|toast|toust
+🌮	taco	taco|jídlo|mexické|tacos
+🌯	burrito	burrito|burito|jídlo|mexická|mexické|rolka|wrap
+🥗	salát	salát|jídlo|zelený
+🍝	špagety	špagety|těstoviny
+🍜	miska nudlí	miska nudlí|miska|nudle|pára|ramen
+🍲	hrnec jídla	hrnec jídla|guláš|hrnec|polévka
+🍛	kari rýže	kari rýže|curry|karí|rýže
+🍣	suši	suši|sushi
+🍱	krabička bentó	krabička bentó|bento|krabička
+🥟	piroh	piroh|džiaozi|empanada|gjózu|gyoza|jiaozi|knedlíček|knedlík|pelmeň|pelmeně|pirohy|taštička
+🍤	smažená kreveta	smažená kreveta|garnát|kreveta|smažené|tempura
+🍙	rýžová koule	rýžová koule|japonská|kulička|onigiri|rýžová
+🍚	vařená rýže	vařená rýže|rýže|vařený
+🍦	točená zmrzlina	točená zmrzlina|cukrovinka|dezert|jemný|kornout|kornoutek|sladkost|sladký|zákusek|zmrzlina
+🍩	donut	donut|americká|cukrovinka|dezert|kobliha|sladkost|sladký|zákusek
+🍪	koláček	koláček|cookie|cukrovinka|dezert|sladkost|sladký|sušenka|zákusek
+🎂	narozeninový dort	narozeninový dort|cukrovinka|dezert|dort|narozeniny|oslava|sladkost|sladký|zákusek
+🍰	dortový řez	dortový řez|cukrovinka|dezert|dort|kousek|sladkost|sladký|zákusek
+🧁	košíček	košíček|cukroví|cupcake|dortík|muffin|pečivo
+🍫	tabulka čokolády	tabulka čokolády|čokoláda|cukrovinka|sladkost|sladký|tabulka
+🍬	bonbon	bonbon|cukrovinka|sladkost|sladký
+🍭	lízátko	lízátko|cukrovinka|sladkost|sladký|špejle
+🍯	sklenice medu	sklenice medu|med|sklenice|sladkost|sladký
+🍼	kojenecká láhev	kojenecká láhev|dítě|lahev|mléko|nápoj
+🥛	sklenice mléka	sklenice mléka|mléko|nápoj|sklenice
+☕	teplý nápoj	teplý nápoj|čaj|horký|káva|kouřící|nápoj|pára|pití
+🍵	šálek bez ouška	šálek bez ouška|čaj|nápoj|pití|šálek
+🍶	saké	saké|bar|lahev|nápoj|pití|šálek
+🍾	láhev sektu	láhev sektu|bar|korek|láhev|nápoj|sekt|zátka
+🍷	sklenička vína	sklenička vína|bar|nápoj|pití|sklenice|sklo|víno
+🍸	koktejlová sklenička	koktejlová sklenička|bar|drink|koktejl|nápoj|pití|sklenice|sklo
+🍹	tropický koktejl	tropický koktejl|bar|drink|koktejl|nápoj|pití|tropický
+🍺	půllitr piva	půllitr piva|bar|nápoj|pití|pivo|půllitr|sklenice
+🍻	cinkající půllitry piva	cinkající půllitry piva|bar|cinkání|nápoj|pití|pivo|přípitek|přiťuknutí|půllitr|sklenice
+🥂	cinkající sklenice	cinkající sklenice|cinkání|nápoj|oslava|pití|přípitek|přiťuknutí|sklenice
+🥃	sklenice whisky	sklenice whisky|alkohol|panák|sklenice|tumbler|whiskey|whisky
+🧃	nápoj v krabičce	nápoj v krabičce|krabičkové pití|krabicový džus|nápojová krabice|pití v krabičce|pitíčko
+🧉	maté	maté|nápoj
+🧊	kostka ledu	kostka ledu|chlad|led|ledová kostka|ledovec|studený
+⚽	fotbalový míč	fotbalový míč|fotbal|míč
+🏀	basketbalový míč	basketbalový míč|basketbal|koš|košíková|košíkovou|míč
+🏈	míč na americký fotbal	míč na americký fotbal|americký|fotbal|fotbalová|fotbalový|míč|šiška
+⚾	baseballový míček	baseballový míček|míč
+🎾	tenis	tenis|míček|raketa|tenisák|tenisový
+🏐	volejbalový míč	volejbalový míč|hra|míč|volejbalový
+🏉	míč na rugby	míč na rugby|míč|rugby|rugbyová|rugbyový|šiška
+🎱	kulečníková koule 8	kulečníková koule 8|8|biliár|billiard|hra|koule|kulečník|osm|pool
+🏓	stolní tenis	stolní tenis|hra|míč|pálka|ping-pong
+🏸	badminton	badminton|hra|košík|míček|raketa
+🏒	lední hokej	lední hokej|hokej|hokejka|hra|led|puk
+🥅	sportovní branka	sportovní branka|brána|branka|gól|síť|sport
+⛳	jamka s vlajkou	jamka s vlajkou|golf|golfová|jamka
+🏹	luk a šíp	luk a šíp|luk|šíp|střelec|výzbroj|zbraň|zvěrokruh
+🎣	rybářský prut	rybářský prut|prut|ryba
+🥊	boxerská rukavice	boxerská rukavice|box|rukavice|sport
+🥋	sportovní kimono	sportovní kimono|bojové umění|džudo|judo|karate|kimono|sport|taekwon-do|taekwondo
+⛸️	brusle	brusle|bruslení|led
+🎿	lyže	lyže|lyžování|sníh
+🛷	sáňky	sáňky|saně|sáně
+🏂	snowboardista	snowboardista|lyže|sníh|snowboard
+🏋️	osoba vzpírající činku	osoba vzpírající činku|činka|silák|tíha|váha|vzpěrač|vzpírání
+🤸	osoba dělající přemet stranou	osoba dělající přemet stranou|člověk|gymnastika|hvězda|sport
+⛹️	osoba driblující s míčem	osoba driblující s míčem|míč
+🤺	šermíř	šermíř|člověk|kord|meč|šerm|sport
+🏇	žokej na koni	žokej na koni|dostihový kůň|dostihy|kůň|závod|žokej
+🏊	plavající osoba	plavající osoba|plavání
+🏄	osoba na surfu	osoba na surfu|prkno|surf|surfing|surfování
+🚴	osoba na kole	osoba na kole|cyklista|cyklistika|kolo
+🏆	trofejní pohár	trofejní pohár|cena|odměna|trofej|vítěz|vítězství
+🥇	medaile za 1. místo	medaile za 1. místo|medaile|místo|první|zlato
+🥈	medaile za 2. místo	medaile za 2. místo|druhé|medaile|místo|stříbro
+🥉	medaile za 3. místo	medaile za 3. místo|bronz|medaile|místo|třetí
+🏅	medaile	medaile|nejlepší|ocenění|sportovní medaile|výhra v soutěži
+🎖️	vojenská medaile	vojenská medaile|armáda|medaile|oslava|řád|vyznamenání
+🎗️	symbolická stužka	symbolická stužka|angažovanost|kauza|mašle|oslava|památka|podpora|připomínka|symbol
+🎫	lístek	lístek|vstup|vstupenka
+🎟️	vstupenky	vstupenky|lístek|vstupenka
+🎪	cirkusový stan	cirkusový stan|cirkus|šapitó|stan
+🎭	múzická umění	múzická umění|divadlo|herec|herectví|hra|komedie|maska|tragédie|umění
+🎨	malířská paleta	malířská paleta|malíř|malířství|malování|muzeum|paleta|umění
+🎬	filmová klapka	filmová klapka|film
+🎤	mikrofon	mikrofon|karaoke
+🎧	sluchátka	sluchátka
+🎼	notová osnova	notová osnova|hudba|notový|noty|zápis
+🎹	klávesy	klávesy|hudba|klaviatura|nástroj|piano
+🥁	buben	buben|bubenické|hudba|paličky
+🎷	saxofon	saxofon|hudba|nástroj
+🎺	trubka	trubka|hudba|nástroj|trumpeta
+🎸	kytara	kytara|hudba|nástroj
+🎻	housle	housle|hudba|nástroj
+🎲	hrací kostka	hrací kostka|hra|kostka|kostky
+♟️	pěšec	pěšec|figurka|pěšák|pión|šachy
+🎯	přesný zásah do terče	přesný zásah do terče|cíl|hra|šipka|střed|středu|terč|trefa|zásah
+🎳	bowling	bowling|bowlingová|hra|koule|kuželka|kuželky
+🎮	videohra	videohra|gamepad|hra|ovladač
+🕹️	joystick	joystick|hra|ovladač|videohra
+🧩	puzzle	puzzle|dílek|dílky|skládačka
+🎉	vystřelovací konfety	vystřelovací konfety|konfetovač|oslava|párty|tadá|trubka
+🎊	konfetová koule	konfetová koule|konfety|míč|oslava
+🎈	balónek	balónek|oslava
+🎁	zabalený dárek	zabalený dárek|balíček|dar|dárek|krabice|oslava|zabalený
+🎀	mašle	mašle|oslava
+🎃	dýňová lucerna	dýňová lucerna|dýně|halloween|oslava|svátek
+🎆	ohňostroj	ohňostroj|oslava
+🎇	prskavka	prskavka|jiskra|ohňostroj|oslava
+🧨	petarda	petarda|dynamit|ohňostroj|výbušnina
+🚗	auto	auto|vozidlo|vůz
+🚕	taxík	taxík|vozidlo
+🚙	SUV	SUV|auto|džíp|jeep|rekreace|rekreační|sport|vozidlo|vůz
+🚌	autobus	autobus|vozidlo
+🚎	trolejbus	trolejbus|trolej|vozidlo
+🏎️	formule	formule|auto|závod
+🚓	policejní auto	policejní auto|auto|hlídka|policie|vozidlo
+🚑	sanitka	sanitka|ambulance|vozidlo
+🚒	hasičské auto	hasičské auto|hasiči|oheň|požár|požárníci|vozidlo
+🚐	minibus	minibus|autobus|vozidlo
+🚚	dodávka	dodávka|vozidlo
+🚜	traktor	traktor|vozidlo
+🛴	koloběžka	koloběžka
+🚲	jízdní kolo	jízdní kolo|bicykl|kolo|vozidlo
+🛵	skútr	skútr|scooter
+🏍️	motorka	motorka|motocykl|závod
+🚨	policejní maják	policejní maják|auto|maják|otáčecí|policie|siréna|světlo|vozidlo
+🚔	přijíždějící policejní auto	přijíždějící policejní auto|auto|policie|příjezd|přijíždějící|vozidlo|vůz
+🚍	přijíždějící autobus	přijíždějící autobus|autobus|příjezd|přijíždějící|vozidlo
+🚘	přijíždějící auto	přijíždějící auto|auto|automobil|příjezd|přijíždějící|vozidlo|vůz
+🚖	přijíždějící taxík	přijíždějící taxík|příjezd|přijíždějící|taxi|vozidlo
+🚡	kabinová lanovka	kabinová lanovka|gondola|kabina|kabinka|kabinková|lano|vozidlo
+🚠	horská lanovka	horská lanovka|gondola|hory|kabel|kabina|vozidlo
+🚟	lanovka	lanovka|tramvaj|vozidlo|závěsná|železnice
+🚃	vagón	vagón|elektrický|tramvaj|trolejbus|vlak|vozidlo|železnice
+🚋	vagón tramvaje	vagón tramvaje|tramvaj|vagón|vozidlo
+🚞	horská železnice	horská železnice|hora|vagón|vozidlo|železnice
+🚝	jednokolejka	jednokolejka|vozidlo
+🚄	pendolino	pendolino|rychlost|šinkansen|vlak|vozidlo|železnice
+🚅	japonský rychlovlak	japonský rychlovlak|pendolino|rychlost|šinkansen|špička|vlak|vozidlo|železnice
+🚈	rychlodrážní tramvaj	rychlodrážní tramvaj|vozidlo|železnice
+🚂	lokomotiva	lokomotiva|pára|vlak|vozidlo|železnice
+🚆	vlak	vlak|vozidlo|železnice
+🚇	metro	metro|dráha|podzemní|vozidlo
+🚊	tramvaj	tramvaj|vozidlo
+🚉	stanice	stanice|nástupiště|peron|vlak|vozidlo|zastávka|železnice
+✈️	letadlo	letadlo|doprava|letoun
+🛫	vzlétající letadlo	vzlétající letadlo|check-in|doprava|letadlo|letoun|odbavení|odlet|odlety|vzlet
+🛬	přistávající letadlo	přistávající letadlo|doprava|letadlo|letoun|přílet|přílety|přistání
+🛩️	malé letadlo	malé letadlo|doprava|letoun
+💺	sedadlo	sedadlo|křeslo|místo|sezení
+🛰️	satelit	satelit|družice|kosmos|vesmír
+🚀	raketa	raketa|kosmos|vesmír
+🛸	létající talíř	létající talíř|UFO
+🚁	vrtulník	vrtulník|helikoptéra|letoun
+🛶	kánoe	kánoe|člun|loď
+⛵	plachetnice	plachetnice|dovolená|jachta|loď|moře|plavidlo
+🚤	motorový člun	motorový člun|člun|loď|plavidlo
+🛳️	zaoceánská loď	zaoceánská loď|doprava|loď|osobní|plavidlo|trajekt
+⛴️	trajekt	trajekt|člun|doprava|loď|osobní|plavidlo|přívoz
+🚢	loď	loď|doprava|osobní|plavidlo
+⚓	kotva	kotva|loď|zařízení
+⛽	benzínová pumpa	benzínová pumpa|benzín|benzínka|čerpací|nafta|palivo|pumpa|stanice
+🚧	stavební zábrana	stavební zábrana|cedule|práce na silnici|stavba|značka
+🚦	svislý semafor	svislý semafor|doprava|signál|signalizace|světelná|světlo
+🗺️	mapa světa	mapa světa|mapa|svět
+🗿	socha moai	socha moai|moyai|smajlík|socha|tvář|výraz
+🗽	socha Svobody	socha Svobody|socha|svoboda
+🗼	Tokijská věž	Tokijská věž|tokio|tokyo tower|věž
+🏰	hrad	hrad|budova|evropský|zámek
+🏯	japonský hrad	japonský hrad|budova|hrad|japonský
+🏟️	stadion	stadion
+🎡	ruské kolo	ruské kolo|zábavní park
+🎢	horská dráha	horská dráha|zábavní park
+🎠	kolotočový kůň	kolotočový kůň|kolotoč|kůň
+⛲	fontána	fontána|vodotrysk
+⛱️	slunečník	slunečník|déšť|deštník|počasí|slunce
+🏖️	pláž se slunečníkem	pláž se slunečníkem|deštník|pláž|slunečník
+🏝️	pustý ostrov	pustý ostrov|opuštěný|ostrov|palma|pláž|poušť|tropický|tropy
+🏜️	poušť	poušť
+🌋	sopka	sopka|erupce|hora|vulkán|výbuch
+⛰️	hora	hora|kopec|pohoří
+🏔️	zasněžená hora	zasněžená hora|hora|sníh|zima
+🗻	hora Fudži	hora Fudži|fudži|fuji|hora
+🏕️	tábor	tábor|kemp|kempování|stan|táboření
+⛺	stan	stan|kemp|kempování|tábor|táboření
+🏠	domek	domek|budova|domov|dům
+🏡	domek se zahradou	domek se zahradou|budova|domov|dům|zahrada
+🏢	kancelářská budova	kancelářská budova|budova|dům|kanceláře|věžák
+🏥	nemocnice	nemocnice|budova|doktor|léčení|lék|lékař
+🏦	banka	banka|budova
+🏨	hotel	hotel|budova
+🏪	obchod	obchod|budova|maloobchod|non-stop|nonstop|potraviny|prodej|prodejna|smíšené|večerka|zboží
+🏫	škola	škola|budova
+⛪	kostel	kostel|budova|křesťanství|kříž|náboženství
+🕌	mešita	mešita|islám|muslim|náboženství
+🌃	hvězdná noc	hvězdná noc|hvězda|noc|počasí
+🌆	město za soumraku	město za soumraku|budova|krajina|město|městská|počasí|silueta|slunce|soumrak|večer|vyhlídka|západ
+🌅	východ slunce	východ slunce|počasí|ráno|slunce
+🌄	svítání nad horami	svítání nad horami|hora|počasí|ráno|slunce|svítání
+🌉	most v noci	most v noci|most|noc|počasí
+⌚	hodinky	hodinky|čas|hodiny|náramkové
+📱	mobil	mobil|mobilní|telefon
+💻	notebook	notebook|laptop|osobní|pc|počítač
+⌨️	klávesnice	klávesnice|počítač
+🖥️	počítač	počítač|desktop|osobní|stolní
+🖨️	tiskárna	tiskárna|počítač
+🖱️	počítačová myš	počítačová myš|počítač
+💽	minidisk	minidisk|disk|optické|optický|počítač
+💾	disketa	disketa|disk|počítač
+💿	optický disk	optický disk|bd|blu-ray|blue-ray|cd|disk|dvd|optické|optický|počítač
+📀	dvd	dvd|bd|blu-ray|blue-ray|cd|disk|optické|optický|počítač
+📷	fotoaparát	fotoaparát|aparát|foťák|fotografický|video
+📸	fotoaparát s bleskem	fotoaparát s bleskem|aparát|blesk|foťák|fotografický|video
+📹	videokamera	videokamera|kamera|video
+🎥	filmová kamera	filmová kamera|film|filmová|kamera|kino
+📞	telefonní sluchátko	telefonní sluchátko|mikrotelefon|sluchátko|telefon
+☎️	telefon	telefon
+📺	televizor	televizor|přijímač|televize|televizní|tv|video
+📻	rádio	rádio|radiopřijímač|tranzistor|tranzistorové
+🎙️	studiový mikrofon	studiový mikrofon|hudba|mikrofon|studio
+⏰	budík	budík|buzení|čas|hodiny|vstávání
+⏳	běžící přesýpací hodiny	běžící přesýpací hodiny|čas|časomíra|časovač|minutka|písek
+📡	satelitní anténa	satelitní anténa|anténa|satelit|talíř
+🔋	baterie	baterie|akumulátor|baterka
+🔌	zástrčka	zástrčka|elektrický|elektřina|síťová|vidlice
+💡	žárovka	žárovka|baňka|elektrická|elektřina|komiks|nápad|světlo
+🔦	baterka	baterka|elektrický|nářadí|světlo|svítilna
+🕯️	svíčka	svíčka|světlo
+💸	okřídlené peníze	okřídlené peníze|banka|bankovka|dolar|peníze
+💵	dolarová bankovka	dolarová bankovka|banka|bankovka|dolar|měna|peníze
+💶	eurobankovka	eurobankovka|banka|bankovka|euro|eurová|měna|peníze
+💰	pytel peněz	pytel peněz|dolar|dolary|měšec|peníze|váček|vak|zavazadlo
+💳	platební karta	platební karta|banka|karta|kredit|kreditka|kreditní|peníze
+💎	drahokam	drahokam|diamant|šperk
+⚖️	miskové váhy	miskové váhy|nářadí|rovnováha|spravedlnost|váha|zvěrokruh
+🔧	maticový klíč	maticový klíč|klíč|montážní|nářadí|nástroj
+🔨	kladivo	kladivo|kladívko|nářadí
+⚒️	kladivo a špičák	kladivo a špičák|kladivo|nářadí|špičák
+🛠️	kladivo a maticový klíč	kladivo a maticový klíč|kladivo|klíč|montážní|nářadí
+⛏️	krumpáč	krumpáč|dolování|nářadí
+🔩	šroub a matice	šroub a matice|matice|nářadí|šroub
+⚙️	ozubené kolo	ozubené kolo|nářadí
+🧲	magnet	magnet|podkova|přitažlivost
+🔫	vodní pistole	vodní pistole|hračka|nástroj|pistole|revolver|voda|vodní|zbraň
+💣	bomba	bomba|komiks
+🔪	kuchyňský nůž	kuchyňský nůž|nádobí|nástroj|nůž|vaření|zbraň
+🗡️	dýka	dýka|nůž|zbraň
+⚔️	zkřížené meče	zkřížené meče|meče|zbraň|zkřížené
+🛡️	štít	štít|zbraň
+🔮	křišťálová koule	křišťálová koule|budoucnost|fantasy|koule|křišťál|nástroj|pohádka|předpověď|sklo
+🧿	amulet nazar	amulet nazar|boncuk|korálek|modré oko|přívěsek|talisman
+💈	značka holičství	značka holičství|holič|stříhání|tyč
+⚗️	křivule	křivule|alembik|chemie|destilace|destilační|náčiní|nádobí
+🔭	teleskop	teleskop|dalekohled|hvězdářský|nástroj|věda|vědecký
+🔬	mikroskop	mikroskop|nástroj|věda|vědecký|zvětšení
+💊	pilulka	pilulka|doktor|lék|lékař|nemoc|nemocný|prášek
+💉	injekční stříkačka	injekční stříkačka|dávka|doktor|injekce|jehla|lék|lékař|nástroj|nemoc|nemocný|očkování
+🧬	DNA	DNA|biologie|evoluce|gen|genetika|šroubovice
+🦠	mikrob	mikrob|améba|bacil|bakterie|mikroorganismus|virus
+🧪	zkumavka	zkumavka|chemie|chemik|laboratoř|pokus|věda
+🌡️	teploměr	teploměr|počasí|teplé|teplo|teplota
+🧹	koště	koště|čarodějnice|úklid|uklízení|zametání
+🧺	koš	koš|košík|piknik|prádlo|proutí
+🧻	role papíru	role papíru|papírové ručníky|papírové utěrky|toaletní papír
+🚽	toaletní mísa	toaletní mísa|klozet|toaleta|WC|záchod
+🛁	vana	vana|koupel|koupelna|lázeň|voda
+🔑	klíč	klíč|heslo|zámek
+🗝️	starý klíč	starý klíč|dózický|klíč|starý|stopa|zámek
+🚪	dveře	dveře
+🛋️	gauč a lampa	gauč a lampa|gauč|hotel|lampa
+🛏️	postel	postel|hotel|spánek
+🧸	medvídek	medvídek|hračka|plyšák|plyšový
+🖼️	obraz v rámu	obraz v rámu|malířství|malování|muzeum|obraz|rám|umění
+🛍️	nákupní tašky	nákupní tašky|hotel|nakupování|nákupy|zavazadlo
+🛒	nákupní vozík	nákupní vozík|košík|nákupní|nakupování|vozík
+✉️	obálka	obálka|dopis|e-mail|email|pošta|psaní
+📧	e-mail	e-mail|dopis|email|pošta|zpráva
+📦	balíček	balíček|balík|krabice
+📫	zavřená schránka s praporkem nahoře	zavřená schránka s praporkem nahoře|pošta|poštovní schránka|schránka|zavřený
+📝	lístek se vzkazem	lístek se vzkazem|tužka
+📄	stránka lícem nahoru	stránka lícem nahoru|dokument|strana
+📅	kalendář	kalendář|datum
+📆	trhací kalendář	trhací kalendář|kalendář
+📈	rostoucí graf	rostoucí graf|graf|růst|trend|vzestupný
+📉	klesající graf	klesající graf|graf|pokles|sestupný|trend
+📊	sloupcový graf	sloupcový graf|graf|sloupec
+📋	psací podložka	psací podložka|deska|dokumenty|klip|podložka
+📌	připínáček	připínáček|napínáček|špendlík
+📍	kulatý připínáček	kulatý připínáček|napínáček|špendlík
+📎	kancelářská sponka	kancelářská sponka|papír|svorka
+✂️	nůžky	nůžky|nástroj|střih|stříhání
+🗑️	odpadkový koš	odpadkový koš|koš|odpad|smetí
+🔒	zamknutý zámek	zamknutý zámek|visací|zamčeno|zamčený|zamknuto|zavřeno|zavřený
+🔓	odemknutý zámek	odemknutý zámek|odemčeno|odemčený|odemknuto|otevřeno|otevřený|visací
+🔐	zamknutý zámek s klíčem	zamknutý zámek s klíčem|bezpečný|klíč|zabezpečení|zámek|zavřený
+📚	knihy	knihy|kniha
+📖	otevřená kniha	otevřená kniha|kniha|otevřený
+🔗	články řetězu	články řetězu|článek|řetěz|spojení
+✏️	tužka	tužka
+🖊️	propiska	propiska|kuličkové|pero
+🔍	lupa nakloněná doleva	lupa nakloněná doleva|hledání|nářadí|nástroj|sklo|zvětšení|zvětšovací|zvětšování
+🔎	lupa nakloněná doprava	lupa nakloněná doprava|hledání|nářadí|nástroj|sklo|zvětšení|zvětšovací|zvětšování
+✅	tlačítko se značkou zaškrtnutí	tlačítko se značkou zaškrtnutí|✓|tlačítko|zaškrtnutí|značka
+☑️	zaškrtnuté políčko	zaškrtnuté políčko|✓|okénko|políčko|zaškrtnutí
+✔️	značka zaškrtnutí	značka zaškrtnutí|✓|zaškrtnutí|značka
+❌	křížek	křížek|×|krát|násobení|součin|x|značka|zrušení
+❎	tlačítko s křížkem	tlačítko s křížkem|×|čtverec|čtvereček|tlačítko|x|značka|znak
+➕	znak plus	znak plus|+|matematika|plus|sčítání|součet
+➖	znak minus	znak minus|-|−|matematika|minus|odčítání|rozdíl
+➗	znak dělení	znak dělení|÷|dělení|děleno|matematika|podíl
+✖️	znak násobení	znak násobení|×|krát|násobení|součin|x|znak|zrušení
+♾️	nekonečno	nekonečno|bez hranic|nekonečnost|neomezenost|věčnost
+❓	červený otazník	červený otazník|?|interpunkční znaménka|otazník
+❔	bílý otazník	bílý otazník|?|interpunkční znaménka|obrys|otazník
+❗	červený vykřičník	červený vykřičník|!|interpunkční znaménka|vykřičník
+❕	bílý vykřičník	bílý vykřičník|!|interpunkční znaménka|obrys|vykřičník
+‼️	dvojitý vykřičník	dvojitý vykřičník|!|!!|interpunkční znaménka|vykřičník
+⁉️	vykřičník a otazník	vykřičník a otazník|!|!?|?|interpunkční znaménka|otazník|vykřičník
+⚠️	varování	varování|upozornění|výstraha
+🚫	zákaz	zákaz|vstup|zakázán|zakázáno
+⛔	zákaz vjezdu v jednom směru	zákaz vjezdu v jednom směru|doprava|dopravní|vjezd|vjezdu|vozidel|vstupu|zákaz|zakázáno|značka
+📛	jmenovka	jmenovka|cedulka|jméno
+🔞	zákaz vstupu osobám mladším 18 let	zákaz vstupu osobám mladším 18 let|18|nezletilost|nezletilým|omezení|osmnáct|věk|zákaz|zakázáno
+📵	zákaz používání mobilních telefonů	zákaz používání mobilních telefonů|mobil|mobilní|telefon|telefonování|zákaz|zakázáno
+🚭	zákaz kouření	zákaz kouření|kouření|zákaz|zakázáno
+♻️	symbol recyklace	symbol recyklace|recyklace
+🔰	japonský symbol pro začátečníka	japonský symbol pro začátečníka|japonský|list|pomůcka|začátečník|zelená|žlutá
+💠	kosočtverec s tečkou	kosočtverec s tečkou|geometrie|kosočtverec|obrázek|uvnitř
+🌀	cyklóna	cyklóna|cyklón|hurikán|počasí|tajfun|twister|závrať
+🔴	červený kroužek	červený kroužek|červená|geometrie|kruh
+🟠	oranžový kroužek	oranžový kroužek|kolečko|kroužek|kruh|oranžová
+🟡	žlutý kroužek	žlutý kroužek|kolečko|kroužek|kruh|žlutá
+🟢	zelený kroužek	zelený kroužek|kolečko|kroužek|kruh|zelená
+🔵	modrý kroužek	modrý kroužek|geometrie|kruh|modrá
+🟣	fialový kroužek	fialový kroužek|fialová|kolečko|kroužek|kruh
+⚫	černý kroužek	černý kroužek|černá|geometrie|kruh
+⚪	bílý kroužek	bílý kroužek|bílá|geometrie|kruh
+🟥	červený čtvereček	červený čtvereček|červená|čtverec|čtvereček
+🟩	zelený čtvereček	zelený čtvereček|čtverec|čtvereček|zelená
+🟦	modrý čtvereček	modrý čtvereček|čtverec|čtvereček|modrá
+⬛	velký černý čtverec	velký černý čtverec|čtverec|geometrie
+⬜	velký bílý čtverec	velký bílý čtverec|čtverec|geometrie
+🔶	velký oranžový kosočtverec	velký oranžový kosočtverec|geometrie|kosočtverec|oranžová
+🔷	velký modrý kosočtverec	velký modrý kosočtverec|geometrie|kosočtverec|modrá
+🔺	červený trojúhelník mířící nahoru	červený trojúhelník mířící nahoru|červená|geometrie
+🔻	červený trojúhelník mířící dolů	červený trojúhelník mířící dolů|červená|dolů|geometrie
+➡️	šipka doprava	šipka doprava|hlavní|šipka|směr|strany|světové|východ
+⬅️	šipka doleva	šipka doleva|hlavní|šipka|směr|strany|světové|západ
+⬆️	šipka nahoru	šipka nahoru|hlavní|sever|šipka|směr|strany|světové
+⬇️	šipka dolů	šipka dolů|hlavní|jih|šipka|směr|strany|světové
+↗️	šipka doprava nahoru	šipka doprava nahoru|severovýchod|šipka|směr|strany|světové|vedlejší
+↘️	šipka doprava dolů	šipka doprava dolů|jihovýchod|šipka|směr|strany|světové|vedlejší
+↙️	šipka doleva dolů	šipka doleva dolů|jihozápad|šipka|směr|strany|světové|vedlejší
+↖️	šipka doleva nahoru	šipka doleva nahoru|severozápad|šipka|směr|strany|světové|vedlejší
+↕️	šipka nahoru a dolů	šipka nahoru a dolů|šipka
+↔️	šipka doleva a doprava	šipka doleva a doprava|šipka
+🔄	šipky proti směru hodinových ručiček	šipky proti směru hodinových ručiček|doleva|hodin|proti|ručiček|šipka|směr|směru
+🔃	svislé šipky ve směru hodinových ručiček	svislé šipky ve směru hodinových ručiček|doprava|hodin|načíst|načtení|nové|opětovné|ručiček|šipka|směr|směru|znovu
+🔙	šipka zpět	šipka zpět|back|šipka|zpět
+🔚	šipka s nápisem END	šipka s nápisem END|konec|šipka
+🔛	šipky s nápisem ON!	šipky s nápisem ON!|kupředu|šipka|značka
+🔜	šipka s nápisem SOON	šipka s nápisem SOON|brzy|šipka
+🔝	šipka s nápisem TOP	šipka s nápisem TOP|nahoru|neklopit|šipka|vzhůru
+🆗	štítek OK	štítek OK|ok
+🆒	štítek COOL	štítek COOL|cool
+🆕	štítek NEW	štítek NEW|new
+🆓	štítek FREE	štítek FREE|free
+🆙	štítek UP!	štítek UP!|up|značka
+🆘	štítek SOS	štítek SOS|pomoc|sos
+🔢	zadávání čísel	zadávání čísel|1234|čísla|zadávání
+🔤	zadávání písmen v latince	zadávání písmen v latince|abcd|abeceda|klávesnice|latinka|písmena|psaní|vstup|zadávání
+#️⃣	klávesa: #	klávesa: #|klávesa
+*️⃣	klávesa: *	klávesa: *|klávesa
+0️⃣	klávesa: 0	klávesa: 0|klávesa
+1️⃣	klávesa: 1	klávesa: 1|klávesa
+2️⃣	klávesa: 2	klávesa: 2|klávesa
+3️⃣	klávesa: 3	klávesa: 3|klávesa
+4️⃣	klávesa: 4	klávesa: 4|klávesa
+5️⃣	klávesa: 5	klávesa: 5|klávesa
+6️⃣	klávesa: 6	klávesa: 6|klávesa
+7️⃣	klávesa: 7	klávesa: 7|klávesa
+8️⃣	klávesa: 8	klávesa: 8|klávesa
+9️⃣	klávesa: 9	klávesa: 9|klávesa
+🔟	klávesa: 10	klávesa: 10|klávesa
+©️	znak ochrany autorského práva	znak ochrany autorského práva|autorská práva|c|copyright
+®️	znak registrované ochranné známky	znak registrované ochranné známky|ochranná známka|r|registrováno
+™️	znak ochranné známky	znak ochranné známky|tm|trademark|značka
+ℹ️	informace	informace|i
+🔔	zvonek	zvonek|zvon
+🔕	přeškrtnutý zvonek	přeškrtnutý zvonek|ne|tichý|zákaz|zakázáno|zltumení|zvon
+📢	tlampač	tlampač|hlášení|hlasitý|rozhlas|sdělení|veřejné|veřejný
+📣	megafon	megafon|fandění|povzbuzování|proslov|řečnění|řečník
+🎵	nota	nota|hudba|noty
+🎶	noty	noty|hudba|nota
+💲	znak dolaru	znak dolaru|dolar|měna|peníze
+✳️	osmicípá hvězdička	osmicípá hvězdička|*|hvězdička
+❇️	jiskra	jiskra|*|jiskérka|jiskřička
+〰️	dlouhá vlnovka	dlouhá vlnovka|čára|interpunkce|interpunkční|pomlčka|vlnitá|vlny|znaménka
+➰	smyčka	smyčka|spirálka
+🏁	šachovnicová vlajka	šachovnicová vlajka|kostkovaná|praporek|signální|vlajka|závod
+🚩	trojúhelníková vlajka	trojúhelníková vlajka|praporek|sloupek
+🏳️	bílá vlajka	bílá vlajka|prapor|praporek|vlající
+🏴	černá vlajka	černá vlajka|prapor|praporek|vlající
+🏳️‍🌈	duhová vlajka	duhová vlajka|duha|prapor|praporek|vlajka
+🏴‍☠️	pirátská vlajka	pirátská vlajka|hnáty|lebka|pirát|poklad

@@ -37,6 +37,9 @@ public:
 
 	void popup(const QPoint &globalPos);
 
+	// Language of the emoji names and search keywords (RetroShare language code).
+	static void setLanguage(const QString &languageCode);
+
 signals:
 	void emojiSelected(const QString &text);
 	void stickerSelected(const QString &path, const QString &name);

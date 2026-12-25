@@ -1,0 +1,755 @@
+😀	nevető arc	nevető arc|arc|nevetés
+😃	nagyra nyílt szemmel mosolygó arc	nagyra nyílt szemmel mosolygó arc|arc|mosoly|nyitott száj|vidámság
+😄	nevető arc mosolygó szemmel	nevető arc mosolygó szemmel|arc|mosoly|száj|szem
+😁	mosolygó szemmel nevető arc	mosolygó szemmel nevető arc|arc|mosoly|szem
+😆	nyitott szájjal és lehunyt szemmel mosolygó arc	nyitott szájjal és lehunyt szemmel mosolygó arc|arc|nevetés|nyitott száj
+😅	nevető arc verejtékkel	nevető arc verejtékkel|arc|hideg verejték|mosoly|nyitott száj
+🤣	gurul a nevetéstől	gurul a nevetéstől|fej|gurul|nevet|nevetés
+😂	arc örömkönnyekkel	arc örömkönnyekkel|arc|könnyek|nevetés|öröm
+🙂	finoman mosolygó arc	finoman mosolygó arc|arc|mosoly
+🙃	arc fejjel lefelé	arc fejjel lefelé|arc|fejjel lefelé|fejjel lefelé fordult arc
+😉	kacsintó arc	kacsintó arc|arc|kacsintás
+😊	mosolygó arc mosolygó szemmel	mosolygó arc mosolygó szemmel|elpirul|elvörösödik|mosoly|vidám szemek
+😇	mosolygó arc glóriával	mosolygó arc glóriával|angyal|arc|ártatlanság|glória|mese|mosoly
+🥰	mosolygó arc szívekkel	mosolygó arc szívekkel|imádat|szerelem|szerelmes
+😍	mosolygó arc szív alakú szemmel	mosolygó arc szív alakú szemmel|arc|mosoly|szem|szerelem|szívek
+🤩	csillagszemű	csillagszemű|arc|csillag|szemek|vigyorgó
+😘	csókot dobó arc	csókot dobó arc|arc|csók|puszi|szív
+😗	csókoló arc	csókoló arc|arc|csók|puszi
+😚	csókoló arc lehunyt szemmel	csókoló arc lehunyt szemmel|arc|csók|lehunyt szem|puszi
+😙	csókoló arc mosolygó szemmel	csókoló arc mosolygó szemmel|arc|csók|puszi|szem
+😋	finom ételt élvező arc	finom ételt élvező arc|arc|finom|mosoly|nyami
+😛	arc kinyújtott nyelvvel	arc kinyújtott nyelvvel|arc|nyelv
+😜	arc kinyújtott nyelvvel és kacsintó szemmel	arc kinyújtott nyelvvel és kacsintó szemmel|arc|kacsintás|mosoly|nyelv|szem|vicc
+🤪	őrült fej	őrült fej|kicsi|nagy|szem
+😝	arc kilógó nyelvvel és erősen behunyt szemmel	arc kilógó nyelvvel és erősen behunyt szemmel|arc|kiöltött nyelv|lehunyt szem|szörnyű íz
+🤑	arc dollárjelekkel	arc dollárjelekkel|arc|dollár|pénz|száj
+🤗	ölelés	ölelés|arc
+🤭	arc szájra tett kézzel	arc szájra tett kézzel|hoppá
+🤫	csitító arc	csitító arc|csend|csitt
+🤔	gondolkodó arc	gondolkodó arc|arc|elgondolkodó
+🤐	arc összecipzározott szájjal	arc összecipzározott szájjal|arc|cipzár|száj
+🤨	felhúzott szemöldökű arc	felhúzott szemöldökű arc|bizalmatlan|kételkedő
+😐	semleges arc	semleges arc|arc|pókerarc|semleges
+😑	kifejezéstelen arc	kifejezéstelen arc|arc|érzéketlen|kifejezéstelen|semleges
+😶	száj nélküli arc	száj nélküli arc|arc|csendes|néma|nincs szája
+😏	önelégült vigyor	önelégült vigyor|arc|önelégült|vigyor
+😒	unott arc	unott arc|arc|boldogtalan|unott
+🙄	szemét forgató arc	szemét forgató arc|arc|forgó szemek
+😬	grimaszoló arc	grimaszoló arc|arc|grimasz
+🤥	hazudó arc	hazudó arc|arc|hazudik|hazudó|hazudós|pinokkió
+😌	megkönnyebbült arc	megkönnyebbült arc|arc|megkönnyebbült
+😔	elgondolkodó arc	elgondolkodó arc|arc|elgondolkodó|tűnődő
+😪	álmos arc	álmos arc|álmos|arc|ásít
+🤤	nyáladzó fej	nyáladzó fej|fej|nyál|nyáladzó
+😴	alvó arc	alvó arc|alvás|arc|zzz
+😷	arc egészségügyi maszkkal	arc egészségügyi maszkkal|arc|betegség|egészségügyi maszk|gyógyszer|orvos
+🤒	arc lázmérővel	arc lázmérővel|arc|beteg|lázmérő
+🤕	arc bekötött fejjel	arc bekötött fejjel|arc|kötés|sérülés
+🤢	émelygő arc	émelygő arc|arc|émelygő|hányás
+🤮	hányó arc	hányó arc|beteg|hány
+🤧	tüsszentő arc	tüsszentő arc|fej|hapci|tüsszent|tüsszentő
+🥵	forró arc	forró arc|forróság|hőguta|izzadó|lázas|vörös arcú
+🥶	fagyos arc	fagyos arc|elkékült arc|fagyás|fagyoskodik|hideg|jégcsapok
+🥴	részeges arc	részeges arc|hullámvonalas száj|ittas|kába|keresztbeálló szemek|spicces
+😵	szédülő arc	szédülő arc|arc|szédülés
+🤯	felrobbanó fej	felrobbanó fej|megdöbbent
+🤠	cowboykalapos fej	cowboykalapos fej|cowboy|fej|kalap
+🥳	bulizó arc	bulizó arc|buli|csákó|duda|ünneplés
+😎	mosolygó arc napszemüveggel	mosolygó arc napszemüveggel|arc|laza|mosoly|napszemüveg
+🤓	kockaarc	kockaarc|arc|gépmániás|kocka
+🧐	arc monoklival	arc monoklival|mérges
+😕	zavart arc	zavart arc|arc|zavart
+😟	aggódó arc	aggódó arc|aggodalmas|arc
+🙁	kissé komor arc	kissé komor arc|arc|rosszallás
+☹️	rosszalló arc	rosszalló arc|arc|rosszallás
+😮	arc nyitott szájjal	arc nyitott szájjal|arc|csodálkozás|nyitott száj
+😯	meglepődött arc	meglepődött arc|arc|döbbent|meglepett|meglepődött
+😲	lenyűgözött arc	lenyűgözött arc|arc|csodálkozó|lenyűgözött
+😳	elpirult arc	elpirult arc|arc|elpirul|elvörösödik
+🥺	esedező arc	esedező arc|bociszemek|kérlelő|könyörgős
+😦	rosszalló arc nyitott szájjal	rosszalló arc nyitott szájjal|arc|nyitott száj|rosszallás
+😧	elkínzott arc	elkínzott arc|arc|elgyötört|elkínzott
+😨	félelemmel teli arc	félelemmel teli arc|arc|félelem|rémült
+😰	aggódó arc nyitott szájjal és verejtékkel	aggódó arc nyitott szájjal és verejtékkel|arc|hideg verejték|nyitott száj|rohanás
+😥	csalódott, de megkönnyebbült arc	csalódott, de megkönnyebbült arc|arc|csalódott|de megkönnyebbült arc|huhh|megkönnyebbült
+😢	síró arc	síró arc|arc|könnycsepp|sírás|szomorúság
+😭	zokogó arc	zokogó arc|arc|könnyek|sírás|szomorúság|zokogás
+😱	félelemtől sikoltó arc	félelemtől sikoltó arc|arc|félelem|munch|rémület|sikoly
+😖	összezavarodott arc	összezavarodott arc|arc|összezavarodott
+😣	állhatatos arc	állhatatos arc|állhatatosság|arc
+😞	csalódott arc	csalódott arc|arc|csalódott
+😓	lehangolt arc verejtékkel	lehangolt arc verejtékkel|arc|verejték
+😩	kimerült arc	kimerült arc|arc|fáradt|kimerült|megviselt
+😫	fáradt arc	fáradt arc|arc|fáradtság
+🥱	ásító arc	ásító arc|arc|ásít|ásítás|ásító|fáradt
+😤	orrából gőzt fújtató arc	orrából gőzt fújtató arc|arc|győzelem|siker
+😡	duzzogó arc	duzzogó arc|arc|dühös|duzzog|mérges|vörös
+😠	mérges arc	mérges arc|arc|dühös|mérges
+🤬	arc jelekkel a száján	arc jelekkel a száján|káromkodás
+😈	mosolygó arc szarvakkal	mosolygó arc szarvakkal|arc|fantasy|mese|mosoly|ördög|szarvak
+👿	ördög	ördög|démon|fantasy|mérges arc szarvakkal|mese
+💀	koponya	koponya|csont|halál|szörny
+☠️	koponya csontokkal	koponya csontokkal|arc|csont|csontok|halál|koponya
+💩	kakihalom	kakihalom|kaka|kaki|kakiarc|képregény
+🤡	bohócfej	bohócfej|bohóc|fej
+👹	ogre	ogre|arc|japán|lény|mese|óriás|szörny
+👺	kobold	kobold|arc|fantasy|japán|lény|mese|szörny
+👻	szellem	szellem|arc|kísértet|lény|mese|szörny
+👽	földönkívüli	földönkívüli|idegen|ufó|űrlény
+👾	földönkívüli szörny	földönkívüli szörny|földönkívüli|idegen|szörny|ufó|űrlény
+🤖	robot	robot|arc|szörny
+😺	nevető macska	nevető macska|arc|macska|mosoly|nyitott|száj
+😸	nevető macska mosolygó szemmel	nevető macska mosolygó szemmel|arc|macska|mosolygó|nevetés|szem
+😹	macska örömkönnyekkel	macska örömkönnyekkel|arc|könny|macska|mosoly|örömkönny
+😻	mosolygó macska szív alakú szemmel	mosolygó macska szív alakú szemmel|arc|macska|mosoly|szerelem|szív
+😼	macska fanyar mosollyal	macska fanyar mosollyal|arc|fanyar|irónia|macska|mosoly
+😽	csókoló macska	csókoló macska|arc|csók|csókoló|macska
+🙀	kimerült macska	kimerült macska|arc|hűha|kimerült|macska
+😿	síró macska	síró macska|arc|macska|sírás|síró|szomorú
+😾	duzzogó macska	duzzogó macska|arc|duzzogás|duzzogó|macska
+❤️	vörös szív	vörös szív|piros|szív
+🧡	narancssárga szív	narancssárga szív|narancssárga
+💛	sárga szív	sárga szív|sárga|szív
+💚	zöld szív	zöld szív|szív|zöld
+💙	kék szív	kék szív|kék|szív
+💜	lila szív	lila szív|lila|szív
+🖤	fekete szív	fekete szív|fekete|gonosz|szív
+🤍	fehér szív	fehér szív|fehér|szív
+🤎	barna szív	barna szív|barna|szív
+💔	összetört szív	összetört szív|összetört|szív
+❣️	nagy szív alakú felkiáltójel	nagy szív alakú felkiáltójel|írásjel|központozás|szív
+💕	két szív	két szív|szerelem|szerelmes szívek|szív|szívek
+💞	forgó szívek	forgó szívek|forgás|szív
+💓	dobogó szív	dobogó szív|szív|szívdobogás
+💗	növekvő szív	növekvő szív|idegesség|izgalom|szív|szívdobogás
+💖	ragyogó szív	ragyogó szív|izgatott|ragyogás|szív
+💘	nyíllal átlőtt szív	nyíllal átlőtt szív|Cupido|nyíl|romantika|szerelem
+💝	szív szalaggal	szív szalaggal|ajándék|szalag|szív|valentin-nap
+💯	száz pont	száz pont|100|száz|teljes pontszám
+💢	a düh szimbóluma	a düh szimbóluma|dühös|képregény|mérges
+💥	ütközés	ütközés|bumm|képregény
+💫	szédülés	szédülés|csillagokat lát|képregény
+💦	izzadságcseppek	izzadságcseppek|izzadság|képregény
+💨	rohanás	rohanás|futás|képregény
+💬	szövegbuborék	szövegbuborék|beszéd|buborék|képregény|párbeszéd
+💭	gondolatbuborék	gondolatbuborék|buborék|gondolat|képregény
+💤	alvás	alvás|képregény
+👋	integető kéz	integető kéz|integetés|kéz|test
+🤚	kézfej	kézfej|felemelt
+🖐️	felemelt kéz szétálló ujjakkal	felemelt kéz szétálló ujjakkal|kéz|szétálló|test|ujj
+✋	felemelt kéz	felemelt kéz|fel|kéz|test
+🖖	star trek-üdvözlet	star trek-üdvözlet|kéz|spock|star trek|test|ujj|vulcan
+👌	ok jel	ok jel|kéz|oké|rendben|test
+🤌	összecsippentett ujjak	összecsippentett ujjak|gúnyos|kézmozdulat|kihallgatás|összecsippentett|ujjak
+🤏	csippentő kéz	csippentő kéz|kis összeg
+✌️	győzelmi jelet mutató kéz	győzelmi jelet mutató kéz|betű|jel|kéz|kézjel|test
+🤞	keresztezett ujjak	keresztezett ujjak|keresztezett|szerencse|ujj
+🤟	szeretlek kézmozdulat	szeretlek kézmozdulat|kéz|szeretlek
+🤘	metálvilla	metálvilla|kéz|metál|ördögvilla|szarvak
+🤙	„hívj fel” kézjel	„hívj fel” kézjel|hívás|kéz
+👈	kéz balra mutató ujjal	kéz balra mutató ujjal|kéz|mutatóujj|tenyér|test|ujj
+👉	kéz jobbra mutató ujjal	kéz jobbra mutató ujjal|kéz|mutatóujj|tenyér|test|ujj
+👆	tenyér felfelé mutató ujjal	tenyér felfelé mutató ujjal|felfelé|kéz|mutatóujj|tenyér|test|ujj
+🖕	középső ujj	középső ujj|kéz|test|ujj
+👇	tenyér lefelé mutató ujjal	tenyér lefelé mutató ujjal|kéz|lefelé|mutatóujj|tenyér|test|ujj
+☝️	kéz felfelé mutató ujjal	kéz felfelé mutató ujjal|felfelé|kéz|mutatóujj|test|ujj
+👍	felfelé mutató hüvelykujj	felfelé mutató hüvelykujj|hüvelykujj felfelé|kéz|oké|rendben|test
+👎	lefelé mutató hüvelykujj	lefelé mutató hüvelykujj|hüvelykujj lefelé|kéz|test
+✊	felemelt ököl	felemelt ököl|felemelt|ököl|test|ütés
+👊	ütésre emelt ököl	ütésre emelt ököl|felemelt|ököl|test|ütés
+🤛	balra néző ököl	balra néző ököl|bal szélső|ököl
+🤜	jobbra néző ököl	jobbra néző ököl|jobb szélső|ököl
+👏	tapsoló kéz	tapsoló kéz|kéz|taps|test
+🙌	kezét felemelő ember	kezét felemelő ember|kéz|test|ünneplés|vidámság
+👐	széttárt kéz	széttárt kéz|kéz|kitárva|test
+🤲	felfelé fordított tenyerek	felfelé fordított tenyerek|ima
+🤝	kézfogás	kézfogás|megállapodás|találkozás|üdvözlés
+🙏	összetett kéz	összetett kéz|ima|kérés|köszönet|test
+✍️	író kéz	író kéz|írás|kéz|test
+💅	körömlakk	körömlakk|kifestés|köröm|lakk|manikűr
+🤳	szelfi	szelfi|fényképező|telefon
+💪	befeszített bicepsz	befeszített bicepsz|bicepsz|izom|karizom|képregény
+🧠	agy	agy|intelligens
+👀	szemek	szemek|arc|szem|test
+👁️	szem	szem|test
+👅	nyelv	nyelv|test
+👄	száj	száj|ajkak|test
+👶	baba	baba|kisbaba
+🧒	gyerek	gyerek|gyermek
+👦	fiú	fiú|kisfiú|srác
+👧	lány	lány|kislány|lányka
+🧑	felnőtt	felnőtt
+👨	férfi	férfi
+👩	nő	nő
+🧓	idősebb felnőtt	idősebb felnőtt|idős|nemi szempontból semleges
+👴	idős férfi	idős férfi|öregember
+👵	idős nő	idős nő|öreg néni
+🙍	rosszalló ember	rosszalló ember|rosszallás|rosszalló tekintet
+🙎	duzzogó ember	duzzogó ember|duzzogás
+🙅	tiltás mutatása	tiltás mutatása|kézjel|nem szabad|tilos|tiltott
+🙆	beleegyezés mutatása	beleegyezés mutatása|kézjel|oké|rendben
+💁	ember az információs pultnál	ember az információs pultnál|információ|kéz|segítség
+🙋	vidáman intő ember	vidáman intő ember|boldog|integet|vidám
+🙇	meghajló ember	meghajló ember|bocsánatkérés|meghajlás|sajnálat
+🤦	kézbe temetett arc	kézbe temetett arc|arc|elkeseredés|kéz|nem hiszem el
+🤷	vállrándítás	vállrándítás|közömbös|nem érdekel|rándít|váll
+👮	zsaru	zsaru|rendőrség
+🕵️	detektív	detektív|kopó
+💂	gárdista	gárdista|őrség
+👷	építőmunkás	építőmunkás|építkezés|sisak|védősisak
+🤴	herceg	herceg
+👸	hercegnő	hercegnő|fantasy|mese|mesehős
+🧙	varázsló	varázsló|boszorkány|boszorkánymester|mágus
+🧚	tündér	tündér|Oberon|Puck|Titánia
+🧛	vámpír	vámpír|Drakula|élőhalott
+🧜	sellő	sellő|hableány|hablegény
+🧝	tünde	tünde|mágikus
+🧞	dzsinn	dzsinn
+🧟	zombi	zombi|élőhalott|élőholt|sétáló halott
+🏃	futó	futó|futás|maraton
+💃	táncoló nő	táncoló nő|nő|tánc|táncoló
+🕺	táncoló férfi	táncoló férfi|férfi|tánc
+👯	bulizó emberek	bulizó emberek|buli|lányok|nő|nyuszi|nyuszifül|parti
+🧘	ember lótuszülésben	ember lótuszülésben|jóga|meditáció
+🛌	ember az ágyban	ember az ágyban|alvás|szálloda
+👪	család	család|anya|anyuka|apa|apuka|gyermek
+👫	kézen fogva álló férfi és nő	kézen fogva álló férfi és nő|kéz a kézben|pár
+🐶	kutyafej	kutyafej|fej|kedvenc|kisállat|kutya
+🐱	macskafej	macskafej|cica|fej|kedvenc|kisállat|macska
+🐭	egérfej	egérfej|egér|fej
+🐹	hörcsögfej	hörcsögfej|fej|hörcsög|kedvenc|kisállat
+🐰	nyúlfej	nyúlfej|fej|kedvenc|kisállat|nyúl|nyuszi
+🦊	rókafej	rókafej|fej|róka
+🐻	medvefej	medvefej|fej|maci|medve
+🐼	pandafej	pandafej|fej|panda
+🐨	koala	koala|fej|maci|medve
+🐯	tigrisfej	tigrisfej|fej|tigris
+🦁	oroszlánfej	oroszlánfej|állatöv|csillagjegy|fej|oroszlán
+🐮	tehénfej	tehénfej|fej|tehén
+🐷	malacfej	malacfej|disznó|fej|malac
+🐸	békafej	békafej|béka|fej
+🐵	majomfej	majomfej|állat|fej|majom
+🙈	nem láttam semmit	nem láttam semmit|majom|nem|nem lát semmit|tilos
+🙉	nem hallottam semmit	nem hallottam semmit|majom|nem|nem hall semmit|tilos
+🙊	nem szólok semmit	nem szólok semmit|majom|nem|nem szól semmit|tilos
+🐔	tyúk	tyúk|madár
+🐧	pingvin	pingvin|madár
+🐦	madár	madár
+🐤	naposcsibe	naposcsibe|kiscsibe|madár
+🦆	kacsa	kacsa|madár
+🦅	sas	sas|madár
+🦉	bagoly	bagoly|bölcs|madár
+🦇	denevér	denevér|állat|drakula|vámpír
+🐺	farkasfej	farkasfej|farkas|fej
+🐗	vaddisznó	vaddisznó|disznó
+🐴	lófej	lófej|fej|ló
+🦄	unikornisfej	unikornisfej|egyszarvú|fej|unikornis
+🐝	méh	méh|méhecske|rovar
+🐛	rovar	rovar|bogár
+🦋	pillangó	pillangó|rovar|szép
+🐌	csiga	csiga
+🐞	katica	katica|bogár|katicabogár|rovar
+🐜	hangya	hangya|rovar
+🕷️	pók	pók|rovar
+🐢	teknős	teknős|teknőc|teknősbéka
+🐍	kígyó	kígyó|állatöv|csillagjegy
+🦎	gyík	gyík|hüllő
+🦖	T. rex	T. rex|Tyrannosaurus rex
+🐙	polip	polip|oktopusz
+🦑	tintahal	tintahal|étel
+🦀	rák	rák|állatöv|csillagjegy
+🐠	trópusi hal	trópusi hal|díszhal|hal|trópusi
+🐬	delfin	delfin
+🐳	fröcskölő bálna	fröcskölő bálna|bálna|fej|fröcskölés
+🦈	cápa	cápa|hal
+🐊	krokodil	krokodil
+🐘	elefánt	elefánt|ormány
+🦒	zsiráf	zsiráf|folt|foltok
+🐪	teve	teve|dromedár|púposteve
+🐿️	mókus	mókus|mogyoró
+🦔	sün	sün|tüskés
+🌵	kaktusz	kaktusz|növény
+🎄	karácsonyfa	karácsonyfa|fa|fenyőfa|karácsony|ünnep
+🌲	örökzöld	örökzöld|fa|növény
+🌳	lombhullató fa	lombhullató fa|fa|lombhullató|növény
+🌴	pálmafa	pálmafa|fa|növény|pálma
+🌱	palánta	palánta|növény
+🌿	gyógynövény	gyógynövény|levél|növény
+☘️	lóhere	lóhere|növény
+🍀	négylevelű lóhere	négylevelű lóhere|lóhere|négylevelű|szerencse
+🍁	juharlevél	juharlevél|juhar|levél|növény
+🍂	lehullott levél	lehullott levél|lehullott|levél|növény
+🍄	gomba	gomba|növény
+🌷	tulipán	tulipán|növény|virág
+🌹	rózsa	rózsa|növény|virág
+🥀	hervadt virág	hervadt virág|hervadt|virág
+🌺	hibiszkusz	hibiszkusz|növény|virág
+🌸	cseresznyevirág	cseresznyevirág|cseresznye|virág
+🌼	virágzás	virágzás|növény|virág
+🌻	napraforgó	napraforgó|nap|növény|virág
+🌞	nap arccal	nap arccal|arc|égitest|időjárás|nap
+🌝	telihold arccal	telihold arccal|arc|ég|holdfázisok|telihold
+🌙	növekvő hold	növekvő hold|ég|hold|holdfázisok|sarló
+⭐	csillag	csillag
+🌟	fénylő csillag	fénylő csillag|csillag|csillogás|fény
+✨	szikrák	szikrák|csillag|szikra
+⚡	magasfeszültség	magasfeszültség|nagyfeszültség|veszély|villám
+🔥	tűz	tűz|láng
+🌈	szivárvány	szivárvány|eső|időjárás
+☀️	nap	nap|fényes sugarak|időjárás|napos|napsugarak
+⛅	nap egy felhő mögött	nap egy felhő mögött|felhő|időjárás|nap
+☁️	felhő	felhő|időjárás
+🌧️	felhő esővel	felhő esővel|eső|felhő|időjárás
+⛈️	felhő villámmal és esővel	felhő villámmal és esővel|eső|felhő|időjárás|mennydörgés
+❄️	hópehely	hópehely|hideg|hó|időjárás
+☃️	hóember	hóember|hideg|hó|időjárás
+🌊	vízhullám	vízhullám|hullám|időjárás|óceán|tenger|víz
+💧	csepp	csepp|hideg|időjárás|izzadság|vicces
+🌍	Európát és Afrikát mutató földgömb	Európát és Afrikát mutató földgömb|Afrika|Európa|föld|földgömb|világ
+🍏	zöld alma	zöld alma|alma|gyümölcs|növény|zöld
+🍎	piros alma	piros alma|alma|gyümölcs|növény|piros
+🍐	körte	körte|gyümölcs|növény
+🍊	mandarin	mandarin|gyümölcs|narancs|növény
+🍋	citrom	citrom|citrusféle|gyümölcs|növény
+🍌	banán	banán|gyümölcs|növény
+🍉	görögdinnye	görögdinnye|gyümölcs|növény
+🍇	szőlő	szőlő|gyümölcs|növény
+🍓	eper	eper|gyümölcs|növény|szamóca
+🫐	áfonya	áfonya
+🍒	cseresznye	cseresznye|gyümölcs|növény
+🍑	őszibarack	őszibarack|gyümölcs|növény
+🥭	mangó	mangó|gyümölcs|trópusi
+🍍	ananász	ananász|gyümölcs|növény
+🥥	kókuszdió	kókuszdió|pálma|piña colada
+🥝	kivi	kivi|étel|gyümölcs
+🍅	paradicsom	paradicsom|növény|zöldség
+🥑	avokádó	avokádó|étel|gyümölcs
+🍆	padlizsán	padlizsán|növény|zöldség
+🥔	krumpli	krumpli|étel|zöldség
+🥕	sárgarépa	sárgarépa|étel|zöldség
+🌽	kukoricacső	kukoricacső|cső|kukorica|növény
+🌶️	erőspaprika	erőspaprika|erős|növény|paprika
+🥒	uborka	uborka|étel|zöldség
+🥦	brokkoli	brokkoli|vadkáposzta
+🧄	fokhagyma	fokhagyma|ízesítés
+🧅	hagyma	hagyma|ízesítés
+🥜	földimogyoró	földimogyoró|étel|mogyoró
+🍞	kenyér	kenyér|vekni
+🥐	croissant	croissant|étel|francia|reggeli
+🥖	bagett	bagett|étel|francia|kenyér
+🥨	perec	perec|csavart
+🧀	sajtdarab	sajtdarab|lyukas sajt|sajt
+🥚	tojás	tojás|étel
+🍳	sütés-főzés	sütés-főzés|serpenyő|tojás
+🥓	szalonna	szalonna|bacon|étel|hús
+🥩	húsdarab	húsdarab|bárányszelet|hússzelet|sertésszelet|steak
+🍗	csirkecomb	csirkecomb|baromfi|comb|csirke|csontos
+🍖	csontos hús	csontos hús|csont|hús
+🌭	hot dog	hot dog|hotdog|kifli|kolbász|mustár|virsli
+🍔	hamburger	hamburger|burger|hambi
+🍟	sült krumpli	sült krumpli|krumpli|sültkrumpli
+🍕	pizza	pizza|sajtos|szelet
+🥪	szendvics	szendvics|kenyér
+🌮	taco	taco|étel|mexikói
+🌯	burrito	burrito|étel|mexikói
+🥗	zöld saláta	zöld saláta|étel|saláta|zöld
+🍝	spagetti	spagetti|tészta
+🍜	gőzölgő tál	gőzölgő tál|forró|gőzölög|tál|tészta
+🍲	egy tál étel	egy tál étel|ennivaló|étel|tál
+🍛	currys rizs	currys rizs|curry|rizs
+🍣	szusi	szusi|étel
+🍱	japán ételdoboz	japán ételdoboz|bento|ételdoboz
+🥟	gombóc	gombóc|töltött tészta
+🍤	sült garnélarák	sült garnélarák|rák|sült|tenger gyümölcsei
+🍙	rizsgolyó	rizsgolyó|golyó|japán|rizs
+🍚	főtt rizs	főtt rizs|főzött|rizs
+🍦	lágyfagylalt	lágyfagylalt|desszert|édesség|fagyi|gépi fagylalt
+🍩	fánk	fánk|desszert|édesség
+🍪	sütemény	sütemény|desszert|édesség|keksz|süti
+🎂	születésnapi torta	születésnapi torta|desszert|édesség|sütemény|süti|szülinap|torta
+🍰	gyümölcstorta	gyümölcstorta|desszert|édesség|sütemény|süti|torta|tortaszelet
+🧁	cupcake	cupcake|édesség|pékáru
+🍫	csokoládé	csokoládé|csoki|desszert|édesség|táblás csokoládé
+🍬	cukorka	cukorka|desszert|édesség
+🍭	nyalóka	nyalóka|cukorka|desszert|édesség
+🍯	mézes csupor	mézes csupor|bödön|csupor|méz|mézes bödön
+🍼	cumisüveg	cumisüveg|baba|cumi|tej
+🥛	egy pohár tej	egy pohár tej|ital|pohár|tej
+☕	forró ital	forró ital|forró|gőzölgő|ital|kávé|tea
+🍵	fül nélküli teáscsésze	fül nélküli teáscsésze|ital|tea|teáscsésze
+🍶	szaké	szaké|bár|csésze|ital|üveg
+🍾	üveg kiugró dugóval	üveg kiugró dugóval|bár|ital|kiugrik|kupak
+🍷	borospohár	borospohár|bár|bor|ital|pohár
+🍸	koktélos pohár	koktélos pohár|bár|ital|koktél|pohár
+🍹	trópusi ital	trópusi ital|bár|ital|koktél|trópusi
+🍺	söröskorsó	söröskorsó|bár|ital|korsó|sör
+🍻	összekoccanó söröskorsók	összekoccanó söröskorsók|bár|ital|koccintás|korsó|sör
+🥂	koccintó poharak	koccintó poharak|ivás|koccintás|koccintó|pohár|ünneplés
+🥃	feles pohár	feles pohár|alkohol|feles|tömény|whisky
+🧃	italos doboz	italos doboz|gyümölcsleves doboz
+🧉	maté	maté|ital
+🧊	jégkocka	jégkocka|hideg|jéghegy
+⚽	foci	foci|futball|labda
+🏀	kosárlabda	kosárlabda|kosár|labda
+🏈	amerikai foci	amerikai foci|amerikai futball|labda
+⚾	baseball	baseball|labda
+🎾	tenisz	tenisz|labda
+🏐	röplabda	röplabda|játék|labda|sport
+🏉	rögbi	rögbi|labda
+🎱	biliárd	biliárd|8-as|biliárdgolyó|golyó
+🏓	pingpong	pingpong|asztalitenisz|labda|sport|ütő
+🏸	tollaslabda	tollaslabda|játék|labda|tollas|ütő
+🏒	hokiütő és korong	hokiütő és korong|hoki|jéghoki|korong|labda|sport|ütő
+🥅	kapu	kapu|háló|sport
+⛳	zászló a lyuknál	zászló a lyuknál|golf|lyuk
+🏹	íj és nyíl	íj és nyíl|fegyver|íj|nyíl|nyilas
+🎣	horgászbot	horgászbot|bot|hal|pecabot
+🥊	bokszkesztyű	bokszkesztyű|boksz|kesztyű|sport
+🥋	karateruha	karateruha|dzsúdó|harcművészet|judo|karate|ruha|sport
+⛸️	jégkorcsolya	jégkorcsolya|jég|korcsolya
+🎿	sílécek	sílécek|hó|síelés|téli sportok
+🛷	szán	szán|szánkó
+🏂	snowboardozó	snowboardozó|hó|hódeszka|snowboard|téli sportok
+🏋️	súlyemelő	súlyemelő|sportoló|súly
+🤸	cigánykerék	cigánykerék|sport|sportoló|torna
+⛹️	ember labdával	ember labdával|labda|sportoló
+🤺	vívó	vívó|kard|sport|sportoló|vív|vívás
+🏇	lóverseny	lóverseny|ló|versenyló|zsoké
+🏊	úszó	úszó|úszás
+🏄	szörföző	szörföző|szörf
+🚴	kerékpáros	kerékpáros|bicikli|biciklista|kerékpár|sportoló
+🏆	kupa	kupa|díj
+🥇	aranyérem	aranyérem|arany|első|érem
+🥈	ezüstérem	ezüstérem|érem|ezüst|második
+🥉	bronzérem	bronzérem|bronz|érem|harmadik
+🏅	sportérem	sportérem|érem|medál
+🎖️	katonai kitüntetés	katonai kitüntetés|katonai|kitüntetés|medál|megemlékezés
+🎗️	emlékező szalag	emlékező szalag|emlékezés|megemlékezés|szalag
+🎫	jegy	jegy|belépő
+🎟️	belépőjegyek	belépőjegyek|belépő|jegy
+🎪	cirkuszsátor	cirkuszsátor|cirkusz|sátor
+🎭	előadóművészetek	előadóművészetek|előadás|maszkok|színház
+🎨	festőpaletta	festőpaletta|galéria|művészet|múzeum|paletta
+🎬	csapó	csapó|film
+🎤	mikrofon	mikrofon|hangjegyek|karaoke|zene
+🎧	fülhallgató	fülhallgató|zenehallgatás
+🎼	zenei kotta	zenei kotta|kotta|zene
+🎹	zenei billentyűzet	zenei billentyűzet|billentyűzet|hangszer|zene|zongora
+🥁	dob	dob|dobverő|zene
+🎷	szaxofon	szaxofon|hangszer|szaxi|zene
+🎺	trombita	trombita|hangszer|zene
+🎸	gitár	gitár|hangszer|zene
+🎻	hegedű	hegedű|hangszer|zene
+🎲	dobókocka	dobókocka|játék|kocka
+♟️	gyalog	gyalog|feláldozható|paraszt|sakk
+🎯	telitalálat	telitalálat|bullseye|játék|találat
+🎳	bowling	bowling|golyó|játék
+🎮	videojáték	videojáték|játék|kontroller
+🕹️	joystick	joystick|játék|videojáték
+🧩	kirakó	kirakó|darab|nyom|összekapcsolódó|puzzle
+🎉	partikellékek	partikellékek|buli|ünnep|ünnepi hangulat|ünneplés
+🎊	konfetti	konfetti|ünnep|ünnepi hangulat|ünneplés
+🎈	léggömb	léggömb|ünnep|ünnepi hangulat|ünneplés
+🎁	becsomagolt ajándék	becsomagolt ajándék|ajándék|becsomagolt|doboz|ünnep|ünnepi hangulat|ünneplés
+🎀	szalag	szalag|masni|ünnep|ünnepi hangulat|ünneplés
+🎃	töklámpás	töklámpás|halloween|töklámpa|ünnep|ünnepi hangulat|ünneplés
+🎆	tűzijáték	tűzijáték|ünnep|ünnepi hangulat|ünneplés
+🎇	csillagszóró	csillagszóró|tűzijáték|ünnep|ünnepi hangulat|ünneplés
+🧨	petárda	petárda|dinamit|robbanószer|tüzijáték
+🚗	autó	autó|jármű
+🚕	taxi	taxi|jármű|személyszállítás
+🚙	szabadidőautó	szabadidőautó|jármű|lakókocsi|SUV
+🚌	busz	busz|jármű
+🚎	trolibusz	trolibusz|busz|jármű|troli
+🏎️	versenyautó	versenyautó|autó|verseny|versenyzés
+🚓	rendőrautó	rendőrautó|autó|jármű|járőrautó|rendőrség
+🚑	mentő	mentő|jármű
+🚒	tűzoltóautó	tűzoltóautó|jármű|tűzoltóság
+🚐	mikrobusz	mikrobusz|busz|jármű|minibusz
+🚚	teherautó	teherautó|autó|jármű|teherfuvarozás
+🚜	traktor	traktor|jármű
+🛴	roller	roller
+🚲	kerékpár	kerékpár|bicikli|jármű
+🛵	robogó	robogó|motor
+🏍️	motorkerékpár	motorkerékpár|verseny|versenyzés
+🚨	rendőrautó villogója	rendőrautó villogója|autó|forgó|jármű|lámpa|villogó
+🚔	érkező rendőrautó	érkező rendőrautó|autó|érkező|jármű|járőrautó|rendőrség
+🚍	érkező busz	érkező busz|busz|érkezés|jármű
+🚘	érkező autó	érkező autó|autó|érkező|jármű|kocsi
+🚖	érkező taxi	érkező taxi|érkező|jármű|személyszállítás|taxi
+🚡	kötélpályás felvonó	kötélpályás felvonó|jármű|kötélpálya|levegő
+🚠	hegyi felvonó	hegyi felvonó|hegyi|jármű
+🚟	függővasút	függővasút|függő|jármű|vasút
+🚃	vasúti kocsi	vasúti kocsi|elektromos|kocsi|vasút|villamos|vonat
+🚋	villamoskocsi	villamoskocsi|jármű|kocsi|villamos
+🚞	hegyi vasút	hegyi vasút|jármű|kocsi
+🚝	egysínű vasút	egysínű vasút|jármű
+🚄	gyorsvasút	gyorsvasút|gyorsvonat|jármű|vasút
+🚅	golyóorrú gyorsvasút	golyóorrú gyorsvasút|golyóorrú|gyorsvonat|jármű|nagysebességű
+🚈	hév	hév|jármű|vasút
+🚂	mozdony	mozdony|gőz|jármű|vasút
+🚆	vonat	vonat|jármű|vasút
+🚇	metró	metró|földalatti|jármű
+🚊	villamos	villamos|jármű|nagyvárosi közlekedés
+🚉	állomás	állomás|jármű|vasút|vonat
+✈️	repülőgép	repülőgép|légi jármű
+🛫	repülőgép indulása	repülőgép indulása|felszállás|indulás|légi jármű|repülőgép|utasfelvétel
+🛬	repülőgép érkezése	repülőgép érkezése|érkezés|légi jármű|leszállás|repülőgép
+🛩️	kisrepülő	kisrepülő|légi jármű|repülőgép
+💺	ülés	ülés|szék
+🛰️	műhold	műhold|jármű|szatellit|űr
+🚀	rakéta	rakéta|jármű|űr
+🛸	repülő csészealj	repülő csészealj|UFO|ufó
+🚁	helikopter	helikopter|légi jármű
+🛶	kenu	kenu|csónak
+⛵	vitorlás hajó	vitorlás hajó|hajó|jacht|tenger|vitorlás|vízi jármű
+🚤	motoros siklócsónak	motoros siklócsónak|csónak|vízi jármű
+🛳️	utasszállító hajó	utasszállító hajó|csónak|utasszállítás|vízi jármű
+⛴️	komp	komp|hajó|utasszállítás
+🚢	hajó	hajó|vízi jármű
+⚓	vasmacska	vasmacska|hajózás|horgony|kikötés
+⛽	benzinkút	benzinkút|benzin|dízel|kút|tank|töltőállomás
+🚧	útépítés	útépítés|sorompó
+🚦	függőleges közlekedési lámpa	függőleges közlekedési lámpa|közlekedési|lámpa
+🗺️	világtérkép	világtérkép|föld|térkép|világ
+🗿	moai	moai|arc|japán|szobor
+🗽	Szabadság-szobor	Szabadság-szobor|szabadság|szobor
+🗼	Tokiói torony	Tokiói torony|tokió|torony
+🏰	vár	vár|épület|európai
+🏯	japán kastély	japán kastély|épület|japán|kastély
+🏟️	stadion	stadion|sportlétesítmény
+🎡	óriáskerék	óriáskerék|játék|vidámpark
+🎢	hullámvasút	hullámvasút|hullámnvasút|játék|vidámpark
+🎠	ló a körhintáról	ló a körhintáról|játék|körhinta|vidámpark
+⛲	szökőkút	szökőkút
+⛱️	ernyő a földön	ernyő a földön|ernyő|eső|időjárás|nap
+🏖️	strand napernyővel	strand napernyővel|napernyő|strand|tengerpart
+🏝️	lakatlan sziget	lakatlan sziget|sivatag|sziget
+🏜️	sivatag	sivatag|kaktusz
+🌋	vulkán	vulkán|kitörés|tűzhányó
+⛰️	hegy	hegy|hegység
+🏔️	hegy hótakaróval	hegy hótakaróval|hegy|hideg|hó
+🗻	Fudzsi-hegy	Fudzsi-hegy|fudzsi|hegy
+🏕️	sátorozás	sátorozás|kemping
+⛺	sátor	sátor|kempingezés|szállás
+🏠	lakóház	lakóház|épület|ház|otthon
+🏡	ház kerttel	ház kerttel|épület|ház|kert|otthon
+🏢	irodaépület	irodaépület|épület
+🏥	kórház	kórház|doktor|épület|gyógyítás|orvos
+🏦	bank	bank|épület
+🏨	hotel	hotel|épület
+🏪	kisbolt	kisbolt|bolt|éjjel-nappali|épület|non-stop
+🏫	iskola	iskola|épület
+⛪	templom	templom|épület|kereszt|keresztény|vallás
+🕌	mecset	mecset|iszlám|mohamedán|muszlim|vallás
+🌃	éjszaka csillagokkal	éjszaka csillagokkal|csillag|derült idő|éjszaka
+🌆	városkép alkonyatkor	városkép alkonyatkor|alkonyat|este|naplemente|város
+🌅	napfelkelte	napfelkelte|felkelő nap|nap|reggel
+🌄	hegyek mögött felkelő nap	hegyek mögött felkelő nap|hegyek|nap|napfelkelte
+🌉	híd éjszaka	híd éjszaka|éjszaka|híd
+⌚	óra	óra|karóra
+📱	mobiltelefon	mobiltelefon|mobil|rádiótelefon|telefon
+💻	laptop	laptop|notebook|számítógép
+⌨️	billentyűzet	billentyűzet|számítógép
+🖥️	asztali számítógép	asztali számítógép|asztali|pc|számítógép
+🖨️	nyomtató	nyomtató|számítógép
+🖱️	számítógépes egér	számítógépes egér|3 gombos|egér|három|számítógép
+💽	minidisk	minidisk|lemez|optikai|számítógép
+💾	floppylemez	floppylemez|floppy|hajlékonylemez|lemez|számítógép
+💿	optikai lemez	optikai lemez|blu-ray|dvd|lemez|optikai|számítógép
+📀	dvd	dvd|blu-ray|cd|lemez|optikai|számítógép
+📷	fényképezőgép	fényképezőgép|kamera
+📸	fényképező vakuval	fényképező vakuval|fényképezőgép|vaku|videó
+📹	videokamera	videokamera|kamera|videók
+🎥	kamera	kamera|felvevő|film|mozi
+📞	telefonkagyló	telefonkagyló|kagyló|telefon
+☎️	telefon	telefon
+📺	televízió	televízió|tévé|tévékészülék
+📻	rádió	rádió|rádiókészülék
+🎙️	stúdiómikrofon	stúdiómikrofon|mikrofon|stúdió|zene
+⏰	ébresztőóra	ébresztőóra|ébresztés|óra|vekker
+⏳	nem lejárt homokóra	nem lejárt homokóra|homok|homokóra|idő
+📡	parabolaantenna	parabolaantenna|antenna|műhold|tányér
+🔋	elem	elem|akkumulátor
+🔌	elektromos dugó	elektromos dugó|dugó|elektronika|villamosság
+💡	villanykörte	villanykörte|fény|képregény|ötlet|világítás
+🔦	zseblámpa	zseblámpa|elektronikus|elemlámpa|fény|világítás
+🕯️	gyertya	gyertya|világítás
+💸	pénz szárnyakkal	pénz szárnyakkal|bankjegy|dollár|pénz|szárnyak
+💵	dollár bankjegy	dollár bankjegy|bank|bankjegy|bankó|dollár|papírpénz|pénz|pénznem
+💶	euró bankjegy	euró bankjegy|bank|bankjegy|bankó|euró|papírpénz|pénz|pénznem
+💰	pénzeszsák	pénzeszsák|dollár|pénz|zsák
+💳	hitelkártya	hitelkártya|bank|bankkártya|kártya
+💎	ékkő	ékkő|ékszer|gyémánt|romantika
+⚖️	kétkarú mérleg	kétkarú mérleg|eszköz|felszerelés|mérleg|tömeg
+🔧	csavarkulcs	csavarkulcs|szerszám|villáskulcs
+🔨	kalapács	kalapács|szerszám
+⚒️	kalapács és csákány	kalapács és csákány|csákány|kalapács|szerszám
+🛠️	kalapács és csavarkulcs	kalapács és csavarkulcs|csavarkulcs|kalapács|szerszám|villáskulcs
+⛏️	csákány	csákány|bányászat|szerszám
+🔩	csavar és anya	csavar és anya|anya|csavar|szerszám
+⚙️	fogaskerék	fogaskerék|szerszám
+🧲	mágnes	mágnes|mágneses|patkó|vonzódás
+🔫	vízipisztoly	vízipisztoly|fegyver|pisztoly|revolver
+💣	bomba	bomba|képregény
+🔪	konyhakés	konyhakés|eszköz|felszerelés|kés|konyha
+🗡️	tőr	tőr|fegyver|szúrás
+⚔️	keresztezett kardok	keresztezett kardok|fegyver|kardok|keresztbe tett|keresztezett
+🛡️	pajzs	pajzs|fegyver
+🔮	kristálygömb	kristálygömb|jövendő|jövendőmondás|mese
+🧿	nazar amulett	nazar amulett|bűbáj|gonoszűző|nazar|szem|talizmán
+💈	fodrászcégér	fodrászcégér|borbély|cégér|fodrász|hajvágás
+⚗️	lombik	lombik|eszköz|felszerelés|kémia
+🔭	távcső	távcső|eszköz|felszerelés
+🔬	mikroszkóp	mikroszkóp|eszköz|felszerelés
+💊	tabletta	tabletta|betegség|doktor|gyógyszer|orvos|pirula
+💉	fecskendő	fecskendő|eszköz|injekciós tű|orvos|vérvétel
+🧬	DNS	DNS|biológia|élet|fejlődés|gének|genetika
+🦠	mikróba	mikróba|amőba|baktérium|vírus
+🧪	kémcső	kémcső|kémia|kísérlet|labor|tudomány|vegyészet
+🌡️	hőmérő	hőmérő|időjárás
+🧹	seprű	seprű|boszorkány|seprés|tisztítás
+🧺	kosár	kosár|gazdálkodás|piknik|szennyes
+🧻	papírtekercs	papírtekercs|papírtörölköző|WC-papír
+🚽	vécé	vécé|mosdó|toalett
+🛁	fürdőkád	fürdőkád|fürdés
+🔑	kulcs	kulcs|jelszó
+🗝️	régi kulcs	régi kulcs|öreg kulcs
+🚪	ajtó	ajtó
+🛋️	kanapé és lámpa	kanapé és lámpa|kanapé|lámpa|szálloda
+🛏️	ágy	ágy|alvás|szálloda
+🧸	plüssmaci	plüssmaci|játék|játszótárs|plüss|tömött
+🖼️	kép kerettel	kép kerettel|bekeretezett kép|galéria|művészet|múzeum
+🛍️	bevásárlótáskák	bevásárlótáskák|bevásárlótáska|táska|vásárlás
+🛒	bevásárlókocsi	bevásárlókocsi|bevásárló|kocsi|shopping|vásárlás
+✉️	boríték	boríték|e-mail|levél
+📧	e-mail	e-mail|levél
+📦	csomag	csomag|doboz
+📫	csukott levelesláda felemelt zászlóval	csukott levelesláda felemelt zászlóval|csukott|levél|levelesláda|postaláda
+📝	feljegyzés	feljegyzés|ceruza|lap
+📄	felfelé néző oldal	felfelé néző oldal|dokumentum|lap
+📅	naptár	naptár|dátum
+📆	fali naptár	fali naptár|naptár
+📈	növekvő diagram	növekvő diagram|diagram|felfelé|növekedés|trend
+📉	csökkenő diagram	csökkenő diagram|csökkenés|diagram|lefelé|trend
+📊	oszlopdiagram	oszlopdiagram|diagram|oszlop|sáv
+📋	írótábla	írótábla
+📌	rajzszög	rajzszög
+📍	kerek rajzszög	kerek rajzszög|rajzszög
+📎	gemkapocs	gemkapocs|papírkapocs
+✂️	olló	olló|eszköz
+🗑️	papírkosár	papírkosár
+🔒	lakat	lakat|zárt|zárva
+🔓	nyitott lakat	nyitott lakat|kinyitás|lakat|nyitva
+🔐	zárt lakat kulccsal	zárt lakat kulccsal|biztonságos|kulcs|zárt|zárva
+📚	könyvek	könyvek|könyv
+📖	nyitott könyv	nyitott könyv|könyv|nyitott
+🔗	kapocs	kapocs|láncszem
+✏️	ceruza	ceruza|írószer
+🖊️	toll	toll|golyóstoll|írószer
+🔍	balra mutató nagyító	balra mutató nagyító|keresés|lencse|nagyító
+🔎	jobbra mutató nagyító	jobbra mutató nagyító|keresés|lencse|nagyító
+✅	vastag fehér pipa	vastag fehér pipa|jel|pipa
+☑️	jelölőnégyzet pipával	jelölőnégyzet pipával|négyzet|pipa|szavazás
+✔️	vastag pipa	vastag pipa|jel|pipa
+❌	áthúzásjel	áthúzásjel|jel|mégse|szorzás|x
+❎	áthúzásjel gomb	áthúzásjel gomb|jel|négyzet
+➕	plusz	plusz|+|jel|matematika
+➖	mínusz	mínusz|-|−|jel|matematika
+➗	osztás	osztás|÷|jel|matematika
+✖️	szorzás	szorzás|×|jel|mégse|x
+♾️	végtelen	végtelen|korlátlan|örökké|univerzális
+❓	piros kérdőjel	piros kérdőjel|írásjel|kérdés|kérdőjel|központozás
+❔	fehér kérdőjel	fehér kérdőjel|fehér|írásjel|kérdés|központozás
+❗	piros felkiáltójel	piros felkiáltójel|felkiáltás|felkiáltójel|írásjel|központozás
+❕	fehér felkiáltójel	fehér felkiáltójel|fehér|felkiáltás|írásjel|központozás
+‼️	dupla felkiáltójel	dupla felkiáltójel|felkiáltás|írásjel|központozás
+⁉️	felkiáltójel kérdőjellel	felkiáltójel kérdőjellel|felkiáltás|írásjel|kérdés|központozás
+⚠️	figyelmeztetés	figyelmeztetés|figyelem
+🚫	tilos	tilos|behajtás|nincs behajtás|tiltott
+⛔	behajtani tilos	behajtani tilos|behajtás|közlekedési tábla|nincs behajtás|tilos|tiltott
+📛	kitűző	kitűző|jelvény|név
+🔞	18 év alatt tilos	18 év alatt tilos|18-as karika|korhatár|tilos|tiltás|tiltott|tizennyolc
+📵	mobiltelefon használata tilos	mobiltelefon használata tilos|mobil|mobiltelefon|telefon|tilos|tiltott
+🚭	dohányozni tilos	dohányozni tilos|cigaretta|dohányzás|tilos|tiltott
+♻️	újrahasznosítás szimbólum	újrahasznosítás szimbólum|újra|újrahasznosítás
+🔰	a kezdő japán szimbóluma	a kezdő japán szimbóluma|japán|kezdő|levél|sárga
+💠	rombusz ponttal	rombusz ponttal|alakzat|képregény|rombusz
+🌀	ciklon	ciklon|hurrikán|időjárás|tájfun
+🔴	piros kör	piros kör|alakzat|kör|piros
+🟠	narancssárga kör	narancssárga kör|kör|narancssárga
+🟡	sárga kör	sárga kör|kör|sárga
+🟢	zöld kör	zöld kör|kör|zöld
+🔵	kék kör	kék kör|alakzat|kék|kör
+🟣	lila kör	lila kör|kör|lila
+⚫	fekete kör	fekete kör|alakzat|kör
+⚪	fehér kör	fehér kör|alakzat|kör
+🟥	vörös négyzet	vörös négyzet|négyzet|vörös
+🟩	zöld négyzet	zöld négyzet|négyzet|zöld
+🟦	kék négyzet	kék négyzet|kék|négyzet
+⬛	nagy fekete négyzet	nagy fekete négyzet|geometria|négyzet
+⬜	nagy fehér négyzet	nagy fehér négyzet|geometria|négyzet
+🔶	nagy narancssárga rombusz	nagy narancssárga rombusz|geometria|narancs|rombusz
+🔷	nagy kék rombusz	nagy kék rombusz|geometria|kék|rombusz
+🔺	fölfelé mutató piros háromszög	fölfelé mutató piros háromszög|alakzat|felfelé|piros
+🔻	lefelé mutató piros háromszög	lefelé mutató piros háromszög|alakzat|lefelé|piros
+➡️	jobbra mutató nyíl	jobbra mutató nyíl|irány|jobbra|kelet|nyíl
+⬅️	balra mutató nyíl	balra mutató nyíl|balra|irány|nyíl|nyugat
+⬆️	felfelé mutató nyíl	felfelé mutató nyíl|észak|felfelé|irány|nyíl
+⬇️	lefelé mutató nyíl	lefelé mutató nyíl|dél|irány|lefelé|nyíl
+↗️	jobbra felfelé mutató nyíl	jobbra felfelé mutató nyíl|északkelet|felfelé|irány|nyíl
+↘️	jobbra lefelé mutató nyíl	jobbra lefelé mutató nyíl|délkelet|irány|nyíl
+↙️	balra lefelé mutató nyíl	balra lefelé mutató nyíl|délnyugat|irány|nyíl
+↖️	balra felfelé mutató nyíl	balra felfelé mutató nyíl|északnyugat|irány|nyíl
+↕️	fel-le mutató nyíl	fel-le mutató nyíl|nyíl
+↔️	balra-jobbra mutató nyíl	balra-jobbra mutató nyíl|nyíl
+🔄	óramutató járásával ellentétes irányú nyilak gombja	óramutató járásával ellentétes irányú nyilak gombja|nyíl|óramutató járásával ellentétes
+🔃	óramutató járásával megegyező irányú függőleges nyilak	óramutató járásával megegyező irányú függőleges nyilak|nyíl|óramutató járásával megegyező|újratöltés
+🔙	vissza nyíl	vissza nyíl|nyíl|visszafelé
+🔚	vége nyíl	vége nyíl|nyíl|vége
+🔛	bekapcsolva nyíl	bekapcsolva nyíl|bekapcsolva|jelzés|nyíl
+🔜	hamarosan nyíl	hamarosan nyíl|hamarosan|jön|nyíl
+🔝	csúcsra nyíl	csúcsra nyíl|felfelé|nyíl|top
+🆗	OK gomb	OK gomb|OK
+🆒	COOL gomb	COOL gomb|cool
+🆕	NEW gomb	NEW gomb|new
+🆓	FREE gomb	FREE gomb|free
+🆙	UP! gomb	UP! gomb|jel|up
+🆘	SOS gomb	SOS gomb|segítség|sos
+🔢	számbevitel	számbevitel|1234|bevitel|számok
+🔤	latin betűk bevitele	latin betűk bevitele|abc|betűk|bevitel|latin
+#️⃣	gombfej: #	gombfej: #|gombfej
+*️⃣	gombfej: *	gombfej: *|gombfej
+0️⃣	gombfej: 0	gombfej: 0|gombfej
+1️⃣	gombfej: 1	gombfej: 1|gombfej
+2️⃣	gombfej: 2	gombfej: 2|gombfej
+3️⃣	gombfej: 3	gombfej: 3|gombfej
+4️⃣	gombfej: 4	gombfej: 4|gombfej
+5️⃣	gombfej: 5	gombfej: 5|gombfej
+6️⃣	gombfej: 6	gombfej: 6|gombfej
+7️⃣	gombfej: 7	gombfej: 7|gombfej
+8️⃣	gombfej: 8	gombfej: 8|gombfej
+9️⃣	gombfej: 9	gombfej: 9|gombfej
+🔟	gombfej: 10	gombfej: 10|gombfej
+©️	copyright (szerzői jog által védett)	copyright (szerzői jog által védett)|szerzői jog|védett
+®️	registered (bejegyzett)	registered (bejegyzett)|bejegyzett|védjegy
+™️	védjegy	védjegy|tm
+ℹ️	információforrás	információforrás|i|információ|tájékoztatás
+🔔	harang	harang
+🔕	áthúzott harang	áthúzott harang|harang|néma|némítás|némított|tilos|tiltott
+📢	hangosbeszélő	hangosbeszélő|hangos|közlemények
+📣	megafon	megafon|szurkolás
+🎵	hangjegy	hangjegy|zene
+🎶	hangjegyek	hangjegyek|hangjegy|zene
+💲	vastag dollárjel	vastag dollárjel|dollár|pénz|pénznem
+✳️	nyolcágú csillag	nyolcágú csillag|csillag
+❇️	szikra	szikra
+〰️	hullámos gondolatjel	hullámos gondolatjel|gondolatjel|hullámos|központozás
+➰	hurok	hurok
+🏁	kockás zászló	kockás zászló|autóverseny|kockás|versenyzés
+🚩	háromszög alakú zászló	háromszög alakú zászló|zászlórúd
+🏳️	lengő fehér zászló	lengő fehér zászló|lengő
+🏴	lengő fekete zászló	lengő fekete zászló|lengő
+🏳️‍🌈	szivárványszínű zászló	szivárványszínű zászló|szivárvány|szivárványszínű|zászló
+🏴‍☠️	kalózzászló	kalózzászló|fosztogató|Jolly Roger|kalóz|kincs

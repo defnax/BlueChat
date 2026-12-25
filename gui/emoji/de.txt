@@ -1,0 +1,755 @@
+😀	grinsendes Gesicht	grinsendes Gesicht|Gesicht|lol|lustig
+😃	grinsendes Gesicht mit großen Augen	grinsendes Gesicht mit großen Augen|Gesicht|lächeln|lol|lustig
+😄	grinsendes Gesicht mit lachenden Augen	grinsendes Gesicht mit lachenden Augen|Gesicht|lol|lustig
+😁	strahlendes Gesicht mit lachenden Augen	strahlendes Gesicht mit lachenden Augen|Gesicht|lustig|Zähne
+😆	Grinsegesicht mit zugekniffenen Augen	Grinsegesicht mit zugekniffenen Augen|geschlossene Augen|Gesicht|grinsendes Gesicht mit zusammengekniffenen Augen|offener Mund
+😅	grinsendes Gesicht mit Schweißtropfen	grinsendes Gesicht mit Schweißtropfen|Gesicht|lustig|Schweiß|schwitzen
+🤣	sich vor Lachen auf dem Boden wälzen	sich vor Lachen auf dem Boden wälzen|Gesicht|lachen
+😂	Gesicht mit Freudentränen	Gesicht mit Freudentränen|Gesicht|lachen|Tränen
+🙂	leicht lächelndes Gesicht	leicht lächelndes Gesicht|Gesicht|Lächeln|lächelnd
+🙃	umgekehrtes Gesicht	umgekehrtes Gesicht|auf dem Kopf stehen|Gesicht
+😉	zwinkerndes Gesicht	zwinkerndes Gesicht|Gesicht|Zwinkern
+😊	lächelndes Gesicht mit lachenden Augen	lächelndes Gesicht mit lachenden Augen|erröten|Freude|Gesicht|rote Wangen
+😇	lächelndes Gesicht mit Heiligenschein	lächelndes Gesicht mit Heiligenschein|Gesicht|Heiligenschein|Lächeln
+🥰	lächelndes Gesicht mit Herzen	lächelndes Gesicht mit Herzen|anhimmeln|verknallt|verliebt
+😍	lächelndes Gesicht mit herzförmigen Augen	lächelndes Gesicht mit herzförmigen Augen|Gesicht|verliebt
+🤩	überwältigt	überwältigt|Augen|Gesicht|Grinsen|Stern
+😘	Kuss zuwerfendes Gesicht	Kuss zuwerfendes Gesicht|Gesicht|Kuss
+😗	küssendes Gesicht	küssendes Gesicht|Gesicht|Kuss
+😚	küssendes Gesicht mit geschlossenen Augen	küssendes Gesicht mit geschlossenen Augen|Gesicht|rote Wangen
+😙	küssendes Gesicht mit lächelnden Augen	küssendes Gesicht mit lächelnden Augen|Gesicht|Kuss|lächelnde Augen
+😋	sich die Lippen leckendes Gesicht	sich die Lippen leckendes Gesicht|Gesicht|lecker|leckeres Essen
+😛	Gesicht mit herausgestreckter Zunge	Gesicht mit herausgestreckter Zunge|Gesicht|herausgestreckte Zunge
+😜	zwinkerndes Gesicht mit herausgestreckter Zunge	zwinkerndes Gesicht mit herausgestreckter Zunge|Gesicht|herausgestreckte Zunge|Zwinkern
+🤪	irres Gesicht	irres Gesicht|Auge|groß|klein
+😝	Gesicht mit herausgestreckter Zunge und zusammengekniffenen Augen	Gesicht mit herausgestreckter Zunge und zusammengekniffenen Augen|Gesicht|herausgestreckte Zunge
+🤑	Gesicht mit Dollarzeichen	Gesicht mit Dollarzeichen|Geld|Gesicht|Zunge
+🤗	Gesicht mit umarmenden Händen	Gesicht mit umarmenden Händen|Gesicht|umarmen|Umarmung
+🤭	verlegen kicherndes Gesicht	verlegen kicherndes Gesicht|Huch
+🤫	ermahnendes Gesicht	ermahnendes Gesicht|leise|pst
+🤔	nachdenkendes Gesicht	nachdenkendes Gesicht|Gesicht|nachdenken|nachdenklich
+🤐	Gesicht mit Reißverschlussmund	Gesicht mit Reißverschlussmund|Gesicht|Mund|Reißverschluss
+🤨	Gesicht mit hochgezogenen Augenbrauen	Gesicht mit hochgezogenen Augenbrauen|argwöhnisch|skeptisch
+😐	neutrales Gesicht	neutrales Gesicht|Gesicht|kein Kommentar
+😑	ausdrucksloses Gesicht	ausdrucksloses Gesicht|Gesicht|kein Kommentar
+😶	Gesicht ohne Mund	Gesicht ohne Mund|Gesicht|kein Mund|sprachlos
+😏	süffisant lächelndes Gesicht	süffisant lächelndes Gesicht|Gesicht
+😒	verstimmtes Gesicht	verstimmtes Gesicht|Gesicht|unglücklich
+🙄	Augen verdrehendes Gesicht	Augen verdrehendes Gesicht|Augen verdrehen|Gesicht
+😬	Grimassen schneidendes Gesicht	Grimassen schneidendes Gesicht|Gesicht|Grimasse|Zähne
+🤥	lügendes Gesicht	lügendes Gesicht|Gesicht|Lüge|Pinocchio-Nase
+😌	erleichtertes Gesicht	erleichtertes Gesicht|erleichtert|geschlossene Augen|Gesicht
+😔	nachdenkliches Gesicht	nachdenkliches Gesicht|Gesicht|nachdenklich
+😪	schläfriges Gesicht	schläfriges Gesicht|Gesicht|müde
+🤤	sabberndes Gesicht	sabberndes Gesicht|Gesicht|sabbern
+😴	schlafendes Gesicht	schlafendes Gesicht|Gesicht|schlafen|schnarchen|zzz
+😷	Gesicht mit Atemschutzmaske	Gesicht mit Atemschutzmaske|Arzt|Gesicht|Krankheit
+🤒	Gesicht mit Fieberthermometer	Gesicht mit Fieberthermometer|Fieberthermometer|Gesicht|krank
+🤕	Gesicht mit Kopfverband	Gesicht mit Kopfverband|Gesicht|Schmerzen|Verband|Verletzung
+🤢	würgendes Gesicht	würgendes Gesicht|Erbrechen|Gesicht|Übelkeit
+🤮	kotzendes Gesicht	kotzendes Gesicht|kotzen|krank
+🤧	niesendes Gesicht	niesendes Gesicht|Gesicht|niesen
+🥵	schwitzendes Gesicht	schwitzendes Gesicht|erhitzt|Fieber|heiß|Hitzschlag|schwitzen
+🥶	frierendes Gesicht	frierendes Gesicht|Eiszapfen|frieren|Frostbeule|kalt
+🥴	schwindeliges Gesicht	schwindeliges Gesicht|angetrunken|beschwipst|betrunken
+😵	benommenes Gesicht	benommenes Gesicht|benommen|Gesicht
+🤯	explodierender Kopf	explodierender Kopf|entsetzt|geschockt
+🤠	Gesicht mit Cowboyhut	Gesicht mit Cowboyhut|Cowboy|Gesicht|Hut
+🥳	Partygesicht	Partygesicht|Feiern|Party
+😎	lächelndes Gesicht mit Sonnenbrille	lächelndes Gesicht mit Sonnenbrille|cool|Gesicht|Sonnenbrille
+🤓	Strebergesicht	Strebergesicht|Gesicht|Nerd
+🧐	Gesicht mit Monokel	Gesicht mit Monokel|Monokel
+😕	verwundertes Gesicht	verwundertes Gesicht|Gesicht|verwundert
+😟	besorgtes Gesicht	besorgtes Gesicht|besorgt|Gesicht
+🙁	betrübtes Gesicht	betrübtes Gesicht|Gesicht|traurig
+☹️	düsteres Gesicht	düsteres Gesicht|Gesicht|traurig
+😮	Gesicht mit offenem Mund	Gesicht mit offenem Mund|erstaunt|Gesicht|offener Mund
+😯	verdutztes Gesicht	verdutztes Gesicht|erstaunt|Gesicht|sprachlos
+😲	erstauntes Gesicht	erstauntes Gesicht|erstaunt|Gesicht
+😳	errötetes Gesicht mit großen Augen	errötetes Gesicht mit großen Augen|errötetes Gesicht|Gesicht|rote Wangen|überrascht
+🥺	bettelndes Gesicht	bettelndes Gesicht|betteln|Gnade|Welpenaugen
+😦	entsetztes Gesicht	entsetztes Gesicht|Gesicht|offener Mund|verwundert
+😧	qualvolles Gesicht	qualvolles Gesicht|Gesicht|leidend
+😨	ängstliches Gesicht	ängstliches Gesicht|ängstlich|Gesicht
+😰	besorgtes Gesicht mit Schweißtropfen	besorgtes Gesicht mit Schweißtropfen|Gesicht|kalter Schweiß|offener Mund
+😥	trauriges aber erleichtertes Gesicht	trauriges aber erleichtertes Gesicht|enttäuscht|erleichtert|Gesicht|Schweiß
+😢	weinendes Gesicht	weinendes Gesicht|Gesicht|Träne|traurig
+😭	heulendes Gesicht	heulendes Gesicht|Gesicht|Tränen|traurig
+😱	vor Angst schreiendes Gesicht	vor Angst schreiendes Gesicht|Angst|Gesicht|schreien
+😖	verwirrtes Gesicht	verwirrtes Gesicht|Gesicht|verwirrt
+😣	entschlossenes Gesicht	entschlossenes Gesicht|durchhalten|Gesicht
+😞	enttäuschtes Gesicht	enttäuschtes Gesicht|Gesicht|traurig
+😓	bedrücktes Gesicht mit Schweiß	bedrücktes Gesicht mit Schweiß|Angstschweiß|bedrückt|Gesicht
+😩	erschöpftes Gesicht	erschöpftes Gesicht|erschöpft|Gesicht|müde
+😫	müdes Gesicht	müdes Gesicht|Gesicht|müde
+🥱	gähnendes Gesicht	gähnendes Gesicht|gähnen|gelangweilt|müde
+😤	schnaubendes Gesicht	schnaubendes Gesicht|erleichtert|Gesicht|gewonnen
+😡	schmollendes Gesicht	schmollendes Gesicht|Gesicht|rot|wütend
+😠	verärgertes Gesicht	verärgertes Gesicht|Gesicht|verärgert
+🤬	Gesicht mit Symbolen über dem Mund	Gesicht mit Symbolen über dem Mund|fluchen
+😈	grinsendes Gesicht mit Hörnern	grinsendes Gesicht mit Hörnern|Teufel
+👿	wütendes Gesicht mit Hörnern	wütendes Gesicht mit Hörnern|Fantasy|Gesicht|Teufelchen
+💀	Totenkopf	Totenkopf|Gesicht|Tod|tot
+☠️	Totenkopf mit gekreuzten Knochen	Totenkopf mit gekreuzten Knochen|Gesicht|Piratenflagge|Tod|tot|Totenkopf
+💩	Kothaufen	Kothaufen|Kot|Mist
+🤡	Clown-Gesicht	Clown-Gesicht|Clown|Gesicht
+👹	Ungeheuer	Ungeheuer|Gesicht|Japan|Märchen|Monster
+👺	Kobold	Kobold|Gesicht|Japan|Märchen|Monster|Tengu
+👻	Gespenst	Gespenst|Fantasy|Gesicht|Märchen
+👽	Außerirdischer	Außerirdischer|Alien|Gesicht|UFO
+👾	Computerspiel-Monster	Computerspiel-Monster|Gesicht|Monster|UFO
+🤖	Roboter	Roboter|Gesicht|Monster|Roboterkopf
+😺	grinsende Katze	grinsende Katze|Gesicht|grinsendes Katzengesicht|Katze|lol|lustig
+😸	grinsende Katze mit lachenden Augen	grinsende Katze mit lachenden Augen|Gesicht|grinsendes Katzengesicht mit lachenden Augen|Katze
+😹	Katze mit Freudentränen	Katze mit Freudentränen|Gesicht|Katze|Katzengesicht mit Freudentränen|lachen|Tränen
+😻	lachende Katze mit Herzen als Augen	lachende Katze mit Herzen als Augen|Gesicht|Katze|lachendes Katzengesicht mit Herzen als Augen|verliebt
+😼	verwegen lächelnde Katze	verwegen lächelnde Katze|Gesicht|ironisch|Katze|verwegen lächelndes Katzengesicht
+😽	küssende Katze	küssende Katze|Gesicht|Katze|küssendes Katzengesicht|rote Wangen
+🙀	erschöpfte Katze	erschöpfte Katze|Angst|erschöpftes Katzengesicht|Gesicht|Katze|schreien
+😿	weinende Katze	weinende Katze|Gesicht|Katze|Träne|traurig|weinendes Katzengesicht
+😾	schmollende Katze	schmollende Katze|Gesicht|Katze|schmollendes Katzengesicht|verärgert
+❤️	rotes Herz	rotes Herz|Herz
+🧡	oranges Herz	oranges Herz|orange
+💛	gelbes Herz	gelbes Herz|gelb|Herz
+💚	grünes Herz	grünes Herz|grün|Herz
+💙	blaues Herz	blaues Herz|blau|Herz
+💜	lila Herz	lila Herz|Herz|lila
+🖤	schwarzes Herz	schwarzes Herz|böse|Herz|schwarz
+🤍	weißes Herz	weißes Herz|Herz|weiß
+🤎	braunes Herz	braunes Herz|braun|Herz
+💔	gebrochenes Herz	gebrochenes Herz|Schmerz|Trennung
+❣️	Herz als Ausrufezeichen	Herz als Ausrufezeichen|Ausrufezeichen|Herz|Satzzeichen
+💕	zwei Herzen	zwei Herzen|Herz|Liebe
+💞	kreisende Herzen	kreisende Herzen|Liebe
+💓	schlagendes Herz	schlagendes Herz|Herz|Liebe
+💗	wachsendes Herz	wachsendes Herz|Aufregung|Liebe|Nervosität
+💖	funkelndes Herz	funkelndes Herz|Aufregung|Liebe
+💘	Herz mit Pfeil	Herz mit Pfeil|Herz|Liebe|Pfeil
+💝	Herz mit Schleife	Herz mit Schleife|Herz|Schleife|Valentinstag
+💯	100 Punkte	100 Punkte|100|Punktestand|volle Punktzahl
+💢	Ärger	Ärger|Comic|Wut
+💥	Zusammenstoß	Zusammenstoß|Comic|Kollision
+💫	schwindlig	schwindlig|Benommenheit|Comic|Stern|Sterne sehen
+💦	Schweißtropfen	Schweißtropfen|Comic|Schweiß
+💨	Staubwolke	Staubwolke|Comic|rennen|weglaufen
+💬	Sprechblase mit drei Punkten	Sprechblase mit drei Punkten|Dialog|Gespräch|Sprechblase|Unterhaltung
+💭	Gedankenblase	Gedankenblase|Comic|Nachdenken
+💤	Schlafen	Schlafen|Comic|Schlaf|Schnarchen|ZZZ
+👋	winkende Hand	winkende Hand|Hand|Winken
+🤚	erhobene Hand von hinten	erhobene Hand von hinten|erhoben|erhobener Handrücken|Hand
+🖐️	Hand mit gespreizten Fingern	Hand mit gespreizten Fingern|5|Finger|fünf|gespreizt|Hand
+✋	erhobene Hand	erhobene Hand|Hand
+🖖	vulkanischer Gruß	vulkanischer Gruß|lebe lang und in Frieden|Spock|spreizen|Star Trek|vulkanisch
+👌	OK-Zeichen	OK-Zeichen|exzellent|Hand|in Ordnung|OK|perfekt
+🤌	zusammengedrückte Finger	zusammengedrückte Finger|Bündelhand|geht’s noch?|Handgeste|was soll das?|was willst du?|zusammengelegte Fingerspitzen
+🤏	Wenig-Geste	Wenig-Geste|klein|kleine Menge|kleiner Betrag|unbedeutend|wenig
+✌️	Victory-Geste	Victory-Geste|Sieg|V
+🤞	Hand mit gekreuzten Fingern	Hand mit gekreuzten Fingern|Finger|gekreuzt|Hand
+🤟	Ich-liebe-dich-Geste	Ich-liebe-dich-Geste|Hand|ich liebe dich
+🤘	Teufelsgruß	Teufelsgruß|Finger|Hand|Hörner|Rock|Teufel
+🤙	Ruf-mich-an-Handzeichen	Ruf-mich-an-Handzeichen|anrufen|Hand
+👈	nach links weisender Zeigefinger	nach links weisender Zeigefinger|Finger|Handrückseite|links
+👉	nach rechts weisender Zeigefinger	nach rechts weisender Zeigefinger|Finger|Handrückseite|rechts
+👆	nach oben weisender Zeigefinger von hinten	nach oben weisender Zeigefinger von hinten|aufwärts|Finger|Handrückseite
+🖕	Mittelfinger	Mittelfinger|Finger|Hand
+👇	nach unten weisender Zeigefinger	nach unten weisender Zeigefinger|abwärts|Finger|Handrückseite
+☝️	nach oben weisender Zeigefinger von vorne	nach oben weisender Zeigefinger von vorne|Finger|Hand|Handvorderseite|nach oben|Zeigefinger
+👍	Daumen hoch	Daumen hoch|Daumen|gut|Hand|nach oben
+👎	Daumen runter	Daumen runter|Daumen|Hand|nach unten|schlecht
+✊	erhobene Faust	erhobene Faust|Faust
+👊	geballte Faust	geballte Faust|Faust|Hand
+🤛	Faust nach links	Faust nach links|Faust|nach links
+🤜	Faust nach rechts	Faust nach rechts|Faust|nach rechts
+👏	klatschende Hände	klatschende Hände|applaudieren|Beifall|Hände|Klatschen
+🙌	zwei erhobene Handflächen	zwei erhobene Handflächen|feiern
+👐	offene Hände	offene Hände|Hände|offen
+🤲	Handflächen nach oben	Handflächen nach oben|beten
+🤝	Handschlag	Handschlag|Hände|Händeschütteln|Vereinbarung
+🙏	zusammengelegte Handflächen	zusammengelegte Handflächen|beten|betende Hände|bitten|danken|Gebet|grüßen
+✍️	schreibende Hand	schreibende Hand|Hand|Schreiben
+💅	Nagellack	Nagellack|Kosmetik|Maniküre|Nagel|Nagelpflege
+🤳	Selfie	Selfie|Smartphone
+💪	angespannter Bizeps	angespannter Bizeps|Comic|Muskeln anspannen|stark
+🧠	Gehirn	Gehirn|intelligent
+👀	Augen	Augen|Auge|Gesicht
+👁️	Auge	Auge|Körperteil
+👅	Zunge	Zunge|Körperteil
+👄	Mund	Mund|Körperteil|Lippen
+👶	Baby	Baby|Gesicht
+🧒	Kind	Kind|geschlechtsneutral|jung
+👦	Junge	Junge|Gesicht
+👧	Mädchen	Mädchen|Gesicht
+🧑	Person	Person|erwachsene Person|geschlechtsneutral|Mensch|ohne eindeutiges Geschlecht
+👨	Mann	Mann
+👩	Frau	Frau
+🧓	ältere Person	ältere Person|alt|älterer Mensch|erwachsene Person|geschlechtsneutral|ohne eindeutiges Geschlecht
+👴	älterer Mann	älterer Mann|Gesicht|Mann|Senior
+👵	ältere Frau	ältere Frau|Frau|Gesicht|Seniorin
+🙍	missmutige Person	missmutige Person|Gesicht
+🙎	schmollende Person	schmollende Person|Schmollen
+🙅	Person mit überkreuzten Armen	Person mit überkreuzten Armen|verboten|x
+🙆	Person mit Händen auf dem Kopf	Person mit Händen auf dem Kopf|alles in Ordnung|o
+💁	Infoschalter-Mitarbeiter(in)	Infoschalter-Mitarbeiter(in)|Gesicht|Hilfe|Informationen
+🙋	Person mit erhobenem Arm	Person mit erhobenem Arm|Siegerpose
+🙇	sich verbeugende Person	sich verbeugende Person|Entschuldigung|Geste|verbeugen
+🤦	sich an den Kopf fassende Person	sich an den Kopf fassende Person|frustriert|genervt|Gesicht
+🤷	schulterzuckende Person	schulterzuckende Person|egal|gleichgültig|keine Ahnung|Zweifel
+👮	Polizist(in)	Polizist(in)|Gesicht|Polizei
+🕵️	Detektiv(in)	Detektiv(in)|Spion
+💂	Wache	Wache|Buckingham Palace|Wachfrau|Wachmann|Wachsoldat|Wachsoldatin
+👷	Bauarbeiter(in)	Bauarbeiter(in)|Bauarbeiter|Gesicht|Helm
+🤴	Prinz	Prinz
+👸	Prinzessin	Prinzessin|Gesicht|Krone|Märchen
+🧙	Magier(in)	Magier(in)|Hexe|Hexenmeister|Zauberer|Zauberin
+🧚	Märchenfee	Märchenfee|Oberon|Puck|Titania
+🧛	Vampir	Vampir|Dracula|Untoter
+🧜	Wassermensch	Wassermensch|Meerjungfrau|Wasserfrau|Wassermann
+🧝	Elf(e)	Elf(e)|Elbe|Elben|Elbin|magisch
+🧞	Flaschengeist	Flaschengeist|Dschinn
+🧟	Zombie	Zombie|Untoter|wandelnder Toter
+🏃	laufende Person	laufende Person|Laufen|Marathon|Sport
+💃	tanzende Frau	tanzende Frau|Frau|Tanz
+🕺	tanzender Mann	tanzender Mann|Mann|tanzen
+👯	Personen mit Hasenohren	Personen mit Hasenohren|Bunnys|Hasenohren|Leute
+🧘	Person im Lotossitz	Person im Lotossitz|Meditation|Yoga
+🛌	im Bett liegende Person	im Bett liegende Person|Bett|schlafen
+👪	Familie	Familie|Kind|Mutter|Vater
+👫	Mann und Frau halten Hände	Mann und Frau halten Hände|Frau|Händchen halten|Mann|Paar|Pärchen aus Frau und Mann
+🐶	Hundegesicht	Hundegesicht|Gesicht|Hund|Tier
+🐱	Katzengesicht	Katzengesicht|Gesicht|Katze|Tier
+🐭	Mäusegesicht	Mäusegesicht|Gesicht|Maus|Tier
+🐹	Hamster	Hamster|Gesicht|Hamstergesicht|Tier
+🐰	Hasengesicht	Hasengesicht|Gesicht|Hase|Tier
+🦊	Fuchs	Fuchs|Fuchsgesicht|Gesicht|Tier
+🐻	Bär	Bär|Bärengesicht|Gesicht|Tier
+🐼	Panda	Panda|Gesicht|Pandabär|Pandagesicht|Tier
+🐨	Koala	Koala|Koalabär|Tier
+🐯	Tigergesicht	Tigergesicht|Gesicht|Tier|Tiger
+🦁	Löwe	Löwe|Gesicht|Löwengesicht|Sternzeichen|Tierkreis
+🐮	Kuhgesicht	Kuhgesicht|Gesicht|Kuh|Tier
+🐷	Schweinegesicht	Schweinegesicht|Gesicht|Schwein|Tier
+🐸	Frosch	Frosch|Froschgesicht|Gesicht|Tier
+🐵	Affengesicht	Affengesicht|Affe|Gesicht|Tier
+🙈	sich die Augen zuhaltendes Affengesicht	sich die Augen zuhaltendes Affengesicht|Affe|nichts sehen|verboten
+🙉	sich die Ohren zuhaltendes Affengesicht	sich die Ohren zuhaltendes Affengesicht|Affe|nichts hören|verboten
+🙊	sich den Mund zuhaltendes Affengesicht	sich den Mund zuhaltendes Affengesicht|Affe|nichts sagen|verboten
+🐔	Huhn	Huhn|Geflügel|Henne|Tier
+🐧	Pinguin	Pinguin|Tier
+🐦	Vogel	Vogel|Papagei|Taube
+🐤	Küken	Küken|Tier
+🦆	Ente	Ente|Vogel
+🦅	Adler	Adler|Vogel
+🦉	Eule	Eule|Vogel|weise
+🦇	Fledermaus	Fledermaus|Tier|Vampir
+🐺	Wolf	Wolf|Gesicht|Tier|Wolfsgesicht
+🐗	Wildschwein	Wildschwein|Schwein|Tier
+🐴	Pferdegesicht	Pferdegesicht|Gesicht|Pferd|Tier
+🦄	Einhorn	Einhorn|Einhorngesicht|Gesicht
+🐝	Biene	Biene|Honigbiene|Hummel|Tier
+🐛	Raupe	Raupe|Insekt|Tier
+🦋	Schmetterling	Schmetterling|schön
+🐌	Schnecke	Schnecke|Tier
+🐞	Marienkäfer	Marienkäfer|Glückskäfer|Käfer|Tier
+🐜	Ameise	Ameise|Insekt|Tier
+🕷️	Spinne	Spinne|Insekt|Tier
+🐢	Schildkröte	Schildkröte|Tier
+🐍	Schlange	Schlange|Schlangenträger|Sternzeichen|Tier|Tierkreis
+🦎	Eidechse	Eidechse|Reptil
+🦖	T-Rex	T-Rex|Dino|Dinosaurier|Saurier|Tyrannosaurus Rex
+🐙	Oktopus	Oktopus|Krake|Tier|Tintenfisch
+🦑	Tintenfisch	Tintenfisch|Kalmar
+🦀	Krebs	Krebs|Sternzeichen|Tierkreis
+🐠	Tropenfisch	Tropenfisch|Fisch|Tier
+🐬	Delfin	Delfin|Tier
+🐳	blasender Wal	blasender Wal|Tier|Wal
+🦈	Hai	Hai|Haifisch
+🐊	Krokodil	Krokodil|Tier
+🐘	Elefant	Elefant|Tier
+🦒	Giraffe	Giraffe|Flecken
+🐪	Dromedar	Dromedar|einhöckrig|Kamel|Tier
+🐿️	Streifenhörnchen	Streifenhörnchen|Tier
+🦔	Igel	Igel|stachelig
+🌵	Kaktus	Kaktus|Pflanze
+🎄	Weihnachtsbaum	Weihnachtsbaum|Baum|Tanne|Weihnachten
+🌲	Nadelbaum	Nadelbaum|Baum|Pflanze
+🌳	Laubbaum	Laubbaum|Baum|Laub|Pflanze
+🌴	Palme	Palme|Baum|Pflanze
+🌱	Spross	Spross|junge Pflanze
+🌿	Kräuter	Kräuter|Blätter
+☘️	Kleeblatt	Kleeblatt|Pflanze
+🍀	Glücksklee	Glücksklee|Glück|Kleeblatt|vier|vierblättrig
+🍁	Ahornblatt	Ahornblatt|Ahorn|Blatt|Herbst|Laub|Pflanze
+🍂	Laub	Laub|Blatt|Blätter|Herbst|Pflanze
+🍄	Fliegenpilz	Fliegenpilz|Pilz
+🌷	Tulpe	Tulpe|Blume|Blüte|Pflanze
+🌹	Rose	Rose|Blume|Blüte|Pflanze
+🥀	welke Blume	welke Blume|Blume|verwelkt
+🌺	Hibiskus	Hibiskus|Blume|Blüte|Pflanze
+🌸	Kirschblüte	Kirschblüte|Blume|Blüte|Kirsche|Pflanze
+🌼	gelbe Blüte	gelbe Blüte|Blume|Blüte|Pflanze
+🌻	Sonnenblume	Sonnenblume|Blume|Blüte|Pflanze|Sonne
+🌞	Sonne mit Gesicht	Sonne mit Gesicht|Gesicht|Sonne
+🌝	Vollmond mit Gesicht	Vollmond mit Gesicht|Gesicht|Vollmond
+🌙	Mondsichel	Mondsichel|Mond
+⭐	weißer mittelgroßer Stern	weißer mittelgroßer Stern|Stern
+🌟	funkelnder Stern	funkelnder Stern|Stern
+✨	funkelnde Sterne	funkelnde Sterne|*|Sterne
+⚡	Hochspannung	Hochspannung|Blitz|Gefahr
+🔥	Feuer	Feuer|Flamme|heiß
+🌈	Regenbogen	Regenbogen|Wetter
+☀️	Sonne	Sonne|Sonnenstrahlen|sonnig|Strahlen|Wetter
+⛅	Sonne hinter Wolke	Sonne hinter Wolke|Sonne|Wolke|wolkig
+☁️	Wolke	Wolke|Wetter|wolkig
+🌧️	Wolke mit Regen	Wolke mit Regen|Regen|Regenwolke|Wetter|Wolke
+⛈️	Wolke mit Blitz und Regen	Wolke mit Blitz und Regen|Blitz|Gewitter|Regen|Wetter|Wolke|wolkig
+❄️	Schneeflocke	Schneeflocke|Flocke|Schnee
+☃️	Schneemann im Schnee	Schneemann im Schnee|Schnee|Schneemann
+🌊	Welle	Welle|Meer
+💧	Tropfen	Tropfen|Schweiß|Wasser|Wassertropfen
+🌍	Globus mit Europa und Afrika	Globus mit Europa und Afrika|Afrika|Europa|Weltkugel
+🍏	grüner Apfel	grüner Apfel|Apfel|Frucht|grün|Obst
+🍎	roter Apfel	roter Apfel|Apfel|Frucht|Obst|rot
+🍐	Birne	Birne|Frucht|Obst
+🍊	Mandarine	Mandarine|Frucht|Obst|Orange
+🍋	Zitrone	Zitrone|Frucht|Obst|Zitrusfrucht
+🍌	Banane	Banane|Frucht|Obst
+🍉	Wassermelone	Wassermelone|Frucht|Melone|Obst|Wasser
+🍇	Trauben	Trauben|Frucht|Obst|Traube
+🍓	Erdbeere	Erdbeere|Beere|Frucht|Obst
+🫐	Blaubeeren	Blaubeeren|Beere|blau|Blaubeere|Heidelbeere
+🍒	Kirschen	Kirschen|Frucht|Kirsche|Obst
+🍑	Pfirsich	Pfirsich|Frucht|Obst
+🥭	Mango	Mango|Frucht|Früchte|tropisch
+🍍	Ananas	Ananas|Frucht|Obst
+🥥	Kokosnuss	Kokosnuss|Palme|Piña Colada
+🥝	Kiwi	Kiwi|Frucht|Obst
+🍅	Tomate	Tomate|Gemüse
+🥑	Avocado	Avocado|Frucht
+🍆	Aubergine	Aubergine|Gemüse
+🥔	Kartoffel	Kartoffel|Essen
+🥕	Karotte	Karotte|Gemüse|Möhre|Mohrrübe
+🌽	Maiskolben	Maiskolben|Mais
+🌶️	Peperoni	Peperoni|Chili|Paprika|Pfeffer|Pflanze|scharf
+🥒	Gurke	Gurke|Essen|Gemüse
+🥦	Brokkoli	Brokkoli|Gemüsekohl
+🧄	Knoblauch	Knoblauch|Geschmack
+🧅	Zwiebel	Zwiebel|Geschmack
+🥜	Erdnuss	Erdnuss|Essen
+🍞	Brot	Brot|Brotlaib|Laib Brot
+🥐	Croissant	Croissant|französisch|Frühstück|Frühstückshörnchen
+🥖	Baguette	Baguette|französisch|Frühstück
+🥨	Brezel	Brezel|gedreht
+🧀	Käsestück	Käsestück|Käse
+🥚	Ei	Ei|Frühstück|Frühstücksei
+🍳	Spiegelei in Bratpfanne	Spiegelei in Bratpfanne|Kochen|Pfanne
+🥓	Bacon	Bacon|Essen|Frühstücksspeck|Speck
+🥩	Fleischstück	Fleischstück|Kotelett|Lammkotelett|Schweinekotelett|Steak
+🍗	Hähnchenschenkel	Hähnchenschenkel|Geflügel|Restaurant
+🍖	Fleischhachse	Fleischhachse|Fleisch|Knochen|Restaurant
+🌭	Hotdog	Hotdog|Frankfurter|Hot Dog|Wurst|Würstchen
+🍔	Hamburger	Hamburger|Burger|Restaurant
+🍟	Pommes frites	Pommes frites|Fritten|Pommes|Pommes Frites
+🍕	Pizza	Pizza|Pizzastück|Pizzeria
+🥪	Sandwich	Sandwich|Brot
+🌮	Taco	Taco|mexikanisch
+🌯	Burrito	Burrito|mexikanisch
+🥗	Salat	Salat|Essen
+🍝	Spaghetti	Spaghetti|Nudeln mit Tomatensoße|Pasta
+🍜	Schüssel und Essstäbchen	Schüssel und Essstäbchen|dampfend|Eiernudeln|Nudeln|Schüssel|Stäbchen|Suppe
+🍲	Topf mit Essen	Topf mit Essen|Eintopf|Gericht
+🍛	Reis mit Curry	Reis mit Curry|Curry|Reis
+🍣	Sushi	Sushi|japanisches Gericht|Restaurant
+🍱	Bento-Box	Bento-Box|Bento
+🥟	Teigtasche	Teigtasche|chinesische Teigtasche|Empanada|Gyōza|Jiaozi|Pierogi
+🍤	frittierte Garnele	frittierte Garnele|Garnele|Restaurant
+🍙	Reisbällchen	Reisbällchen|Reis
+🍚	Reis in Schüssel	Reis in Schüssel|Reis
+🍦	Softeis	Softeis|Eis
+🍩	Donut	Donut|Doughnut
+🍪	Keks	Keks|Cookie
+🎂	Geburtstagskuchen	Geburtstagskuchen|Geburtstag|Torte
+🍰	Torte	Torte|Kuchen|Kuchenstück|Stück Torte|Tortenstück
+🧁	Cupcake	Cupcake|Gebäck|Konditorei|Muffin|süß
+🍫	Schokoladentafel	Schokoladentafel|Schokolade
+🍬	Bonbon	Bonbon|Süßigkeit
+🍭	Lutscher	Lutscher|Lolli|Süßigkeit
+🍯	Honigtopf	Honigtopf|Honig
+🍼	Babyflasche	Babyflasche|Baby|Fläschchen|Kind|Milch|trinken
+🥛	Glas Milch	Glas Milch|Getränk|Glas|Milch
+☕	Heißgetränk	Heißgetränk|dampfend|Getränk|heiß|Kaffee|Tee|trinken
+🍵	Teetasse ohne Henkel	Teetasse ohne Henkel|Tee|Teetasse
+🍶	Sake-Flasche mit Tasse	Sake-Flasche mit Tasse|Flasche|Getränk|Sake|Tasse|trinken
+🍾	Flasche mit knallendem Korken	Flasche mit knallendem Korken|Champagner|Flasche|Korken|Sekt|trinken
+🍷	Weinglas	Weinglas|Bar|Glas|Wein
+🍸	Cocktailglas	Cocktailglas|Bar|Cocktail
+🍹	Cocktail	Cocktail|Bar|exotisches Getränk
+🍺	Bierkrug	Bierkrug|Bar|Bier|Krug
+🍻	Bierkrüge	Bierkrüge|anstoßen|Bier
+🥂	Sektgläser	Sektgläser|anstoßen|feiern|Getränk|Sekt
+🥃	Trinkglas	Trinkglas|Bar|Whiskey
+🧃	Trinkpäckchen	Trinkpäckchen|Getränk|Saftpackung
+🧉	Mate-Tee	Mate-Tee|Getränk
+🧊	Eiswürfel	Eiswürfel|Eisberg|kalt
+⚽	Fußball	Fußball|Ball
+🏀	Basketball	Basketball|Ball|Korb|Sport
+🏈	Football	Football|Amerika|Ball|Sport
+⚾	Baseball	Baseball|Ball
+🎾	Tennisball	Tennisball|Ball|Sport|Tennis
+🏐	Volleyball	Volleyball|Ball
+🏉	Rugbyball	Rugbyball|Ball|Rugby|Sport
+🎱	Billardkugel	Billardkugel|8-Ball|Kugel|Spiel
+🏓	Tischtennis	Tischtennis|Ball|Schläger
+🏸	Badminton	Badminton|Federball|Schläger
+🏒	Eishockey	Eishockey|Hockey|Puck|Schläger
+🥅	Tor	Tor|Sport
+⛳	Golffahne	Golffahne|Golfplatz
+🏹	Pfeil und Bogen	Pfeil und Bogen|Bogen|Pfeil
+🎣	Angel mit Fisch	Angel mit Fisch|Angeln|Entspannung
+🥊	Boxhandschuh	Boxhandschuh|Boxen|Handschuh|Sport
+🥋	Kampfsportanzug	Kampfsportanzug|Judo|Kampfkunst|Kampfsport|Karate|Taekwondo
+⛸️	Schlittschuh	Schlittschuh|Eislauf
+🎿	Ski	Ski|Ski und Stöcke
+🛷	Schlitten	Schlitten|Rodel
+🏂	Snowboarder(in)	Snowboarder(in)|Snowboard|Snowboarden|Snowboarder|Snowboarderin|Sport
+🏋️	Gewichtheber(in)	Gewichtheber(in)|Gewicht
+🤸	Rad schlagende Person	Rad schlagende Person|Bodenturnen|Person|Radschlag
+⛹️	Person mit Ball	Person mit Ball|Ball|Basketball|Person
+🤺	Fechter(in)	Fechter(in)|fechten|Fechter|Schwert|Sport
+🏇	Pferderennen	Pferderennen|Jockey auf Pferd|Sport
+🏊	Schwimmer(in)	Schwimmer(in)|Kraulen|Schwimmen|Sport|Wasser
+🏄	Surfer(in)	Surfer(in)|Surfen|Wassersport|Wellenreiten|Wellenreiter|Wellenreiterin
+🚴	Radfahrer(in)	Radfahrer(in)|Radfahren|Radfahrer
+🏆	Pokal	Pokal|Preis
+🥇	Goldmedaille	Goldmedaille|Erster|Medaille 1. Platz
+🥈	Silbermedaille	Silbermedaille|Medaille 2. Platz|Zweiter
+🥉	Bronzemedaille	Bronzemedaille|Dritter|Medaille 3. Platz
+🏅	Sportmedaille	Sportmedaille|Medaille
+🎖️	Militärorden	Militärorden|Orden
+🎗️	Gedenkschleife	Gedenkschleife|Schleife
+🎫	Ticket	Ticket|Konzert|Unterhaltung
+🎟️	Eintrittskarten	Eintrittskarten|Ticket
+🎪	Zirkuszelt	Zirkuszelt|Unterhaltung|Zelt|Zirkus
+🎭	Masken	Masken|Kunst|Theater|Unterhaltung
+🎨	Mischpalette	Mischpalette|Farben|Kunst|Künstler|Palette
+🎬	Filmklappe	Filmklappe|Film|Klappe|Unterhaltung
+🎤	Mikrofon	Mikrofon|Karaoke|Singen|Unterhaltung
+🎧	Kopfhörer	Kopfhörer|Musik|Unterhaltung
+🎼	Notenschlüssel	Notenschlüssel|Musik|Noten|Partitur|Violinschlüssel
+🎹	Klaviatur	Klaviatur|Instrument|Musik|Musikinstrument|Tastatur|Tasten
+🥁	Trommel	Trommel|Trommelstöcke
+🎷	Saxofon	Saxofon|Instrument|Musik|Musikinstrument
+🎺	Trompete	Trompete|Instrument|Musik|Musikinstrument
+🎸	Gitarre	Gitarre|Instrument|Musik|Musikinstrument
+🎻	Geige	Geige|Instrument|Musik|Musikinstrument
+🎲	Spielwürfel	Spielwürfel|Spiel|Würfel
+♟️	Bauer Schach	Bauer Schach|Schach
+🎯	Darts	Darts|Dart|Spiel|Volltreffer|Zielscheibe
+🎳	Bowling	Bowling|Bowlingkugel|Kugel|Spiel
+🎮	Gamepad	Gamepad|Gaming|Videospiel
+🕹️	Joystick	Joystick|Gaming|Videospiel
+🧩	Puzzleteil	Puzzleteil|Puzzle|Puzzlestück
+🎉	Konfettibombe	Konfettibombe|Feier|Konfetti|Party
+🎊	Konfettiball	Konfettiball|Feier|Konfetti
+🎈	Luftballon	Luftballon|Geburtstag
+🎁	Geschenk	Geschenk|Feier|verpackt
+🎀	pinke Schleife	pinke Schleife|Feier|Schleife
+🎃	Halloweenkürbis	Halloweenkürbis|Halloween|Kürbis
+🎆	Feuerwerk	Feuerwerk|Silvester
+🎇	Wunderkerze	Wunderkerze|Feuerwerk
+🧨	Feuerwerkskörper	Feuerwerkskörper|Dynamit|explosiv|Feuerwerk|Knaller
+🚗	Auto	Auto|Fahrzeug
+🚕	Taxi	Taxi|Auto|Fahrzeug
+🚙	Wohnmobil	Wohnmobil|verreisen
+🚌	Bus	Bus|Fahrzeug
+🚎	Oberleitungsbus	Oberleitungsbus|Trolleybus
+🏎️	Rennauto	Rennauto|Autorennen
+🚓	Polizeiwagen	Polizeiwagen|Polizei|Streifenwagen
+🚑	Krankenwagen	Krankenwagen|Notfall
+🚒	Feuerwehrauto	Feuerwehrauto|Brand|Löschfahrzeug
+🚐	Kleinbus	Kleinbus|Bus
+🚚	Lieferwagen	Lieferwagen|Lastwagen|LKW
+🚜	Traktor	Traktor|Landwirtschaft|Trecker
+🛴	Tretroller	Tretroller
+🚲	Fahrrad	Fahrrad|Rad
+🛵	Motorroller	Motorroller|Roller|Vespa
+🏍️	Motorrad	Motorrad|Motorrennen
+🚨	Polizeilicht	Polizeilicht|Polizei
+🚔	Polizeiwagen von vorne	Polizeiwagen von vorne|Polizei|Streifenwagen
+🚍	Bus von vorne	Bus von vorne|Bus
+🚘	Auto von vorne	Auto von vorne|Auto|Automobil|Fahrzeug
+🚖	Taxi von vorne	Taxi von vorne|Taxi
+🚡	Bergseilbahn	Bergseilbahn|Gondel|Seilbahn
+🚠	Bergschwebebahn	Bergschwebebahn|Schwebebahn
+🚟	Schwebebahn	Schwebebahn|Hängebahn
+🚃	Eisenbahnwagen	Eisenbahnwagen|Fahrzeug|Wagen|Waggon|Zug
+🚋	Straßenbahnwagen	Straßenbahnwagen|Straßenbahn|Tram|Tramwagen
+🚞	Bergbahn	Bergbahn|Bahn
+🚝	Einschienenbahn	Einschienenbahn|Bahn|Magnetschwebebahn
+🚄	Hochgeschwindigkeitszug mit spitzer Nase	Hochgeschwindigkeitszug mit spitzer Nase|Shinkansen|TGV|Zug
+🚅	Hochgeschwindigkeitszug	Hochgeschwindigkeitszug|Japan|Shinkansen|Zug
+🚈	S-Bahn	S-Bahn|Zug
+🚂	Dampflokomotive	Dampflokomotive|Dampf|Dampflok|Fahrzeug|Lokomotive|Zug
+🚆	Zug	Zug|Eisenbahn
+🚇	U-Bahn	U-Bahn|Metro
+🚊	Straßenbahn	Straßenbahn|Tram
+🚉	Bahnhof	Bahnhof|Zug
+✈️	Flugzeug	Flugzeug|Flieger
+🛫	Abflug	Abflug|Flugzeug|Start|Start eines Flugzeugs
+🛬	Landung eines Flugzeugs	Landung eines Flugzeugs|Flugzeug|Landung
+🛩️	kleines Flugzeug	kleines Flugzeug|Flugzeug|klein
+💺	Sitzplatz	Sitzplatz|Flugzeug|Sitz|Zug
+🛰️	Satellit	Satellit|Weltraum
+🚀	Rakete	Rakete|Weltraum
+🛸	fliegende Untertasse	fliegende Untertasse|UFO
+🚁	Hubschrauber	Hubschrauber|Helikopter
+🛶	Kanu	Kanu|Boot|Wassersport
+⛵	Segelboot	Segelboot|Boot
+🚤	Schnellboot	Schnellboot|Boot
+🛳️	Passagierschiff	Passagierschiff|Schiff|Seereise
+⛴️	Fähre	Fähre|Schiff
+🚢	Schiff	Schiff|Dampfer|Kreuzfahrtschiff
+⚓	Anker	Anker|Hafen|Meer
+⛽	Tanksäule	Tanksäule|Benzin|tanken|Tankstelle
+🚧	Baustellenabsperrung	Baustellenabsperrung|Baustelle|Schild
+🚦	vertikale Verkehrsampel	vertikale Verkehrsampel|Ampel|horizontal|Verkehrsampel
+🗺️	Weltkarte	Weltkarte|Karte|Welt
+🗿	Statue	Statue|Gesicht|Maske|Osterinsel
+🗽	Freiheitsstatue	Freiheitsstatue|Amerika|Freiheit
+🗼	Tokyo Tower	Tokyo Tower|Fernsehturm|Tokio
+🏰	Schloss	Schloss|Bauwerk|Europa|europäisch|Gebäude
+🏯	japanisches Schloss	japanisches Schloss|Bauwerk|Gebäude|Japan|japanisch|Schloss
+🏟️	Stadion	Stadion|Arena
+🎡	Riesenrad	Riesenrad|Freizeitpark|Rad|Volksfest
+🎢	Achterbahn	Achterbahn|Freizeitpark|Volksfest
+🎠	Karussellpferd	Karussellpferd|Karussell|Pferd
+⛲	Springbrunnen	Springbrunnen|Brunnen|Garten|Park
+⛱️	aufgestellter Sonnenschirm	aufgestellter Sonnenschirm|aufgestellt|Sonnenschirm
+🏖️	Strand mit Sonnenschirm	Strand mit Sonnenschirm|Meer|Sonnenschirm|Strand
+🏝️	einsame Insel	einsame Insel|einsam|Insel|Meer|Strand|verlassen
+🏜️	Wüste	Wüste
+🌋	Vulkan	Vulkan|Ausbruch|Berg|Wetter
+⛰️	Berg	Berg|Gebirge
+🏔️	schneebedeckter Berg	schneebedeckter Berg|Berg|kalt|Schnee
+🗻	Fuji	Fuji|Berg
+🏕️	Camping	Camping|campen|Zelt|zelten
+⛺	Zelt	Zelt|Camping|Campingurlaub|Zeltplatz
+🏠	Haus	Haus|Gebäude|Zuhause
+🏡	Haus mit Garten	Haus mit Garten|Baum|Haus
+🏢	Bürogebäude	Bürogebäude|Hochhaus
+🏥	Krankenhaus	Krankenhaus|Arzt|Gebäude|krank|Medizin
+🏦	Bank	Bank|Gebäude|Geld
+🏨	Hotel	Hotel|Gebäude|übernachten|Unterkunft
+🏪	Minimarkt	Minimarkt|einkaufen|Gebäude|Geschäft|Lebensmittel
+🏫	Schule	Schule|Gebäude|Schulgebäude
+⛪	Kirche	Kirche|Christ|Christentum|christlich|Gebäude|Kreuz|Religion
+🕌	Moschee	Moschee|Islam|Moslem|Muslim|Religion
+🌃	Sternenhimmel	Sternenhimmel|Nacht|Sterne
+🌆	Abendstimmung in der Stadt	Abendstimmung in der Stadt|Hochhäuser|Sonnenuntergang
+🌅	Sonnenaufgang über dem Meer	Sonnenaufgang über dem Meer|Meer|Sonnenaufgang
+🌄	Sonnenaufgang über Bergen	Sonnenaufgang über Bergen|Berge|Sonnenaufgang
+🌉	Brücke vor Nachthimmel	Brücke vor Nachthimmel|Brücke|Golden Gate|Nacht|nachts
+⌚	Armbanduhr	Armbanduhr|Uhr
+📱	Mobiltelefon	Mobiltelefon|Handy|Smartphone
+💻	Laptop	Laptop|Computer|Notebook|PC
+⌨️	Tastatur	Tastatur|Computer
+🖥️	Desktopcomputer	Desktopcomputer|Bildschirm|Desktop|Monitor
+🖨️	Drucker	Drucker|Computer
+🖱️	Computermaus	Computermaus|Computer
+💽	Minidisc	Minidisc|MD
+💾	Diskette	Diskette|Datenträger
+💿	CD	CD|Blu-Ray|DVD
+📀	DVD	DVD|CD
+📷	Fotoapparat	Fotoapparat|Fotos|Kamera
+📸	Fotoapparat mit Blitz	Fotoapparat mit Blitz|Blitz|Fotoapparat
+📹	Videokamera	Videokamera|Videos
+🎥	Filmkamera	Filmkamera|Film|Kino|Unterhaltung
+📞	Telefonhörer	Telefonhörer|anrufen|Hörer|Telefon
+☎️	Telefon	Telefon|Festnetz
+📺	Fernseher	Fernseher|Film|TV
+📻	Radio	Radio|Musik
+🎙️	Studiomikrofon	Studiomikrofon|Mikrofon
+⏰	Wecker	Wecker|Uhr|Uhrzeit
+⏳	laufende Sanduhr	laufende Sanduhr|Prozess|Sanduhr|Vorgang läuft
+📡	Satellitenschüssel	Satellitenschüssel|Antenne|Schüssel
+🔋	Batterie	Batterie|Akku
+🔌	Netzstecker	Netzstecker|Stecker|Stromstecker
+💡	Glühbirne	Glühbirne|Idee|Licht
+🔦	Taschenlampe	Taschenlampe|Lampe|Licht
+🕯️	Kerze	Kerze|Licht
+💸	Geldschein mit Flügeln	Geldschein mit Flügeln|Bank|Geld
+💵	Dollar-Banknote	Dollar-Banknote|Dollar|Geld|Geldschein
+💶	Euro-Banknote	Euro-Banknote|Euro|Euroschein|Geld|Geldschein
+💰	Geldsack	Geldsack|Geld|Sack
+💳	Kreditkarte	Kreditkarte|Guthaben|Karte
+💎	Edelstein	Edelstein|Diamant
+⚖️	Waage	Waage|Gerechtigkeit|Gewicht|Werkzeug|wiegen
+🔧	Schraubenschlüssel	Schraubenschlüssel|Werkzeug
+🔨	Hammer	Hammer|Werkzeug
+⚒️	Hammer und Pickel	Hammer und Pickel|Hammer|Pickel|Werkzeug
+🛠️	Hammer und Schraubenschlüssel	Hammer und Schraubenschlüssel|Hammer|Schraubenschlüssel|Werkzeug
+⛏️	Pickel	Pickel|Werkzeug
+🔩	Mutter und Schraube	Mutter und Schraube|Schraube
+⚙️	Zahnrad	Zahnrad|Werkzeug
+🧲	Magnet	Magnet|Anziehungskraft|magnetisch
+🔫	Wasserpistole	Wasserpistole|Pistole|Revolver|Waffe
+💣	Bombe	Bombe|Comic
+🔪	Küchenmesser	Küchenmesser|Messer
+🗡️	Dolch	Dolch|Waffe
+⚔️	gekreuzte Schwerter	gekreuzte Schwerter|gekreuzt|Schwerter
+🛡️	Schutzschild	Schutzschild|Schild
+🔮	Kristallkugel	Kristallkugel|Wahrsager
+🧿	Nazar-Amulett	Nazar-Amulett|Glücksbringer|Nazar|Talisman
+💈	Barbershop-Säule	Barbershop-Säule|Herrenfriseur|Säule
+⚗️	Destillierapparat	Destillierapparat|Werkzeug
+🔭	Teleskop	Teleskop
+🔬	Mikroskop	Mikroskop|Labor
+💊	Kapsel	Kapsel|Arzt|Medizin|Tabletten
+💉	Spritze	Spritze|Arzt|Injektion|Nadel
+🧬	DNA	DNA|Biologie|Evolution|Genetik|Leben
+🦠	Mikrobe	Mikrobe|Amöbe|Bakterie|Einzeller
+🧪	Reagenzglas	Reagenzglas|Chemie|Experiment|Labor|Versuche
+🌡️	Thermometer	Thermometer|Temperatur|Wetter
+🧹	Besen	Besen|Fegen|Hexe|Kehren
+🧺	Korb	Korb|Picknick|Wäsche
+🧻	Küchenrolle	Küchenrolle|Klopapier|Papiertücher|Toilettenpapier
+🚽	Toilette	Toilette|WC
+🛁	Badewanne	Badewanne|Bad|Badezimmer
+🔑	Schlüssel	Schlüssel|Passwort
+🗝️	alter Schlüssel	alter Schlüssel|alt|Schlüssel
+🚪	Tür	Tür|Eingang|geschlossen
+🛋️	Sofa und Lampe	Sofa und Lampe|Lampe|Sofa
+🛏️	Bett	Bett|Hotel|schlafen|Übernachtung
+🧸	Teddybär	Teddybär|Kuscheltier|Plüschteddy|Plüschtier|Spielzeug
+🖼️	gerahmtes Bild	gerahmtes Bild|Bild|Gemälde|Kunst|malen|Rahmen|Zeichnung
+🛍️	Einkaufstüten	Einkaufstüten|Einkaufen|shoppen|Shopping
+🛒	Einkaufswagen	Einkaufswagen|einkaufen
+✉️	Briefumschlag	Briefumschlag|Brief|E-Mail
+📧	E-Mail	E-Mail|Brief|E-Mail-Symbol
+📦	Paket	Paket|Päckchen
+📫	geschlossener Briefkasten mit Post	geschlossener Briefkasten mit Post|Briefkasten|E-Mail|geschlossen|Post
+📝	Papier und Bleistift	Papier und Bleistift|Bleistift|Kurzmitteilung|Nachricht|Papier
+📄	Vorderseite eines Blattes	Vorderseite eines Blattes|Dokument|Papier|Seite
+📅	Kalender	Kalender|Kalenderblatt
+📆	Abreißkalender	Abreißkalender|Kalender
+📈	Aufwärtstrend	Aufwärtstrend|Diagramm|Kurve|steigend
+📉	Abwärtstrend	Abwärtstrend|Diagramm|fallend|Kurve
+📊	Balkendiagramm	Balkendiagramm|Balken|Diagramm
+📋	Klemmbrett	Klemmbrett|Clipboard|Zwischenablage
+📌	Reißzwecke	Reißzwecke|anpinnen
+📍	Stecknadel	Stecknadel|anpinnen|Reißzwecke|rund|runde Reißzwecke
+📎	Büroklammer	Büroklammer
+✂️	Schere	Schere
+🗑️	Papierkorb	Papierkorb
+🔒	geschlossenes Schloss	geschlossenes Schloss|Datenschutz|geschlossen|Schloss|Sicherheit
+🔓	offenes Schloss	offenes Schloss|nicht gesichert|offen|Schloss
+🔐	Schloss mit Schlüssel	Schloss mit Schlüssel|Datenschutz|privat|Sicherheit
+📚	Bücherstapel	Bücherstapel|Bücher
+📖	offenes Buch	offenes Buch|Buch|geöffnet|offen
+🔗	Linksymbol	Linksymbol|Kettenglieder|Verknüpfungssymbol|zwei Ringe
+✏️	Bleistift	Bleistift
+🖊️	Kugelschreiber	Kugelschreiber|Stift
+🔍	Lupe nach links	Lupe nach links|Suche|Vergrößerungsglas
+🔎	Lupe nach rechts	Lupe nach rechts|Suche|Vergrößerungsglas
+✅	weißes Häkchen	weißes Häkchen|abgehakt|erledigt
+☑️	abgehaktes Kästchen	abgehaktes Kästchen|✓|Feld|Kästchen|Kästchen mit Häkchen
+✔️	kräftiges Häkchen	kräftiges Häkchen|abhaken|erledigt|Häkchen
+❌	Kreuzzeichen	Kreuzzeichen|abbrechen|durchgestrichen|Multiplikation|multiplizieren|x
+❎	angekreuztes Kästchen	angekreuztes Kästchen|angekreuztes Feld|Feld|Kreuz|Quadrat|X
+➕	plus	plus|+|Plus|Pluszeichen
+➖	minus	minus|-|−|Minus|Minuszeichen
+➗	geteilt durch	geteilt durch|÷|Division|Geteiltzeichen
+✖️	mal	mal|×|abbrechen|Multiplikation|Multiplikationszeichen|multiplizieren|x
+♾️	Unendlichkeit	Unendlichkeit|ewig|grenzenlos|unendlich
+❓	rotes Fragezeichen	rotes Fragezeichen|Fragezeichen|rot|Satzzeichen
+❔	weißes Fragezeichen	weißes Fragezeichen|Satzzeichen|weiß
+❗	rotes Ausrufezeichen	rotes Ausrufezeichen|Ausrufezeichen|rot|Satzzeichen
+❕	weißes Ausrufezeichen	weißes Ausrufezeichen|Satzzeichen|weiß
+‼️	doppeltes Ausrufezeichen	doppeltes Ausrufezeichen|Ausrufezeichen|doppelt|rot|Satzzeichen
+⁉️	Ausrufe- und Fragezeichen	Ausrufe- und Fragezeichen|Ausrufezeichen|Fragezeichen|rot|Satzzeichen
+⚠️	Warnung	Warnung|Dreieck
+🚫	Verboten	Verboten|Verbotszeichen
+⛔	Zutritt verboten	Zutritt verboten|keine Durchfahrt|verboten
+📛	Namensschild	Namensschild|Schild
+🔞	Minderjährige verboten	Minderjährige verboten|Erwachsene|Mindestalter|nicht jugendfrei
+📵	Mobiltelefone verboten	Mobiltelefone verboten|Mobiltelefon|Verbot
+🚭	Rauchverbot	Rauchverbot|Rauchen verboten
+♻️	Recycling-Symbol	Recycling-Symbol|Recycling
+🔰	japanisches Anfänger-Zeichen	japanisches Anfänger-Zeichen|Anfänger|japanisches Symbol
+💠	Rautenform mit Punkt	Rautenform mit Punkt|Diamant|mit Punkt|Rautenform
+🌀	Wirbel	Wirbel|Spirale|Wirbelsturm
+🔴	roter Punkt	roter Punkt|Ball|Punkt|rot
+🟠	oranger Punkt	oranger Punkt|orange|Punkt
+🟡	gelber Punkt	gelber Punkt|gelb|Punkt
+🟢	grüner Punkt	grüner Punkt|grün|Punkt
+🔵	blauer Punkt	blauer Punkt|Ball|blau|Punkt
+🟣	lila Punkt	lila Punkt|lila|Punkt
+⚫	schwarzer Punkt	schwarzer Punkt|Ball|Punkt|schwarz
+⚪	weißer Punkt	weißer Punkt|Ball|Punkt|weiß
+🟥	rotes Quadrat	rotes Quadrat|Quadrat|rot
+🟩	grünes Quadrat	grünes Quadrat|grün|Quadrat
+🟦	blaues Quadrat	blaues Quadrat|blau|Quadrat
+⬛	großes schwarzes Quadrat	großes schwarzes Quadrat|Quadrat|schwarz
+⬜	großes weißes Quadrat	großes weißes Quadrat|Quadrat|weiß
+🔶	große orangefarbene Raute	große orangefarbene Raute|orangefarben|Raute
+🔷	große blaue Raute	große blaue Raute|blau|Raute
+🔺	rotes Dreieck mit der Spitze nach oben	rotes Dreieck mit der Spitze nach oben|aufwärts|Dreieck|rot
+🔻	rotes Dreieck mit der Spitze nach unten	rotes Dreieck mit der Spitze nach unten|abwärts|Dreieck|rot
+➡️	Pfeil nach rechts	Pfeil nach rechts|nach rechts|Osten|Pfeil|Rechtspfeil
+⬅️	Pfeil nach links	Pfeil nach links|Linkspfeil|nach links|Pfeil|Westen
+⬆️	Pfeil nach oben	Pfeil nach oben|aufwärts|Aufwärtspfeil|nach oben|Norden|Pfeil
+⬇️	Pfeil nach unten	Pfeil nach unten|abwärts|Abwärtspfeil|nach unten|Pfeil|Süden
+↗️	Pfeil nach rechts oben	Pfeil nach rechts oben|nach rechts oben|Nordosten|Pfeil
+↘️	Pfeil nach rechts unten	Pfeil nach rechts unten|nach rechts unten|Pfeil|Südosten
+↙️	Pfeil nach links unten	Pfeil nach links unten|nach links unten|Pfeil
+↖️	Pfeil nach links oben	Pfeil nach links oben|nach links oben|Nordwesten|Pfeil
+↕️	Pfeil nach oben und unten	Pfeil nach oben und unten|entgegengesetzt|nach oben und unten|Pfeil
+↔️	Pfeil nach links und rechts	Pfeil nach links und rechts|entgegengesetzt|nach links und rechts|Pfeil
+🔄	Pfeile gegen den Uhrzeigersinn	Pfeile gegen den Uhrzeigersinn|gegen den Uhrzeigersinn|kreisförmige Pfeile gegen den Uhrzeigersinn|Pfeile
+🔃	kreisförmige Pfeile im Uhrzeigersinn	kreisförmige Pfeile im Uhrzeigersinn|im Uhrzeigersinn|Pfeile
+🔙	BACK-Pfeil	BACK-Pfeil|links|Pfeil|zurück
+🔚	END-Pfeil	END-Pfeil|links|Pfeil
+🔛	ON!-Pfeil	ON!-Pfeil|Pfeil|rechts und links
+🔜	SOON-Pfeil	SOON-Pfeil|Pfeil|rechts
+🔝	TOP-Pfeil	TOP-Pfeil|Pfeil nach oben
+🆗	Großbuchstaben OK in blauem Quadrat	Großbuchstaben OK in blauem Quadrat|OK
+🆒	Wort „Cool“ in blauem Quadrat	Wort „Cool“ in blauem Quadrat|Cool
+🆕	Wort „New“ in blauem Quadrat	Wort „New“ in blauem Quadrat|Neu|New
+🆓	Wort „Free“ in blauem Quadrat	Wort „Free“ in blauem Quadrat|Free
+🆙	Schriftzug „UP!“ im blauen Quadrat	Schriftzug „UP!“ im blauen Quadrat|„Up“|blau|Quadrat|Schriftzug
+🆘	SOS-Zeichen	SOS-Zeichen|Hilfe|SOS
+🔢	Eingabesymbol Zahlen	Eingabesymbol Zahlen|Zahlen
+🔤	Eingabesymbol lateinische Buchstaben	Eingabesymbol lateinische Buchstaben|Buchstaben|lateinische Buchstaben
+#️⃣	Taste: #	Taste: #|Taste
+*️⃣	Taste: *	Taste: *|Taste
+0️⃣	Taste: 0	Taste: 0|Taste
+1️⃣	Taste: 1	Taste: 1|Taste
+2️⃣	Taste: 2	Taste: 2|Taste
+3️⃣	Taste: 3	Taste: 3|Taste
+4️⃣	Taste: 4	Taste: 4|Taste
+5️⃣	Taste: 5	Taste: 5|Taste
+6️⃣	Taste: 6	Taste: 6|Taste
+7️⃣	Taste: 7	Taste: 7|Taste
+8️⃣	Taste: 8	Taste: 8|Taste
+9️⃣	Taste: 9	Taste: 9|Taste
+🔟	Taste: 10	Taste: 10|Taste
+©️	Copyright	Copyright|C
+®️	Registered-Trademark	Registered-Trademark|Markenzeichen|R
+™️	Markenzeichen	Markenzeichen|TM|Trademark
+ℹ️	Buchstabe „i“ in blauem Quadrat	Buchstabe „i“ in blauem Quadrat|i|Information
+🔔	Glocke	Glocke|Ton eingeschaltet
+🔕	durchgestrichene Glocke	durchgestrichene Glocke|Ton ausgeschaltet
+📢	Lautsprecher	Lautsprecher
+📣	Megafon	Megafon|Jubel|Lautsprecher
+🎵	Musiknote	Musiknote|Musik|Note
+🎶	Musiknoten	Musiknoten|Musik|Noten
+💲	Dollarzeichen extrafett	Dollarzeichen extrafett|Dollar|Geld|Währung
+✳️	achtzackiger Stern	achtzackiger Stern|*|achtzackig|Stern
+❇️	Funkeln	Funkeln|*
+〰️	Wellenlinie	Wellenlinie|gewellt|Linie
+➰	Schleife	Schleife
+🏁	Zielflagge	Zielflagge|karierte Flagge|Rennen|Sport
+🚩	Wimpel	Wimpel|Dreiecksflagge|Flagge|rot
+🏳️	weiße Flagge	weiße Flagge|Fahne|wehen|weiße Fahne
+🏴	schwarze Flagge	schwarze Flagge|Fahne|schwarze Fahne|wehen
+🏳️‍🌈	Regenbogenflagge	Regenbogenflagge|bunt|Fahne|Regenbogen
+🏴‍☠️	Piratenflagge	Piratenflagge|Jolly Roger|Pirat|Piratenfahne|Schatz
