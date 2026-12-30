@@ -31,23 +31,41 @@ The result is sent to the room as a normal signed BlueChat message and is
 displayed as a dice result card with the individual rolls and the total.
 Dice rolls are limited to 100 dice per command and 1000 sides per die.
 
-## Build
+## Build and install
 
-Requires the RetroShare sources (libretroshare and retroshare-gui), Qt 5 or Qt 6 and a C++17 compiler.
+BlueChat needs the RetroShare sources, Qt 5 or Qt 6 and a C++17 compiler. Build RetroShare first. Then clone BlueChat into `RetroShare/plugins/` and build it:
 
-**qmake** (from the RetroShare root):
-
+```bash
+cd ${YOUR_DIR}/RetroShare/plugins/
+git clone https://github.com/defnax/BlueChat.git
+cd BlueChat
+qmake CONFIG+=release
+make
 ```
-cd plugins/BlueChat
-qmake BlueChat.pro CONFIG+=release
-make            # Windows/MSYS2: mingw32-make
+
+The plugin is built in the `lib` folder. Copy it to the extensions folder of RetroShare and restart RetroShare:
+
+| System | File | Copy to |
+| --- | --- | --- |
+| Windows | `lib/BlueChat.dll` | `%APPDATA%\RetroShare\extensions6`, or `Data\extensions6` in the portable version |
+| Linux | `lib/libBlueChat.so` | `~/.retroshare/extensions6` |
+| macOS | `lib/libBlueChat.dylib` | `~/.retroshare/extensions6` |
+
+Allow the plugin if RetroShare asks for it. If you said no, enable it under *Options → Plugins* and restart RetroShare. Type `/help` in a room to see the commands.
+
+### CMake
+
+BlueChat can also be built with CMake, in the `BlueChat` folder:
+
+```bash
+cmake -B build
+cmake --build build
 ```
 
-The plugin library is written to `plugins/BlueChat/lib/`.
-
-**CMake**: the plugin is built with the other plugins (`-DRS_PLUGIN_BLUECHAT=ON`, default ON).
-
-**Core unit tests** (no Qt needed): `-DBLUECHAT_TESTS=ON`, then `ctest`.
+- On Windows, add `-DRS_BUILD_DIR=<RetroShare's CMake build directory>` to the first command.
+- The plugin is then in `build/plugins`, with the name `libBlueChat`. On macOS, rename `libBlueChat.so` to `libBlueChat.dylib`, because RetroShare only loads `.dylib` files there.
+- To build it together with RetroShare, add `add_subdirectory(BlueChat)` to `plugins/CMakeLists.txt`.
+- Core unit tests: add `-DBLUECHAT_TESTS=ON` to the first command, build, then run `ctest --test-dir build`.
 
 ## Translations
 
@@ -56,13 +74,3 @@ Texts are in `lang/BlueChat_<language>.ts`. Open one in Qt Linguist, translate, 
 - After changing texts in the code or the `.ui` files: `lupdate BlueChat.pro` refreshes the `.ts` files.
 - Emoji names and search keywords are in `gui/emoji/<language>.txt` (from Unicode CLDR, one emoji per line). A language without a file uses the English keywords.
 - New language: add `lang/BlueChat_<code>.ts` to `TRANSLATIONS` in `BlueChat.pro` and to `BLUECHAT_TS_FILES` in `CMakeLists.txt`, then run `lupdate`.
-
-## Install
-
-Copy the library (`BlueChat.dll`, `libBlueChat.so` or `libBlueChat.dylib`) into RetroShare's plugin folder:
-
-- Windows: `%APPDATA%\RetroShare\extensions6\`
-- Linux: `~/.retroshare/extensions6/`
-- macOS: `~/Library/Application Support/RetroShare/extensions6/`
-
-Restart RetroShare, enable BlueChat under *Options → Plugins* and restart again. Type `/help` in a room to see the commands.
