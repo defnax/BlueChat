@@ -131,6 +131,7 @@ private:
 		// keys we hold (keyId -> key) and keys authorized by the room
 		std::map<std::string, BlueChat::RoomKey> keys;
 		std::map<std::string, uint64_t>          authorized;
+		std::set<std::string>                    committed;   // authorized keys whose id is a hash of the key
 
 		// authority
 		bool                 haveGenesis = false;
@@ -215,6 +216,9 @@ private:
 	void locked_sendHello(const RsPeerId &only = RsPeerId());
 	bool locked_mayGrant(const Room &room, const BlueChat::KeyRequest &k, std::string &why);
 	const BlueChat::RoomKey *locked_currentKey(const Room &room) const;
+	bool locked_newKeyMissing(const Room &room) const;
+	bool locked_keyAllowed(const Room &room, const BlueChat::RoomKey &k) const;
+	std::string locked_sealFor(const Room &room, const std::string &actorId) const;
 	std::vector<BlueChat::MemberInfo> locked_members(const Room &room) const;
 	std::set<RsPeerId> locked_friendsInRoom(const std::string &roomId) const;
 	void locked_fillInfo(const Room &room, BlueChatRoomInfo &info) const;
@@ -230,9 +234,11 @@ private:
 	bool sign(const std::string &bytes, const RsGxsId &signer, std::string &signature, std::string &error);
 	Sig  verify(const std::string &bytes, const std::string &signature, const std::string &signerId);
 	std::string sha256hex(const std::string &s) const;
+	std::string keyIdFor(const std::string &key) const;   // id that is a hash of the key
 	std::string roomIdFor(const std::string &ownerId, const std::string &nonce) const;
 	std::string hashKey(const std::string &roomId, const std::string &password) const;
 	std::string randomBytes(size_t n) const;
+	bool knownNick(const RsGxsId &id, std::string &nick) const;
 	std::string newId(size_t bytes) const;
 	std::string nickOf(const RsGxsId &id, const std::string &fallback = std::string()) const;
 	// Public keys attached by members (Presence, KeyRequest, Genesis): no need to wait for GXS.

@@ -54,6 +54,7 @@ set(BLUECHAT_HEADERS
     gui/BlueChatComposer.h
     gui/BlueChatMainPage.h
     gui/BlueChatNotify.h
+    gui/BlueChatSafe.h
     gui/BlueChatCoreText.h
     gui/BlueChatSettings.h
     gui/BlueChatSettingsDialog.h

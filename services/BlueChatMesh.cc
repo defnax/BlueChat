@@ -513,6 +513,7 @@ bool applyCommand(ReplayResult &res, const AdminCommand &c, std::string *error)
 	case AdminOp::RotateKey:
 		if (!isHexId(c.arg, 16)) { err = "Bad key id."; return false; }
 		res.authorizedKeys[c.arg] = c.ts;
+		if (c.num == KEY_ID_COMMITTED) res.committedKeys.insert(c.arg);
 		break;
 	case AdminOp::CloseRoom:
 		res.closed = true;
@@ -526,17 +527,59 @@ bool applyCommand(ReplayResult &res, const AdminCommand &c, std::string *error)
 	return true;
 }
 
+static const char SEAL_MAGIC[] = "S1";
+
+std::string makeSeal(const std::vector<std::string> &digests)
+{
+	std::string s(SEAL_MAGIC);
+	for (const std::string &d : digests) if (d.size() == DIGEST_SIZE) s += d;
+	return s.size() <= MAX_STRING ? s : std::string();
+}
+
+bool isSeal(const AdminCommand &c)
+{
+	return c.op == AdminOp::SetRole && c.arg.compare(0, 2, SEAL_MAGIC) == 0 && (c.arg.size() - 2) % DIGEST_SIZE == 0;
+}
+
 ReplayResult replay(const Genesis &g, const std::vector<AdminCommand> &cmds)
 {
-	ReplayResult r;
-	r.state = g.state;
-	r.authorizedKeys[g.firstKeyId] = g.ts;
 	std::vector<const AdminCommand*> sorted;
 	for (const AdminCommand &c : cmds) sorted.push_back(&c);
 	std::sort(sorted.begin(), sorted.end(), [](const AdminCommand *a, const AdminCommand *b) {
 		return a->ts != b->ts ? a->ts < b->ts : a->cmdId < b->cmdId; });
-	for (const AdminCommand *c : sorted) applyCommand(r, *c);
-	return r;
+
+	// A seal can itself be back-dated by somebody who lost power. Only a higher
+	// role can seal an identity, so the seals of the owner are settled first,
+	// then those of admins, then moderators. Dropping commands can make others
+	// invalid (and the reverse): repeat until nothing changes. Every extra
+	// round drops at least one command.
+	std::set<const AdminCommand*> dropped;
+	Role rank = Role::Owner;
+	while (true)
+	{
+		ReplayResult r;
+		r.state = g.state;
+		r.authorizedKeys[g.firstKeyId] = g.ts;
+		std::vector<const AdminCommand*> seals;
+		for (const AdminCommand *c : sorted)
+		{
+			if (dropped.count(c)) continue;
+			const Role actorRole = r.state.roleOf(c->actorId);
+			if (applyCommand(r, *c) && isSeal(*c) && actorRole >= rank) seals.push_back(c);
+		}
+
+		const size_t before = dropped.size();
+		for (const AdminCommand *s : seals)
+		{
+			std::set<std::string> known;
+			for (size_t i = 2; i < s->arg.size(); i += DIGEST_SIZE) known.insert(s->arg.substr(i, DIGEST_SIZE));
+			for (const AdminCommand *c : sorted)
+				if (c->actorId == s->target && c->ts <= s->ts && !known.count(c->digest)) dropped.insert(c);
+		}
+		if (dropped.size() != before) continue;
+		if (rank == Role::Moderator) return r;
+		rank = Role(uint8_t(rank) - 1);
+	}
 }
 
 RoomEvent eventFor(const AdminCommand &c, const RoomState &s)

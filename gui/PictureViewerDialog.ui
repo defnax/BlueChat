@@ -39,6 +39,9 @@
     <layout class="QHBoxLayout" name="buttonsLayout">
      <item>
       <widget class="QLabel" name="infoLabel">
+       <property name="textFormat">
+        <enum>Qt::PlainText</enum>
+       </property>
        <property name="styleSheet">
         <string notr="true">color: gray;</string>
        </property>

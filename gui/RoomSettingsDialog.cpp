@@ -20,6 +20,7 @@
 
 #include "gui/RoomSettingsDialog.h"
 #include "gui/BlueChatCoreText.h"
+#include "gui/BlueChatSafe.h"
 #include "ui_RoomSettingsDialog.h"
 #include "gui/AddRoleDialog.h"
 
@@ -41,7 +42,7 @@ static QIcon identityIcon(const std::string &id)
 	QImage img;
 	RsIdentityDetails d;
 	if (rsIdentity && rsIdentity->getIdDetails(RsGxsId(id), d) && d.mAvatar.mSize > 0)
-		img.loadFromData(d.mAvatar.mData, int(d.mAvatar.mSize));
+		img = BlueChatSafe::readImage(QByteArray(reinterpret_cast<const char*>(d.mAvatar.mData), int(d.mAvatar.mSize)));
 	QPixmap src = img.isNull() ? GxsIdDetails::makeDefaultIcon(RsGxsId(id), GxsIdDetails::LARGE)
 	                           : QPixmap::fromImage(img);
 	QPixmap out(64, 64);
@@ -230,7 +231,7 @@ bool RoomSettingsDialog::send(AdminOp op, const std::string &target, const std::
 	std::string error;
 	if (!rsBlueChat->sendAdmin(c, error))
 	{
-		QMessageBox::warning(this, windowTitle(), BlueChatCore::text(error));
+		BlueChatSafe::plainBox(this, QMessageBox::Warning, windowTitle(), BlueChatCore::text(error));
 		return false;
 	}
 	return true;

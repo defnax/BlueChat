@@ -131,6 +131,64 @@ static void testReplay()
 	CHECK(r.closed && r.state.topic == "new topic");
 }
 
+// A moderator or admin that lost its power sends commands with an old date.
+static void testBackdated()
+{
+	const std::string owner(32, 'a'), admin(32, 'b'), mod(32, 'c'), user(32, 'd');
+	Genesis g;
+	g.state.roomId = std::string(32, '1');
+	g.state.hostId = owner;
+	g.state.name = "Room";
+	g.firstKeyId = std::string(16, '1');
+	int n = 0;
+	auto cmd = [&](const std::string &actor, AdminOp op, const std::string &target, uint64_t ts, uint64_t num = 0, const std::string &arg = "") {
+		AdminCommand c; c.roomId = g.state.roomId; c.actorId = actor; c.op = op; c.target = target; c.ts = ts; c.num = num; c.arg = arg;
+		c.cmdId = toHex("cmd" + std::to_string(10000 + ++n));
+		c.digest = "dig" + std::to_string(10000 + n);
+		return c; };
+	const uint64_t M = uint64_t(Role::Moderator), A = uint64_t(Role::Admin), NONE = uint64_t(Role::Member);
+	std::vector<AdminCommand> cmds;
+	cmds.push_back(cmd(owner, AdminOp::SetRole, admin, 10, A));
+	cmds.push_back(cmd(admin, AdminOp::SetRole, mod, 11, M));
+	cmds.push_back(cmd(admin, AdminOp::SetTopic, "", 12, 0, "real topic"));
+	cmds.push_back(cmd(mod, AdminOp::Ban, user, 13, 3600));
+	const std::string adminSeal = makeSeal({ cmds[1].digest, cmds[2].digest });
+	CHECK(isSeal(cmd(owner, AdminOp::SetRole, admin, 50, NONE, adminSeal)));
+	CHECK(!isSeal(cmds[0]));
+
+	// demoted with a seal: the old commands stay, back-dated ones are ignored
+	cmds.push_back(cmd(owner, AdminOp::SetRole, admin, 50, NONE, adminSeal));
+	cmds.push_back(cmd(admin, AdminOp::SetName, "", 20, 0, "hacked"));
+	cmds.push_back(cmd(admin, AdminOp::SetRole, user, 49, M));
+	cmds.push_back(cmd(admin, AdminOp::SetRole, mod, 30, NONE, makeSeal({})));   // back-dated seal
+	ReplayResult r = replay(g, cmds);
+	CHECK(r.state.name == "Room" && r.state.topic == "real topic");
+	CHECK(r.state.roleOf(user) == Role::Member && r.state.roleOf(mod) == Role::Moderator);
+	CHECK(r.state.isBanned(user, 100));
+
+	// banned: a silent seal keeps the role, the order of arrival doesn't matter
+	cmds.push_back(cmd(owner, AdminOp::Ban, mod, 60, 0));
+	AdminCommand s = cmd(owner, AdminOp::SetRole, mod, 60, M, makeSeal({ cmds[3].digest }));
+	s.num2 = SEAL_SILENT;
+	cmds.push_back(s);
+	cmds.push_back(cmd(mod, AdminOp::Mute, owner.substr(0, 31) + "e", 40, 0));
+	std::reverse(cmds.begin(), cmds.end());
+	r = replay(g, cmds);
+	CHECK(r.state.mutes.empty() && r.state.isBanned(user, 100) && r.state.isBanned(mod, 100));
+	CHECK(r.state.roleOf(mod) == Role::Moderator && r.state.name == "Room");
+
+	// given power again: new commands count
+	cmds.push_back(cmd(owner, AdminOp::SetRole, admin, 70, A));
+	cmds.push_back(cmd(admin, AdminOp::SetName, "", 71, 0, "new name"));
+	CHECK(replay(g, cmds).state.name == "new name");
+
+	CHECK(makeSeal(std::vector<std::string>(5000, "12345678")).empty());
+	AdminCommand k = cmd(owner, AdminOp::RotateKey, "", 80, KEY_ID_COMMITTED, std::string(16, '2'));
+	cmds.push_back(k);
+	r = replay(g, cmds);
+	CHECK(r.committedKeys.count(k.arg) == 1 && r.committedKeys.size() == 1);
+}
+
 static void testPermissions()
 {
 	RoomState s;
@@ -262,6 +320,7 @@ int main()
 	testUtils();
 	testRoundTrip();
 	testReplay();
+	testBackdated();
 	testPermissions();
 	testMarkup();
 	if (failures) { std::printf("%d failure(s)\n", failures); return 1; }

@@ -19,6 +19,7 @@
  *******************************************************************************/
 
 #include "gui/PictureViewerDialog.h"
+#include "gui/BlueChatSafe.h"
 #include "ui_PictureViewerDialog.h"
 
 #include <QBuffer>
@@ -35,7 +36,10 @@ PictureViewerDialog::PictureViewerDialog(QWidget *parent, const QByteArray &data
     : QDialog(parent), ui(new Ui::PictureViewerDialog), mData(data), mMime(mime)
 {
 	ui->setupUi(this);
-	mImage.loadFromData(data);
+	// The format is checked, the type told by the sender is not used.
+	QByteArray format;
+	mImage = BlueChatSafe::readImage(data, &format);
+	mMime = "image/" + QString::fromLatin1(format);
 	ui->infoLabel->setText(QString("%1 · %2×%3 · %4 KB").arg(info).arg(mImage.width()).arg(mImage.height()).arg(data.size() / 1024));
 	connect(ui->saveButton, &QPushButton::clicked, this, &PictureViewerDialog::save);
 	connect(ui->fitCheck, &QCheckBox::toggled, this, &PictureViewerDialog::updateImage);

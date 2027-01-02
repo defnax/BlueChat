@@ -250,6 +250,7 @@ struct ReplayResult
 	std::map<std::string, uint64_t>   authorizedKeys;   // keyId -> time authorized
 	std::vector<Kick>                 kicks;
 	std::vector<DeleteRequest>        deletes;
+	std::set<std::string>             committedKeys;    // key ids that are a hash of the key (see KEY_ID_COMMITTED)
 	std::set<std::string>             applied;          // valid cmdIds
 	bool                              closed = false;
 	std::string                       closedBy;
@@ -258,6 +259,24 @@ struct ReplayResult
 // Applies one command (signature already checked) if the actor's role
 // allows it. Deterministic: every member computes the same state.
 bool applyCommand(ReplayResult &r, const AdminCommand &c, std::string *error = nullptr);
+
+// Commands carry the time claimed by their author. Two rules keep somebody
+// from abusing it:
+// - Commands from the future are refused until their time has come.
+// - Seal: when a moderator or admin loses power, the command that does it lists
+//   the digests of the commands of that identity known so far. Every other
+//   command of it with an older time was sent later and back-dated: ignored.
+//   It is the arg of SetRole, which older versions ignore.
+static const uint64_t COMMAND_MAX_AHEAD = 600;   // seconds, for clocks that are a bit off
+static const size_t   DIGEST_SIZE       = 8;
+static const uint64_t SEAL_SILENT       = 1;     // SetRole num2: only a seal, the role stays the same
+
+std::string makeSeal(const std::vector<std::string> &digests);   // empty if there are too many
+bool isSeal(const AdminCommand &c);
+
+// RotateKey num: the key id is a hash of the key, so that nobody can hand out
+// another key under the same id.
+static const uint64_t KEY_ID_COMMITTED  = 1;
 
 // Genesis state + commands sorted by (ts, cmdId).
 ReplayResult replay(const Genesis &g, const std::vector<AdminCommand> &cmds);

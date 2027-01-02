@@ -401,6 +401,9 @@
              </property>
              <item>
               <widget class="QLabel" name="roomNameLabel">
+               <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+               </property>
                <property name="styleSheet">
                 <string notr="true">font-size: 13pt; font-weight: 600;</string>
                </property>
@@ -559,6 +562,9 @@
            </property>
            <item>
             <widget class="QLabel" name="bannerLabel">
+             <property name="textFormat">
+              <enum>Qt::PlainText</enum>
+             </property>
              <property name="text">
               <string/>
              </property>
@@ -596,6 +602,9 @@
             <bool>false</bool>
            </property>
           </widget><widget class="QWidget" name="bottomWidget"><layout class="QVBoxLayout" name="bottomLayout"><property name="spacing"><number>2</number></property><property name="leftMargin"><number>0</number></property><property name="topMargin"><number>0</number></property><property name="rightMargin"><number>0</number></property><property name="bottomMargin"><number>0</number></property><item><widget class="QLabel" name="typingLabel">
+ <property name="textFormat">
+  <enum>Qt::PlainText</enum>
+ </property>
           <property name="styleSheet">
            <string notr="true">color: gray; font-style: italic;</string>
           </property>
@@ -912,6 +921,9 @@
         </property>
         <item>
          <widget class="QLabel" name="previewKindLabel">
+          <property name="textFormat">
+           <enum>Qt::PlainText</enum>
+          </property>
           <property name="styleSheet">
            <string notr="true">color: gray;</string>
           </property>
@@ -922,6 +934,9 @@
         </item>
         <item>
          <widget class="QLabel" name="previewTitleLabel">
+          <property name="textFormat">
+           <enum>Qt::PlainText</enum>
+          </property>
           <property name="styleSheet">
            <string notr="true">font-size: 18pt; font-weight: 600;</string>
           </property>
@@ -945,6 +960,9 @@
         </item>
         <item>
          <widget class="QLabel" name="previewInfoLabel">
+          <property name="textFormat">
+           <enum>Qt::PlainText</enum>
+          </property>
           <property name="styleSheet">
            <string notr="true">color: gray;</string>
           </property>

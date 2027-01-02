@@ -20,6 +20,7 @@
 
 #include "gui/JoinRoomDialog.h"
 #include "gui/BlueChatCoreText.h"
+#include "gui/BlueChatSafe.h"
 #include "ui_JoinRoomDialog.h"
 
 #include <QApplication>
@@ -110,7 +111,7 @@ void JoinRoomDialog::join()
 	if (!confirmIdentitySwitch(this, QString::fromStdString(roomId), own)) return;
 	if (!rsBlueChat->joinRoom(roomId, host, own, ui->passwordEdit->text().toStdString(), error, name))
 	{
-		QMessageBox::warning(this, windowTitle(), BlueChatCore::text(error));
+		BlueChatSafe::plainBox(this, QMessageBox::Warning, windowTitle(), BlueChatCore::text(error));
 		return;
 	}
 	mRoomId = QString::fromStdString(roomId);

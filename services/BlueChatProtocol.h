@@ -248,6 +248,8 @@ struct AdminCommand
 	uint64_t    ts = 0;
 	std::string signature;      // serialized RsTlvKeySignature (actor)
 
+	std::string digest;         // not sent: first bytes of sha256(signedBytes()), set by the receiver
+
 	std::string signedBytes() const;
 };
 

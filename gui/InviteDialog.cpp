@@ -20,6 +20,7 @@
 
 #include "gui/InviteDialog.h"
 #include "gui/BlueChatCoreText.h"
+#include "gui/BlueChatSafe.h"
 #include "ui_InviteDialog.h"
 
 #include <QMessageBox>
@@ -71,6 +72,6 @@ void InviteDialog::invite()
 			errors << BlueChatCore::text(error);
 	}
 	if (!errors.isEmpty())
-		QMessageBox::warning(this, windowTitle(), errors.join("\n"));
+		BlueChatSafe::plainBox(this, QMessageBox::Warning, windowTitle(), errors.join("\n"));
 	accept();
 }

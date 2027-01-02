@@ -72,6 +72,7 @@
 
 #include "gui/BlueChatComposer.h"
 #include "gui/BlueChatNotify.h"
+#include "gui/BlueChatSafe.h"
 #include "gui/BlueChatSettings.h"
 #include "gui/BlueChatUserNotify.h"
 #include "gui/ColorPaletteDialog.h"
@@ -96,6 +97,9 @@ QString qs(const std::string &s) { return QString::fromStdString(s); }
 std::string ss(const QString &s) { return s.toStdString(); }
 
 QString esc(const QString &s) { return s.toHtmlEscaped(); }
+
+// Tool tips have no plain text mode: a nickname must not be read as HTML.
+QString plainToolTip(const QString &text) { return "<qt>" + esc(text).replace("\n", "<br/>") + "</qt>"; }
 
 QString shortId(const std::string &id) { return qs(id).left(8); }
 
@@ -684,7 +688,7 @@ void BlueChatMainPage::fillRoomTree()
 		it->setIcon(0, themedIcon("invite"));
 		it->setData(0, ROLE_KIND, KIND_INVITE);
 		it->setData(0, ROLE_ID, qs(i.info.roomId));
-		it->setToolTip(0, tr("Invited by %1").arg(esc(qs(i.info.inviterNick))));
+		it->setToolTip(0, plainToolTip(tr("Invited by %1").arg(qs(i.info.inviterNick))));
 		it->setText(1, QStringLiteral("•"));
 		if (selectedKind == KIND_INVITE && selectedId == qs(i.info.roomId)) toSelect = it;
 		++notifications;
@@ -774,7 +778,7 @@ void BlueChatMainPage::leaveOrClose(const QString &roomId)
 	if (!rsBlueChat->getRoom(ss(roomId), info)) return;
 	if (info.hosted)
 	{
-		if (QMessageBox::warning(this, tr("Close room"),
+		if (BlueChatSafe::plainBox(this, QMessageBox::Warning, tr("Close room"),
 		        tr("Close \"%1\" for everybody? Members will be disconnected and the room will be deleted.")
 		        .arg(qs(info.state.name)), QMessageBox::Yes | QMessageBox::No, QMessageBox::No) != QMessageBox::Yes)
 			return;
@@ -785,7 +789,7 @@ void BlueChatMainPage::leaveOrClose(const QString &roomId)
 		QString text = tr("Leave \"%1\"?").arg(qs(info.state.name));
 		if (info.mine)
 			text += "\n\n" + tr("You own this room with another identity. It stays in your list and you continue there as the owner.");
-		if (QMessageBox::question(this, tr("Leave room"), text) != QMessageBox::Yes)
+		if (BlueChatSafe::plainBox(this, QMessageBox::Question, tr("Leave room"), text, QMessageBox::Yes | QMessageBox::No) != QMessageBox::Yes)
 			return;
 		rsBlueChat->leaveRoom(ss(roomId));
 		if (rsBlueChat->getRoom(ss(roomId), info)) return;   // still there, as the owner
@@ -872,7 +876,7 @@ void BlueChatMainPage::previewJoin()
 		for (const PublicRoom &p : pub) if (qs(p.roomId) == roomId) host = RsGxsId(p.hostId);
 		ok = rsBlueChat->joinRoom(ss(roomId), host, own, ss(ui->previewPasswordEdit->text()), error);
 	}
-	if (!ok) { QMessageBox::warning(this, tr("BlueChat"), BlueChatCore::text(error)); return; }
+	if (!ok) { BlueChatSafe::plainBox(this, QMessageBox::Warning, tr("BlueChat"), BlueChatCore::text(error)); return; }
 	fillRoomTree();
 	showRoom(roomId);
 }
@@ -931,7 +935,7 @@ void BlueChatMainPage::showRoom(const QString &roomId)
 
 void BlueChatMainPage::updateHeader(const BlueChatRoomInfo &info)
 {
-	ui->roomNameLabel->setText(esc(qs(info.state.name)));
+	ui->roomNameLabel->setText(qs(info.state.name));   // plain text label
 	ui->roomIconLabel->setPixmap(roomIcon(qs(info.roomId), true).pixmap(36, 36));
 	const QString topic = info.state.topic.empty() ? QString("<i style='color:gray'>%1</i>").arg(tr("No topic"))
 	                                               : renderText(info.state.topic, QString());
@@ -1015,8 +1019,8 @@ void BlueChatMainPage::fillMembers(const BlueChatRoomInfo &info)
 			it->setIcon(0, QIcon(QPixmap::fromImage(avatarFor(qs(m.id), nick))));
 			it->setData(0, ROLE_ID, qs(m.id));
 			it->setData(0, ROLE_HOST, nick);
-			it->setToolTip(0, tr("%1\n%2\nRole: %3%4").arg(nick, qs(m.id), BlueChatCore::role(m.role),
-			                                               m.muted ? tr("\nMuted") : QString()));
+			it->setToolTip(0, plainToolTip(tr("%1\n%2\nRole: %3%4").arg(nick, qs(m.id), BlueChatCore::role(m.role),
+			                                                            m.muted ? tr("\nMuted") : QString())));
 			it->setForeground(0, QBrush(m.muted ? QColor(150, 150, 150) : QColor(qs(nickColor(m.id, isDark())))));
 			// Readable nicknames: 20% bigger than the list font, bold for ourselves.
 			QFont nf = ui->memberTree->font();
@@ -1040,7 +1044,7 @@ QImage BlueChatMainPage::avatarFor(const QString &id, const QString &nick)
 	QImage img;
 	RsIdentityDetails d;
 	if (rsIdentity && rsIdentity->getIdDetails(RsGxsId(ss(id)), d) && d.mAvatar.mSize > 0)
-		img.loadFromData(d.mAvatar.mData, int(d.mAvatar.mSize));
+		img = BlueChatSafe::readImage(QByteArray(reinterpret_cast<const char*>(d.mAvatar.mData), int(d.mAvatar.mSize)));
 
 	QImage out(64, 64, QImage::Format_ARGB32_Premultiplied);
 	out.fill(Qt::transparent);
@@ -1214,8 +1218,9 @@ QString BlueChatMainPage::bodyHtml(const BlueChatMessage &m)
 	case MsgKind::Picture:
 	case MsgKind::Sticker:
 	{
-		QImage img;
-		img.loadFromData(reinterpret_cast<const uchar*>(c.blob.data()), int(c.blob.size()));
+		const QByteArray blob(c.blob.data(), int(c.blob.size()));
+		QByteArray format;
+		QImage img = BlueChatSafe::readImage(blob, &format);
 		if (img.isNull()) return reply + QString("<i style='color:gray'>%1</i>").arg(tr("[picture not available]"));
 		const int maxW = c.kind == MsgKind::Sticker ? 128 : 360;
 		const int maxH = c.kind == MsgKind::Sticker ? 128 : 300;
@@ -1223,8 +1228,8 @@ QString BlueChatMainPage::bodyHtml(const BlueChatMessage &m)
 			img = img.scaled(maxW, maxH, Qt::KeepAspectRatio, Qt::SmoothTransformation);
 		const QUrl res("bcimg://" + msgId);
 		ui->chatBrowser->document()->addResource(QTextDocument::ImageResource, res, QVariant(img));
-		if (c.blobMime == "image/gif" && !m.deleted)
-			startGif(msgId, QByteArray(c.blob.data(), int(c.blob.size())), res, img.size());
+		if (format == "gif" && !m.deleted)
+			startGif(msgId, blob, res, img.size());
 		QString html = reply + QString("<a href='bcopen:%1'><img src='%2' width='%3' height='%4'></a>")
 		        .arg(msgId, res.toString()).arg(img.width()).arg(img.height());
 		if (c.kind == MsgKind::Picture && !c.text.empty()) html += "<br/>" + renderText(c.text, msgId);
@@ -1287,7 +1292,7 @@ QString BlueChatMainPage::messageHtml(const BlueChatMessage &m, const BlueChatMe
 	switch (m.verify)
 	{
 	case BlueChatVerify::Valid:        shield = QString("<span title='%1' style='color:#2e9d50'>✔</span>").arg(tr("Signature verified")); break;
-	case BlueChatVerify::HostVerified: shield = QString("<span style='color:#c9a227'>✔</span>"); break;
+	case BlueChatVerify::HostVerified:   // the key of the author is not known yet: no check mark
 	case BlueChatVerify::Pending:      shield = QString("<span style='color:gray'>⏳</span>"); break;
 	case BlueChatVerify::Invalid:      shield = QString("<span style='color:#d33'>✖</span>"); break;
 	}
@@ -1801,7 +1806,8 @@ void BlueChatMainPage::anchorClicked(const QUrl &url)
 	if (scheme == "retroshare") { RetroShareLink::process(QStringList() << s); return; }
 	if (scheme == "http" || scheme == "https")
 	{
-		if (QMessageBox::question(this, tr("Open link"), tr("Open this link in your browser?\n\n%1").arg(s)) == QMessageBox::Yes)
+		if (BlueChatSafe::plainBox(this, QMessageBox::Question, tr("Open link"), tr("Open this link in your browser?\n\n%1").arg(s),
+		                           QMessageBox::Yes | QMessageBox::No) == QMessageBox::Yes)
 			QDesktopServices::openUrl(url);
 	}
 }

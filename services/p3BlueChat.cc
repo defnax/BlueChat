@@ -138,6 +138,11 @@ std::string p3BlueChat::hashKey(const std::string &roomId, const std::string &pa
 	return sha256hex("BlueChat/key/" + roomId + "/" + password);
 }
 
+std::string p3BlueChat::keyIdFor(const std::string &key) const
+{
+	return sha256hex("BlueChat/keyid/v1/" + key).substr(0, 16);
+}
+
 bool p3BlueChat::seal(const RoomKey &key, Envelope &e, const std::string &plain)
 {
 	if (key.key.size() != KEY_SIZE || plain.empty()) return false;
@@ -277,13 +282,22 @@ void p3BlueChat::locked_requestKey(const RsGxsId &id)
 	                                              RsIdentityUsage::CHAT_LOBBY_MSG_VALIDATION));
 }
 
-std::string p3BlueChat::nickOf(const RsGxsId &id, const std::string &fallback) const
+// Nickname of the identity itself: what a member claims in a message is not checked.
+bool p3BlueChat::knownNick(const RsGxsId &id, std::string &nick) const
 {
 	RsIdentityDetails d;
-	if (rsIdentity && rsIdentity->getIdDetails(id, d) && !d.mNickname.empty())
-		return sanitizeLine(d.mNickname, 64);
+	if (!rsIdentity || !rsIdentity->getIdDetails(id, d) || d.mNickname.empty()) return false;
+	nick = sanitizeLine(d.mNickname, 64);
+	return !nick.empty();
+}
+
+std::string p3BlueChat::nickOf(const RsGxsId &id, const std::string &fallback) const
+{
+	std::string nick;
+	if (knownNick(id, nick)) return nick;
+	// Identity not loaded yet: show that the claimed nickname is not confirmed.
 	const std::string f = sanitizeLine(fallback, 32);
-	if (!f.empty()) return f;
+	if (!f.empty()) return f + " (" + id.toStdString().substr(0, 6) + "?)";
 	return "anon-" + id.toStdString().substr(0, 6);
 }
 
@@ -518,6 +532,8 @@ void p3BlueChat::locked_processEnvelope(const std::string &raw, const RsPeerId &
 	auto it = mRooms.find(e.roomId);
 	if (it == mRooms.end()) return;   // not in this room: we do not relay it
 	const bool ok = locked_handleObject(it->second, e, raw, trusted);
+	// Forged, damaged or sealed with another key: the real object with this id must still get through.
+	if (!ok && !reprocess) mSeen.erase(e.objId);
 	if (ok && !fromSync && !reprocess && e.hops < MESH_MAX_HOPS) locked_relay(e, from, false);
 }
 
@@ -600,6 +616,8 @@ bool p3BlueChat::locked_handleObject(Room &room, const Envelope &e, const std::s
 	{
 		AdminCommand c;
 		if (!decodeCommand(plain, c) || c.roomId != room.roomId || c.cmdId != e.objId) return false;
+		if (c.ts > t + COMMAND_MAX_AHEAD) return false;   // would win over every later command
+		c.digest = fromHex(sha256hex(c.signedBytes())).substr(0, DIGEST_SIZE);
 		if (!trusted)
 		{
 			const Sig s = verify(c.signedBytes(), c.signature, c.actorId);
@@ -623,7 +641,7 @@ bool p3BlueChat::locked_handleObject(Room &room, const Envelope &e, const std::s
 		if (!decodeMessage(plain, m) || m.roomId != room.roomId || m.msgId != e.objId || !isHexId(m.authorId, 32)) return false;
 		BlueChatMessage bm;
 		bm.msg = m;
-		bm.msg.authorNick = sanitizeLine(m.authorNick, 64);
+		bm.msg.authorNick = nickOf(RsGxsId(m.authorId), m.authorNick);
 		bm.msg.hostTs = e.ts;
 		if (trusted) bm.verify = BlueChatVerify::Valid;
 		else
@@ -737,6 +755,9 @@ void p3BlueChat::locked_rebuild(Room &room, const std::string &newCmdId)
 	const ReplayResult r = replay(room.genesis, cmds);
 	room.state = r.state;
 	room.authorized = r.authorizedKeys;
+	room.committed = r.committedKeys;
+	for (auto k = room.keys.begin(); k != room.keys.end();)
+		if (!locked_keyAllowed(room, k->second)) { k = room.keys.erase(k); room.lastKeyRequest = 0; } else ++k;
 	room.closed = r.closed;
 	room.closedBy = r.closedBy;
 	const uint64_t t = now();
@@ -791,7 +812,9 @@ void p3BlueChat::locked_rebuild(Room &room, const std::string &newCmdId)
 		ev.actorNick = nickOf(RsGxsId(c.actorId));
 		if (!c.target.empty())
 			ev.targetNick = room.presence.count(c.target) ? room.presence[c.target].nick : nickOf(RsGxsId(c.target));
-		if (c.op != AdminOp::DeleteMsg && c.op != AdminOp::RotateKey) locked_systemLine(room, describeEvent(ev), c.ts);
+		const bool silent = c.op == AdminOp::DeleteMsg || c.op == AdminOp::RotateKey
+		        || (isSeal(c) && c.num2 == SEAL_SILENT);
+		if (!silent) locked_systemLine(room, describeEvent(ev), c.ts);
 		locked_notify([ev](BlueChatNotifyClient *cl) { cl->bcEvent(ev); });
 	}
 	if (room.removed && !wasRemoved) locked_systemLine(room, room.removedText, t);
@@ -803,6 +826,23 @@ void p3BlueChat::locked_rebuild(Room &room, const std::string &newCmdId)
 /*****************************************************************************
  * Keys
  *****************************************************************************/
+
+// A key whose id is a hash of the key can't be replaced with another one.
+bool p3BlueChat::locked_keyAllowed(const Room &room, const RoomKey &k) const
+{
+	return !room.committed.count(k.keyId) || keyIdFor(k.key) == k.keyId;
+}
+
+// The key was renewed while we were away: without the new one we would keep
+// writing with the old key, which a banned identity still has.
+bool p3BlueChat::locked_newKeyMissing(const Room &room) const
+{
+	std::string newest;
+	uint64_t ts = 0;
+	for (const auto &a : room.authorized)
+		if (newest.empty() || a.second > ts || (a.second == ts && a.first > newest)) { newest = a.first; ts = a.second; }
+	return !newest.empty() && !room.keys.count(newest);
+}
 
 const RoomKey *p3BlueChat::locked_currentKey(const Room &room) const
 {
@@ -829,7 +869,9 @@ void p3BlueChat::locked_sendKeyRequest(Room &room)
 	k.ts = now();
 	if (!room.password.empty())
 		k.proof = sha256hex(passwordProofInput(hashKey(room.roomId, room.password), k.requesterId));
-	for (const auto &key : room.keys) k.knownKeys.push_back(key.first);
+	// Until the room is loaded nothing proves that our keys are the real ones: ask for all.
+	if (room.haveGenesis)
+		for (const auto &key : room.keys) k.knownKeys.push_back(key.first);
 	k.pubKey = ownPublicKey(room.ownId);
 	std::string err;
 	if (!sign(k.signedBytes(), room.ownId, k.signature, err)) return;
@@ -890,9 +932,15 @@ void p3BlueChat::locked_handleKeyRequest(Room &room, const KeyRequest &k)
 
 void p3BlueChat::locked_handleKeyGrant(Room &room, const KeyGrant &g)
 {
-	mGrantSeen[room.roomId + "|" + g.toId] = now();
-	for (auto it = mPendingGrants.begin(); it != mPendingGrants.end();)
-		if (it->roomId == room.roomId && it->to.toStdString() == g.toId) it = mPendingGrants.erase(it); else ++it;
+	if (room.state.isBanned(g.fromId, now())) return;
+	// Another member answered already. Only trust members for that: a stranger
+	// could keep newcomers out with useless grants.
+	if (room.presence.count(g.fromId))
+	{
+		mGrantSeen[room.roomId + "|" + g.toId] = now();
+		for (auto it = mPendingGrants.begin(); it != mPendingGrants.end();)
+			if (it->roomId == room.roomId && it->to.toStdString() == g.toId) it = mPendingGrants.erase(it); else ++it;
+	}
 
 	if (g.toId != room.ownId.toStdString() || !mGixs) return;
 	uint8_t *clear = nullptr;
@@ -906,7 +954,25 @@ void p3BlueChat::locked_handleKeyGrant(Room &room, const KeyGrant &g)
 	if (!decode(plain, secret) || secret.roomId != room.roomId) return;
 	bool added = false;
 	for (const RoomKey &k : secret.keys)
-		if (!room.keys.count(k.keyId)) { room.keys[k.keyId] = k; added = true; }
+	{
+		if (!locked_keyAllowed(room, k)) continue;
+		auto have = room.keys.find(k.keyId);
+		if (have == room.keys.end())
+		{
+			if (room.keys.size() >= 512) continue;
+		}
+		else
+		{
+			if (have->second.key == k.key) continue;
+			// Two keys with the same id: the one that matches its id wins. With
+			// neither (rooms of older versions), replace it only while the room
+			// can't be loaded with the key we have.
+			if (keyIdFor(have->second.key) == k.keyId) continue;
+			if (keyIdFor(k.key) != k.keyId && room.haveGenesis) continue;
+		}
+		room.keys[k.keyId] = k;
+		added = true;
+	}
 	if (!added) return;
 	mConfigDirty = true;
 	locked_reprocessPending(room);
@@ -916,15 +982,25 @@ void p3BlueChat::locked_handleKeyGrant(Room &room, const KeyGrant &g)
 	locked_notify([id](BlueChatNotifyClient *c) { c->bcRoomListChanged(); c->bcRoomChanged(id); });
 }
 
+// Seal over the commands of an identity that is about to lose its power.
+std::string p3BlueChat::locked_sealFor(const Room &room, const std::string &actorId) const
+{
+	std::vector<std::string> digests;
+	for (const auto &c : room.commands)
+		if (c.second.actorId == actorId) digests.push_back(c.second.digest);
+	return makeSeal(digests);
+}
+
 void p3BlueChat::locked_rotateKey(Room &room)
 {
 	RoomKey k;
-	k.keyId = newId(8);
 	k.key = randomBytes(KEY_SIZE);
+	k.keyId = keyIdFor(k.key);
 	k.ts = now();
 	AdminCommand c;
 	c.op = AdminOp::RotateKey;
 	c.arg = k.keyId;
+	c.num = KEY_ID_COMMITTED;
 	std::string err;
 	// The authorization is published with the old key so that every member
 	// learns that a new key exists; only the members it is granted to get it.
@@ -1256,7 +1332,8 @@ void p3BlueChat::maintenance()
 			if (!room.autoJoin) continue;
 			const bool haveKey = locked_currentKey(room) != nullptr;
 			if (locked_friendsInRoom(room.roomId).empty()) continue;
-			if ((!haveKey || !room.haveGenesis || !room.pendingRaws.empty()) && t > room.lastKeyRequest + KEY_REQUEST_RETRY)
+			if ((!haveKey || !room.haveGenesis || !room.pendingRaws.empty() || locked_newKeyMissing(room))
+			        && t > room.lastKeyRequest + KEY_REQUEST_RETRY)
 				locked_sendKeyRequest(room);
 			if (!room.haveGenesis && haveKey && t > room.lastSyncRequest + SYNC_RETRY / 4)
 				locked_requestSync(room);
@@ -1406,8 +1483,8 @@ bool p3BlueChat::createRoom(const BlueChatCreateParams &p, std::string &roomId, 
 		if (!i.isNull() && i != p.ownerId) s.invited.insert(i.toStdString());
 
 	RoomKey key;
-	key.keyId = newId(8);
 	key.key = randomBytes(KEY_SIZE);
+	key.keyId = keyIdFor(key.key);
 	key.ts = g.ts;
 	g.firstKeyId = key.keyId;
 	if (!sign(g.signedBytes(), p.ownerId, g.signature, error)) return false;
@@ -1618,6 +1695,8 @@ bool p3BlueChat::getMessages(const std::string &roomId, std::vector<BlueChatMess
 	auto it = mRooms.find(roomId);
 	if (it == mRooms.end()) return false;
 	msgs.assign(it->second.history.begin(), it->second.history.end());
+	for (BlueChatMessage &m : msgs)   // the identity may have been loaded meanwhile
+		if (!m.msg.authorId.empty()) knownNick(RsGxsId(m.msg.authorId), m.msg.authorNick);
 	return true;
 }
 
@@ -1627,7 +1706,12 @@ bool p3BlueChat::getMessage(const std::string &roomId, const std::string &msgId,
 	auto it = mRooms.find(roomId);
 	if (it == mRooms.end()) return false;
 	for (const BlueChatMessage &h : it->second.history)
-		if (h.msg.msgId == msgId) { msg = h; return true; }
+		if (h.msg.msgId == msgId)
+		{
+			msg = h;
+			if (!msg.msg.authorId.empty()) knownNick(RsGxsId(msg.msg.authorId), msg.msg.authorNick);
+			return true;
+		}
 	return false;
 }
 
@@ -1724,7 +1808,27 @@ bool p3BlueChat::sendAdmin(const AdminCommand &in, std::string &error)
 		AdminCommand c = in;
 		// Never publish a password, only its hash.
 		if (c.op == AdminOp::SetKey && !c.arg.empty()) c.arg = hashKey(room.roomId, c.arg);
+		// Somebody with power loses it: seal the commands known so far, so that
+		// nothing can be added later with an old date.
+		const Role before = room.state.roleOf(c.target);
+		const bool hadPower = before >= Role::Moderator && before < Role::Owner;
+		if (c.op == AdminOp::SetRole)
+		{
+			c.arg = hadPower && c.num < uint64_t(before) ? locked_sealFor(room, c.target) : std::string();
+			c.num2 = 0;
+		}
 		ok = locked_issueCommand(room, c, error);
+		if (ok && c.op == AdminOp::Ban && hadPower)
+		{
+			AdminCommand s;
+			s.op = AdminOp::SetRole;
+			s.target = c.target;
+			s.num = uint64_t(before);
+			s.num2 = SEAL_SILENT;
+			s.arg = locked_sealFor(room, c.target);
+			std::string err;
+			if (!s.arg.empty()) locked_issueCommand(room, s, err);
+		}
 		if (ok && c.op == AdminOp::Invite)
 		{
 			InviteInfo info;
