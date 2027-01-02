@@ -1174,6 +1174,23 @@ QString BlueChatMainPage::bodyHtml(const BlueChatMessage &m)
 	return reply + renderText(c.text, msgId);
 }
 
+// Events (joined, left, kicked...) and local notes: same columns as the messages.
+QString BlueChatMainPage::systemLineHtml(const QString &time, const QString &html, const QString &color) const
+{
+	if (BlueChatSettings::compactMode())
+	{
+		const QFontMetrics fm(ui->chatBrowser->font());
+		return QString("<table width='100%' cellspacing='0' cellpadding='1'><tr>"
+		               "<td width='%1' valign='top' style='white-space:nowrap; color:gray'>%2</td>"
+		               "<td valign='top' style='color:%3'>%4</td></tr></table>")
+		        .arg(fm.horizontalAdvance(QStringLiteral("00:00")) + fm.averageCharWidth()).arg(time, color, html);
+	}
+	return QString("<table width='100%' cellspacing='0' cellpadding='1'><tr>"
+	               "<td width='44' align='right' valign='top' style='color:gray; font-size:small'>%1</td>"
+	               "<td valign='top' style='color:%2; font-size:small'>%3</td></tr></table>")
+	        .arg(time, color, html);
+}
+
 QString BlueChatMainPage::messageHtml(const BlueChatMessage &m, const BlueChatMessage *previous)
 {
 	const BlueChat::ChatMessage &c = m.msg;
@@ -1187,8 +1204,7 @@ QString BlueChatMainPage::messageHtml(const BlueChatMessage &m, const BlueChatMe
 		if (!BlueChatSettings::showJoinPart()
 		        && (c.text.find(" joined the room") != std::string::npos || c.text.find(" left the room") != std::string::npos))
 			return QString();
-		return QString("<table width='100%' cellspacing='0' cellpadding='1'><tr><td align='center' style='color:gray; font-size:small'>"
-		               "%1 · %2</td></tr></table>").arg(esc(BlueChatCore::text(c.text)), time);
+		return systemLineHtml(time, esc(BlueChatCore::text(c.text)), "gray");
 	}
 
 	const QString nick = qs(c.authorNick.empty() ? c.authorId.substr(0, 8) : c.authorNick);
@@ -1435,8 +1451,7 @@ void BlueChatMainPage::showSystemNote(const QString &text, bool error)
 {
 	QTextCursor c(ui->chatBrowser->document());
 	c.movePosition(QTextCursor::End);
-	c.insertHtml(QString("<table width='100%' cellspacing='0' cellpadding='2'><tr><td align='center' style='color:%1'>%2</td></tr></table>")
-	             .arg(error ? "#d33" : "gray", esc(text)));
+	c.insertHtml(systemLineHtml(QTime::currentTime().toString("HH:mm"), esc(text), error ? "#d33" : "gray"));
 	ui->chatBrowser->verticalScrollBar()->setValue(ui->chatBrowser->verticalScrollBar()->maximum());
 }
 

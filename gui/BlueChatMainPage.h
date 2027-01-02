@@ -127,6 +127,7 @@ private:
 	void applyChatFont(double pt);   // 0 = default size, saved for the next start
 	void appendMessage(const BlueChatMessage &m);
 	QString messageHtml(const BlueChatMessage &m, const BlueChatMessage *previous);
+	QString systemLineHtml(const QString &time, const QString &html, const QString &color) const;
 	QString bodyHtml(const BlueChatMessage &m);
 	QString renderText(const std::string &text, const QString &msgId, bool *mention = nullptr);
 	QImage avatarFor(const QString &id, const QString &nick);
