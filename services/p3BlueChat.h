@@ -218,6 +218,7 @@ private:
 	std::vector<BlueChat::MemberInfo> locked_members(const Room &room) const;
 	std::set<RsPeerId> locked_friendsInRoom(const std::string &roomId) const;
 	void locked_fillInfo(const Room &room, BlueChatRoomInfo &info) const;
+	bool locked_ownedByUs(const Room &room) const;   // the owner is one of our identities
 
 	void locked_send(const RsPeerId &peer, const std::string &frame) { mOutbox.emplace_back(peer, frame); }
 	void locked_notify(std::function<void(BlueChatNotifyClient*)> f) { mNotifications.push_back(std::move(f)); }

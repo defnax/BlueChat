@@ -1138,6 +1138,7 @@ void p3BlueChat::locked_fillInfo(const Room &room, BlueChatRoomInfo &i) const
 	i.state = room.state;
 	if (!room.haveGenesis) { i.state.roomId = room.roomId; i.state.hostId = room.expectedOwner; }
 	i.hosted = room.haveGenesis && room.state.hostId == room.ownId.toStdString();   // we are the owner
+	i.mine = i.hosted || locked_ownedByUs(room);
 	i.myRole = room.state.roleOf(room.ownId.toStdString());
 	i.members = locked_members(room);
 	i.unread = room.unread;
@@ -1496,15 +1497,40 @@ bool p3BlueChat::joinRoom(const std::string &roomId, const RsGxsId &ownerId, con
 	return true;
 }
 
+bool p3BlueChat::locked_ownedByUs(const Room &room) const
+{
+	return room.haveGenesis && rsIdentity && rsIdentity->isOwnId(RsGxsId(room.state.hostId));
+}
+
 bool p3BlueChat::leaveRoom(const std::string &roomId)
 {
 	{
 		RS_STACK_MUTEX(mMtx);
 		auto it = mRooms.find(roomId);
 		if (it == mRooms.end()) return false;
-		locked_sendPresence(it->second, true);
-		mRooms.erase(it);
-		locked_sendHello();
+		Room &room = it->second;
+		locked_sendPresence(room, true);
+		const RsGxsId owner(room.state.hostId);
+		if (!room.closed && room.ownId != owner && locked_ownedByUs(room))
+		{
+			// Our own room, joined with another identity of ours: only that one
+			// leaves. Erasing the room would lose its keys and the owner's access.
+			room.presence.erase(room.ownId.toStdString());
+			room.ownId = owner;
+			room.joinedAt = now();
+			room.removed = false;
+			room.removedText.clear();
+			locked_sendHello();
+			locked_sendKeyRequest(room);
+			locked_requestSync(room);
+			locked_sendPresence(room, false);
+			locked_notify([roomId](BlueChatNotifyClient *c) { c->bcRoomChanged(roomId); });
+		}
+		else
+		{
+			mRooms.erase(it);
+			locked_sendHello();
+		}
 		mConfigDirty = true;
 		locked_notify([](BlueChatNotifyClient *c) { c->bcRoomListChanged(); });
 	}

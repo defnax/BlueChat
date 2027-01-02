@@ -63,6 +63,7 @@ struct BlueChatRoomInfo
 	std::string                     roomId;
 	RsGxsId                         ownId;       // identity we use in this room
 	bool                            hosted = false;   // we are the owner
+	bool                            mine = false;     // owned by one of our identities, maybe not the one we use here
 	BlueChatRoomStatus              status = BlueChatRoomStatus::Connecting;
 	std::string                     statusText;
 	BlueChat::RoomState             state;       // public copy for members

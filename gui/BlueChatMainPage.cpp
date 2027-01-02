@@ -564,8 +564,8 @@ void BlueChatMainPage::fillRoomTree()
 	{
 		const QString name = qs(r.state.name);
 		if (!filter.isEmpty() && !name.contains(filter, Qt::CaseInsensitive)) continue;
-		QTreeWidgetItem *&g = r.hosted ? hostedGroup : joinedGroup;
-		if (!g) g = group(r.hosted ? tr("MY ROOMS") : tr("ROOMS"));
+		QTreeWidgetItem *&g = r.mine ? hostedGroup : joinedGroup;
+		if (!g) g = group(r.mine ? tr("MY ROOMS") : tr("ROOMS"));
 		QTreeWidgetItem *it = new QTreeWidgetItem(g);
 		it->setFont(0, roomFont);
 		it->setFont(1, roomFont);
@@ -708,9 +708,13 @@ void BlueChatMainPage::leaveOrClose(const QString &roomId)
 	}
 	else
 	{
-		if (QMessageBox::question(this, tr("Leave room"), tr("Leave \"%1\"?").arg(qs(info.state.name))) != QMessageBox::Yes)
+		QString text = tr("Leave \"%1\"?").arg(qs(info.state.name));
+		if (info.mine)
+			text += "\n\n" + tr("You own this room with another identity. It stays in your list and you continue there as the owner.");
+		if (QMessageBox::question(this, tr("Leave room"), text) != QMessageBox::Yes)
 			return;
 		rsBlueChat->leaveRoom(ss(roomId));
+		if (rsBlueChat->getRoom(ss(roomId), info)) return;   // still there, as the owner
 	}
 	if (mCurrentRoom == roomId)
 	{
