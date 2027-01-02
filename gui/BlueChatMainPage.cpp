@@ -670,25 +670,27 @@ void BlueChatMainPage::roomSelected()
 
 void BlueChatMainPage::roomContextMenu(const QPoint &pos)
 {
+	// Creating and joining rooms have their own buttons, the menu is only for a room.
 	QTreeWidgetItem *it = ui->roomTree->itemAt(pos);
+	if (!it || it->data(0, ROLE_KIND).toInt() != KIND_ROOM) return;
+	const QString roomId = it->data(0, ROLE_ID).toString();
+	BlueChatRoomInfo info;
+	if (!rsBlueChat->getRoom(ss(roomId), info)) return;
+
 	QMenu menu(this);
-	menu.addAction(QIcon(":/bluechat/images/add.svg"), tr("Create room..."), this, &BlueChatMainPage::createRoom);
-	menu.addAction(QIcon(":/bluechat/images/join.svg"), tr("Join with a link..."), this, [this]() { joinWithLink(); });
-	if (it && it->data(0, ROLE_KIND).toInt() == KIND_ROOM)
+	if (info.myRole >= Role::Moderator)   // same as the button in the room header
 	{
-		const QString roomId = it->data(0, ROLE_ID).toString();
-		BlueChatRoomInfo info;
-		if (rsBlueChat->getRoom(ss(roomId), info))
-		{
-			menu.addSeparator();
-			menu.addAction(QIcon(":/bluechat/images/link.svg"), tr("Copy room link"), this, [roomId]() {
-				QApplication::clipboard()->setText(qs(rsBlueChat->roomLink(ss(roomId)))); });
-			if (!info.hosted)
-				menu.addAction(tr("Reconnect"), this, [roomId]() { rsBlueChat->reconnectRoom(ss(roomId)); });
-			menu.addAction(QIcon(":/bluechat/images/leave.svg"), info.hosted ? tr("Close room for everybody") : tr("Leave room"),
-			               this, [this, roomId]() { leaveOrClose(roomId); });
-		}
+		menu.addAction(QIcon(":/bluechat/images/admin.svg"), tr("Administrate the room"), this, [this, roomId]() {
+			RoomSettingsDialog dlg(this, roomId);
+			dlg.exec(); });
+		menu.addSeparator();
 	}
+	menu.addAction(QIcon(":/bluechat/images/link.svg"), tr("Copy room link"), this, [roomId]() {
+		QApplication::clipboard()->setText(qs(rsBlueChat->roomLink(ss(roomId)))); });
+	if (!info.hosted)
+		menu.addAction(tr("Reconnect"), this, [roomId]() { rsBlueChat->reconnectRoom(ss(roomId)); });
+	menu.addAction(QIcon(":/bluechat/images/leave.svg"), info.hosted ? tr("Close room for everybody") : tr("Leave room"),
+	               this, [this, roomId]() { leaveOrClose(roomId); });
 	menu.exec(ui->roomTree->viewport()->mapToGlobal(pos));
 }
 
