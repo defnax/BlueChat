@@ -21,6 +21,7 @@
 
 #include <retroshare-gui/mainpage.h>
 
+#include <QIcon>
 #include <QHash>
 #include <QByteArray>
 #include <QSize>
@@ -59,6 +60,7 @@ signals:
 
 protected:
 	void showEvent(QShowEvent *e) override;
+	void changeEvent(QEvent *e) override;
 	void hideEvent(QHideEvent *e) override;
 	bool eventFilter(QObject *obj, QEvent *ev) override;
 
@@ -133,6 +135,8 @@ private:
 	QImage avatarFor(const QString &id, const QString &nick);
 	QIcon roomIcon(const QString &roomId, bool active) const;
 	bool isDark() const;
+	QIcon themedIcon(const QString &name) const;
+	void updateIcons();
 	void scheduleRerender();
 	void updateNotificationCount();
 	void updateComposerState(const BlueChatRoomInfo &info);
@@ -175,5 +179,6 @@ private:
 	unsigned int mNotificationCount = 0;
 	bool mRoomTreeUpdating = false;
 	QAction *mPictureAction = nullptr;
+	int mIconsDark = -1;   // theme of the current icons, -1 = not set yet
 	QAction *mFileAction = nullptr;
 };

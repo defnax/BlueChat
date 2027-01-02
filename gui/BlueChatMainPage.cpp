@@ -23,6 +23,9 @@
 #include "services/BlueChatDiceRoller.h"
 #include "ui_BlueChatMainPage.h"
 
+#include <QEvent>
+#include <QHash>
+#include <QIcon>
 #include <QApplication>
 #include <QMovie>
 #include <QBuffer>
@@ -222,7 +225,7 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 		if (mCurrentRoom.isEmpty()) return;
 		const QString roomId = mCurrentRoom;
 		if (!mCurrentInfo.hosted)
-			more->addAction(QIcon(":/bluechat/images/join.svg"), tr("Reconnect"), this, [roomId]() { rsBlueChat->reconnectRoom(ss(roomId)); });
+			more->addAction(themedIcon("join"), tr("Reconnect"), this, [roomId]() { rsBlueChat->reconnectRoom(ss(roomId)); });
 		QAction *auto_ = more->addAction(tr("Join automatically"));
 		auto_->setCheckable(true);
 		auto_->setChecked(mCurrentInfo.autoJoin);
@@ -230,7 +233,7 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 		connect(auto_, &QAction::toggled, this, [roomId](bool on) { rsBlueChat->setAutoJoin(ss(roomId), on); });
 		more->addAction(tr("Copy room ID"), this, [roomId]() { QApplication::clipboard()->setText(roomId); });
 		more->addSeparator();
-		more->addAction(QIcon(":/bluechat/images/clear.svg"), tr("Clear my history"), this, [this, roomId]() {
+		more->addAction(themedIcon("clear"), tr("Clear my history"), this, [this, roomId]() {
 			if (QMessageBox::question(this, tr("Clear history"), tr("Remove the messages of this room from this computer?"))
 			        == QMessageBox::Yes)
 			{
@@ -239,7 +242,7 @@ BlueChatMainPage::BlueChatMainPage(QWidget *parent, BlueChatNotify *notify)
 			}
 		});
 		more->addSeparator();
-		more->addAction(QIcon(":/bluechat/images/leave.svg"),
+		more->addAction(themedIcon("leave"),
 		                mCurrentInfo.hosted ? tr("Close room for everybody") : tr("Leave room"),
 		                this, [this, roomId]() { leaveOrClose(roomId); });
 	});
@@ -402,9 +405,17 @@ void BlueChatMainPage::hideEvent(QHideEvent *e)
 	updateGifPlayback();   // pauses everything
 }
 
+void BlueChatMainPage::changeEvent(QEvent *e)
+{
+	MainPage::changeEvent(e);
+	// Hidden (or still being built): showEvent() does it.
+	if (isVisible() && (e->type() == QEvent::StyleChange || e->type() == QEvent::PaletteChange)) updateIcons();
+}
+
 void BlueChatMainPage::showEvent(QShowEvent *e)
 {
 	MainPage::showEvent(e);
+	updateIcons();   // style sheets set the palette when the page is shown
 	// Follow minimize / restore of the RetroShare window.
 	if (window() != mWatchedWindow)
 	{
@@ -493,6 +504,69 @@ bool BlueChatMainPage::eventFilter(QObject *obj, QEvent *ev)
 bool BlueChatMainPage::isDark() const
 {
 	return palette().color(QPalette::Base).lightness() < 128;
+}
+
+// The icons are dark gray lines. On a dark theme the gray is replaced with a
+// light one, the other colors (red, orange, blue...) stay.
+QIcon BlueChatMainPage::themedIcon(const QString &name) const
+{
+	const QString path = ":/bluechat/images/" + name + ".svg";
+	if (!isDark()) return QIcon(path);
+
+	static QHash<QString, QIcon> cache;
+	auto it = cache.constFind(name);
+	if (it != cache.constEnd()) return it.value();
+
+	QFile f(path);
+	if (!f.open(QIODevice::ReadOnly)) return QIcon(path);
+	QByteArray svg = f.readAll();
+	svg.replace("#4a5868", "#d5dde6");
+	QIcon icon;
+	for (int side : {16, 20, 22, 24, 32, 40, 48, 64})
+	{
+		QBuffer buffer(&svg);
+		buffer.open(QIODevice::ReadOnly);
+		QImageReader reader(&buffer, "svg");
+		reader.setScaledSize(QSize(side, side));
+		const QImage img = reader.read();
+		if (!img.isNull()) icon.addPixmap(QPixmap::fromImage(img));
+	}
+	if (icon.isNull()) return QIcon(path);
+	cache.insert(name, icon);
+	return icon;
+}
+
+// The icons of the .ui file, for a light or a dark theme.
+void BlueChatMainPage::updateIcons()
+{
+	const int dark = isDark() ? 1 : 0;
+	if (dark == mIconsDark) return;
+	const bool first = mIconsDark < 0;
+	mIconsDark = dark;
+
+	ui->createButton->setIcon(themedIcon("add"));
+	ui->joinButton->setIcon(themedIcon("join"));
+	ui->settingsButton->setIcon(themedIcon("settings"));
+	ui->welcomeCreateButton->setIcon(themedIcon("add"));
+	ui->welcomeJoinButton->setIcon(themedIcon("join"));
+	ui->previewJoinButton->setIcon(themedIcon("join"));
+	ui->inviteButton->setIcon(themedIcon("invite"));
+	ui->linkButton->setIcon(themedIcon("link"));
+	ui->roomSettingsButton->setIcon(themedIcon("admin"));
+	ui->membersButton->setIcon(themedIcon("members"));
+	ui->moreButton->setIcon(themedIcon("more"));
+	ui->colorButton->setIcon(themedIcon("color"));
+	ui->bgColorButton->setIcon(themedIcon("highlight"));
+	ui->clearFormatButton->setIcon(themedIcon("clear"));
+	ui->emojiButton->setIcon(themedIcon("emoji"));
+	ui->attachButton->setIcon(themedIcon("attach"));
+	mPictureAction->setIcon(themedIcon("picture"));
+	mFileAction->setIcon(themedIcon("attach"));
+
+	// Nicknames, room icons and message backgrounds depend on the theme too.
+	if (first && !dark) return;
+	fillRoomTree();
+	scheduleRerender();
 }
 
 /*****************************************************************************
@@ -607,7 +681,7 @@ void BlueChatMainPage::fillRoomTree()
 		it->setFont(0, roomFont);
 		it->setFont(1, roomFont);
 		it->setText(0, qs(i.info.name));
-		it->setIcon(0, QIcon(":/bluechat/images/invite.svg"));
+		it->setIcon(0, themedIcon("invite"));
 		it->setData(0, ROLE_KIND, KIND_INVITE);
 		it->setData(0, ROLE_ID, qs(i.info.roomId));
 		it->setToolTip(0, tr("Invited by %1").arg(esc(qs(i.info.inviterNick))));
@@ -680,16 +754,16 @@ void BlueChatMainPage::roomContextMenu(const QPoint &pos)
 	QMenu menu(this);
 	if (info.myRole >= Role::Moderator)   // same as the button in the room header
 	{
-		menu.addAction(QIcon(":/bluechat/images/admin.svg"), tr("Administrate the room"), this, [this, roomId]() {
+		menu.addAction(themedIcon("admin"), tr("Administrate the room"), this, [this, roomId]() {
 			RoomSettingsDialog dlg(this, roomId);
 			dlg.exec(); });
 		menu.addSeparator();
 	}
-	menu.addAction(QIcon(":/bluechat/images/link.svg"), tr("Copy room link"), this, [roomId]() {
+	menu.addAction(themedIcon("link"), tr("Copy room link"), this, [roomId]() {
 		QApplication::clipboard()->setText(qs(rsBlueChat->roomLink(ss(roomId)))); });
 	if (!info.hosted)
 		menu.addAction(tr("Reconnect"), this, [roomId]() { rsBlueChat->reconnectRoom(ss(roomId)); });
-	menu.addAction(QIcon(":/bluechat/images/leave.svg"), info.hosted ? tr("Close room for everybody") : tr("Leave room"),
+	menu.addAction(themedIcon("leave"), info.hosted ? tr("Close room for everybody") : tr("Leave room"),
 	               this, [this, roomId]() { leaveOrClose(roomId); });
 	menu.exec(ui->roomTree->viewport()->mapToGlobal(pos));
 }
@@ -1716,7 +1790,7 @@ void BlueChatMainPage::anchorClicked(const QUrl &url)
 			const Role authorRole = mCurrentInfo.state.roleOf(m.msg.authorId);
 			const bool own = m.msg.authorId == mCurrentInfo.ownId.toStdString();
 			if (own || (mCurrentInfo.myRole >= Role::Moderator && mCurrentInfo.myRole > authorRole))
-				menu.addAction(QIcon(":/bluechat/images/clear.svg"), tr("Delete message"), this, [this, msgId]() {
+				menu.addAction(themedIcon("clear"), tr("Delete message"), this, [this, msgId]() {
 					sendAdmin(AdminOp::DeleteMsg, QString(), msgId); });
 			menu.addAction(tr("Who is %1?").arg(qs(m.msg.authorNick)), this, [this, m]() { showWhois(qs(m.msg.authorId)); });
 		}
@@ -1787,14 +1861,14 @@ void BlueChatMainPage::memberContextMenu(const QPoint &pos)
 	QMenu menu(this);
 	menu.addAction(tr("Mention"), this, [this, nick]() { ui->composer->insertPlainText(nick + " "); ui->composer->setFocus(); });
 	if (!self)
-		menu.addAction(QIcon(":/bluechat/images/chat.svg"), tr("Private chat (distant)"), this, [this, id]() { privateChat(id); });
+		menu.addAction(themedIcon("chat"), tr("Private chat (distant)"), this, [this, id]() { privateChat(id); });
 	menu.addAction(tr("Who is this?"), this, [this, id]() { showWhois(id); });
 	menu.addAction(tr("Copy identity ID"), this, [id]() { QApplication::clipboard()->setText(id); });
 
 	if (!self && me >= Role::Moderator && me > target)
 	{
 		menu.addSeparator();
-		QMenu *roles = menu.addMenu(QIcon(":/bluechat/images/admin.svg"), tr("Role"));
+		QMenu *roles = menu.addMenu(themedIcon("admin"), tr("Role"));
 		auto roleAction = [&](Role r, const QString &label) {
 			QAction *a = roles->addAction(label, this, [this, id, r]() { sendAdmin(AdminOp::SetRole, id, QString(), quint64(r)); });
 			a->setCheckable(true);
@@ -1810,8 +1884,8 @@ void BlueChatMainPage::memberContextMenu(const QPoint &pos)
 			menu.addAction(tr("Unmute"), this, [this, id]() { sendAdmin(AdminOp::Unmute, id); });
 		else
 			menu.addAction(tr("Mute..."), this, [this, id, nick]() { moderate(id, nick, ModerationDialog::Mute); });
-		menu.addAction(QIcon(":/bluechat/images/kick.svg"), tr("Kick..."), this, [this, id, nick]() { moderate(id, nick, ModerationDialog::Kick); });
-		menu.addAction(QIcon(":/bluechat/images/ban.svg"), tr("Ban..."), this, [this, id, nick]() { moderate(id, nick, ModerationDialog::Ban); });
+		menu.addAction(themedIcon("kick"), tr("Kick..."), this, [this, id, nick]() { moderate(id, nick, ModerationDialog::Kick); });
+		menu.addAction(themedIcon("ban"), tr("Ban..."), this, [this, id, nick]() { moderate(id, nick, ModerationDialog::Ban); });
 	}
 	menu.exec(ui->memberTree->viewport()->mapToGlobal(pos));
 }
