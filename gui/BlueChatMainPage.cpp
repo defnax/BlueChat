@@ -775,6 +775,7 @@ void BlueChatMainPage::previewJoin()
 	std::string error;
 	bool ok;
 	const QString roomId = mPreviewRoom;
+	if (!JoinRoomDialog::confirmIdentitySwitch(this, roomId, own)) return;
 	if (mPreviewKind == KIND_INVITE)
 	{
 		std::list<BlueChatInvite> invites;

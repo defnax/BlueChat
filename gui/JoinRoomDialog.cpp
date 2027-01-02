@@ -30,6 +30,8 @@
 #include "gui/gxs/GxsIdChooser.h"
 #include "interface/rsBlueChat.h"
 
+#include <retroshare/rsidentity.h>
+
 JoinRoomDialog::JoinRoomDialog(QWidget *parent, const QString &link) : QDialog(parent), ui(new Ui::JoinRoomDialog)
 {
 	ui->setupUi(this);
@@ -69,6 +71,31 @@ void JoinRoomDialog::linkChanged()
 	        .arg(name.empty() ? tr("(unnamed)") : QString::fromStdString(name), QString::fromStdString(host.toStdString())));
 }
 
+static QString identityName(const RsGxsId &id)
+{
+	RsIdentityDetails d;
+	if (rsIdentity && rsIdentity->getIdDetails(id, d) && !d.mNickname.empty())
+		return QString::fromUtf8(d.mNickname.c_str());
+	return QString::fromStdString(id.toStdString());
+}
+
+bool JoinRoomDialog::confirmIdentitySwitch(QWidget *parent, const QString &roomId, const RsGxsId &newId)
+{
+	BlueChatRoomInfo info;
+	if (!rsBlueChat->getRoom(roomId.toStdString(), info)) return true;
+	if (info.ownId.isNull() || info.ownId == newId || info.status == BlueChatRoomStatus::Removed) return true;
+
+	const QString oldName = identityName(info.ownId), newName = identityName(newId);
+	QString text = tr("You are already in this room as %1. Switch to %2?").arg(oldName, newName);
+	if (info.hosted)
+		text += "\n\n" + tr("%1 owns this room. You can't manage it as the owner until you switch back.").arg(oldName);
+
+	QMessageBox box(QMessageBox::Question, tr("Switch identity"), text, QMessageBox::Yes | QMessageBox::No, parent);
+	box.setTextFormat(Qt::PlainText);   // nicknames are not HTML
+	box.setDefaultButton(QMessageBox::No);
+	return box.exec() == QMessageBox::Yes;
+}
+
 void JoinRoomDialog::join()
 {
 	std::string roomId, name, error;
@@ -80,6 +107,7 @@ void JoinRoomDialog::join()
 		QMessageBox::warning(this, windowTitle(), tr("Please choose one of your identities."));
 		return;
 	}
+	if (!confirmIdentitySwitch(this, QString::fromStdString(roomId), own)) return;
 	if (!rsBlueChat->joinRoom(roomId, host, own, ui->passwordEdit->text().toStdString(), error, name))
 	{
 		QMessageBox::warning(this, windowTitle(), BlueChatCore::text(error));

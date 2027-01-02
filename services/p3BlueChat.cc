@@ -1456,6 +1456,13 @@ bool p3BlueChat::joinRoom(const std::string &roomId, const RsGxsId &ownerId, con
 		Room &room = mRooms[roomId];
 		const bool fresh = room.roomId.empty();
 		room.roomId = roomId;
+		if (!fresh && !room.ownId.isNull() && room.ownId != ownId)
+		{
+			// One identity per room: the old one leaves, otherwise everybody
+			// keeps seeing it until its presence times out.
+			locked_sendPresence(room, true);
+			room.presence.erase(room.ownId.toStdString());
+		}
 		if (fresh || room.ownId != ownId) room.joinedAt = now();
 		room.ownId = ownId;
 		if (!ownerId.isNull() && room.expectedOwner.empty()) room.expectedOwner = ownerId.toStdString();

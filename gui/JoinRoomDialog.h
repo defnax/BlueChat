@@ -21,6 +21,8 @@
 
 #include <QDialog>
 
+#include <retroshare/rsgxsifacetypes.h>
+
 namespace Ui { class JoinRoomDialog; }
 
 class JoinRoomDialog : public QDialog
@@ -32,6 +34,10 @@ public:
 	~JoinRoomDialog() override;
 
 	QString joinedRoomId() const { return mRoomId; }
+
+	/** Only one identity per room: asks before a room we are already in gets
+	 *  another one. True when there is nothing to ask or the user agrees. */
+	static bool confirmIdentitySwitch(QWidget *parent, const QString &roomId, const RsGxsId &newId);
 
 private slots:
 	void linkChanged();
